@@ -36,7 +36,7 @@ Els avisos vigents que afecten el servei (parades anul·lades o traslladades, de
 | [gtfs-flex/](gtfs-flex/) | Fitxers `.txt` de la darrera versió de GTFS Flex Teisa |
 | [horaris/](horaris/) | PDF d'horaris publicats al web, amb el nom de les línies ([README](horaris/README.md)) |
 | [avisos/](avisos/) | Avisos vigents publicats al web i `alertes.json`, la font del feed GTFS-Realtime ([README](avisos/README.md)) |
-| [documents/](documents/) | Carta de serveis, polítiques i informació per als usuaris ([README](documents/README.md)) |
+| [documents/](documents/) | Carta de serveis, polítiques, informació per als usuaris i certificats ([README](documents/README.md)) |
 | [CHANGELOG.md](CHANGELOG.md) | Canvis de cada versió del GTFS, la més nova a dalt |
 | [LICENSE](LICENSE) | Text de la llicència CC BY 4.0 |
 
@@ -48,7 +48,7 @@ Els avisos vigents que afecten el servei (parades anul·lades o traslladades, de
 ## Llicència
 
 - **GTFS, horaris i avisos**: llicència [Creative Commons Reconeixement 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.ca), que trobareu a [LICENSE](LICENSE). Es poden reutilitzar i modificar, també amb finalitats comercials, sempre que se'n citi la font.
-- **Carpeta [documents/](documents/)**: llicència [Creative Commons Reconeixement-SenseObraDerivada 4.0 Internacional (CC BY-ND 4.0)](https://creativecommons.org/licenses/by-nd/4.0/deed.ca), que trobareu a [documents/LICENSE](documents/LICENSE). Es poden copiar i redistribuir sense modificar-los i citant la font.
+- **Carpeta [documents/](documents/)**: llicència [Creative Commons Reconeixement-SenseObraDerivada 4.0 Internacional (CC BY-ND 4.0)](https://creativecommons.org/licenses/by-nd/4.0/deed.ca), que trobareu a [documents/LICENSE](documents/LICENSE). Es poden copiar i redistribuir sense modificar-los i citant la font. Els certificats d'aquesta carpeta en queden fora: els emeten tercers i en conserven els drets.
 
 Per citar la font:
 
