@@ -1,6 +1,6 @@
 # PDF d'horaris de TEISA
 
-Còpia de la versió més nova de cada PDF d'horaris publicat al [web de TEISA](https://www.teisa-bus.com). La font oficial és el web: si hi ha cap diferència, preval el web.
+Versió actual de l'horari de cada línia, tal com es publica a l'apartat [Horaris](https://www.teisa-bus.com/ca/horaris) del [web de TEISA](https://www.teisa-bus.com). La font oficial és el web: si hi ha cap diferència, preval el web.
 
 - **Nom**: `Codi - Inici - Final`. Els codis són el `route_short_name` del GTFS. Si un PDF inclou diverses línies, porta tots els codis separats per comes. «Ripoll - Les Llosses» i «Nadal 2026» no tenen codi al GTFS.
 - **Transport a la demanda**:
@@ -9,71 +9,70 @@ Còpia de la versió més nova de cada PDF d'horaris publicat al [web de TEISA](
   - La columna «Línies al GTFS» dona l'equivalència de cada horari amb el `route_short_name` del GTFS.
   - Algunes línies regulars tenen un tram o una parada a demanda: L005/L062 (tram Osor - Anglès), L025, L042/L080 (tram Santa Pau - Mieres), L053 i L081. Ho indica el PDF de cada línia.
 - **Data**: data de modificació que porta el mateix PDF.
-- **Al web**: el web publica un mateix PDF amb diversos noms, un per pàgina de comarca. La columna els enllaça tots. El `route_url` del GTFS apunta a un d'aquests noms.
 - **Comprovació**: el 16/12/2026 tots els fitxers es van contrastar amb els del web, sense diferències.
 
-| Fitxer | Línies al GTFS | Data | Al web |
-| --- | --- | --- | --- |
-| [AVE - Figueres - Estació AVE](<AVE - Figueres - Estació AVE.pdf>) | AVE | 2026-11-09 | [pdf_comarques_pdf42.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf42.pdf) |
-| [Clic.cat Garrotxa - R1 - Olot - La Vall d'en Bas](<Clic.cat Garrotxa - R1 - Olot - La Vall d'en Bas.pdf>) | GX1 (R1) | 2022-06-27 | [pdf_transport_demanda_pdf45.pdf](https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf45.pdf) |
-| [Clic.cat Gironès - R1, R2, R3 - Girona - Sant Julià de Ramis, Campdorà i Llorà](<Clic.cat Gironès - R1, R2, R3 - Girona - Sant Julià de Ramis, Campdorà i Llorà.pdf>) | GI1 (R1), GI2 (R2), GI3 (R3) | 2024-10-03 | [pdf_transport_demanda_pdf50.pdf](https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf50.pdf) |
-| [Clic.cat Pla de l'Estany - R1, R2, R3 - Banyoles - Mieres, Vilavenut i Can Puig](<Clic.cat Pla de l'Estany - R1, R2, R3 - Banyoles - Mieres, Vilavenut i Can Puig.pdf>) | PE1 (R1), PE2 (R2), PE3 (R3) | 2021-02-15 | [pdf_transport_demanda_pdf42.pdf](https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf42.pdf) |
-| [Clic.cat Ripollès - R1, R2, R3, R4, R5 - Camprodon i Ripoll](<Clic.cat Ripollès - R1, R2, R3, R4, R5 - Camprodon i Ripoll.pdf>) | RP1 (R1), RP2 (R2), RP3 (R3), RP4 (R4), RP5 (R5) | 2025-09-12 | [pdf_transport_demanda_pdf49.pdf](https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf49.pdf) |
-| [Clic.cat Vall del Llémena - R1, R2 - Sant Gregori - Sant Aniol de Finestres i Canet d'Adri](<Clic.cat Vall del Llémena - R1, R2 - Sant Gregori - Sant Aniol de Finestres i Canet d'Adri.pdf>) | VL1 (R1), VL2 (R2) | 2026-04-13 | [pdf_transport_demanda_pdf51.pdf](https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf51.pdf) |
-| [Demanda - GX2 - Sant Aniol de Finestres - Les Planes d'Hostoles](<Demanda - GX2 - Sant Aniol de Finestres - Les Planes d'Hostoles.pdf>) | GX2 | 2024-05-13 | [pdf_transport_demanda_pdf46.pdf](https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf46.pdf) |
-| [Demanda - L026, L031, L068 - Serveis de mercat a la Garrotxa](<Demanda - L026, L031, L068 - Serveis de mercat a la Garrotxa.pdf>) | L026, L031, L068 | 2021-10-06 | [pdf_transport_demanda_pdf35.pdf](https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf35.pdf), [pdf_transport_demanda_pdf37.pdf](https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf37.pdf), [pdf_transport_demanda_pdf39.pdf](https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf39.pdf), [pdf_transport_demanda_pdf40.pdf](https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf40.pdf) |
-| [Demanda - PE4 - Banyoles - Veïnat de Fares](<Demanda - PE4 - Banyoles - Veïnat de Fares.pdf>) | PE4 | 2014-09-15 | [pdf_transport_demanda_pdf28.pdf](https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf28.pdf) |
-| [Demanda - SE1 - Caldes de Malavella - Sant Andreu Salou](<Demanda - SE1 - Caldes de Malavella - Sant Andreu Salou.pdf>) | SE1 | 2014-09-15 | [pdf_transport_demanda_pdf30.pdf](https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf30.pdf) |
-| [Groga, Verda, Vermella - Castelló d'Empúries - Empuriabrava](<Groga, Verda, Vermella - Castelló d'Empúries - Empuriabrava.pdf>) | Groga, Verda, Vermella | 2026-07-31 | [pdf_comarques_pdf165.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf165.pdf), [pdf_linies84.pdf](https://www.teisa-bus.com/pdf/pdf_linies84.pdf), [pdf_linies86.pdf](https://www.teisa-bus.com/pdf/pdf_linies86.pdf), [pdf_linies87.pdf](https://www.teisa-bus.com/pdf/pdf_linies87.pdf) |
-| [L001 - Girona - Olot](<L001 - Girona - Olot.pdf>) | L001 | 2026-04-22 | [pdf_comarques_pdf53.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf53.pdf) |
-| [L002, L022 - Girona - Ripoll](<L002, L022 - Girona - Ripoll.pdf>) | L002, L022 | 2026-04-22 | [pdf_comarques_pdf24.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf24.pdf), [pdf_comarques_pdf26.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf26.pdf), [pdf_comarques_pdf50.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf50.pdf), [pdf_comarques_pdf51.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf51.pdf), [pdf_comarques_pdf64.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf64.pdf), [pdf_comarques_pdf65.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf65.pdf), [pdf_comarques_pdf151.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf151.pdf), [pdf_comarques_pdf152.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf152.pdf) |
-| [L003, L064, L065, L066, L067, L069 - Girona - Santa Coloma, Sant Hilari, Breda, Sant Celoni i Barcelona](<L003, L064, L065, L066, L067, L069 - Girona - Santa Coloma, Sant Hilari, Breda, Sant Celoni i Barcelona.pdf>) | L003, L064, L065, L066, L067, L069 | 2026-11-16 | [pdf_comarques_pdf103.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf103.pdf) |
-| [L004 - Olot - Figueres](<L004 - Olot - Figueres.pdf>) | L004 | 2024-03-28 | [pdf_comarques_pdf30.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf30.pdf), [pdf_comarques_pdf56.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf56.pdf) |
-| [L005, L062 - Girona - Olot i Osor](<L005, L062 - Girona - Olot i Osor.pdf>) | L005, L062 | 2025-07-23 | [pdf_comarques_pdf52.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf52.pdf), [pdf_comarques_pdf59.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf59.pdf), [pdf_comarques_pdf67.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf67.pdf) |
-| [L008 - Lladó - Figueres](<L008 - Lladó - Figueres.pdf>) | L008 | 2020-09-07 | [pdf_comarques_pdf43.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf43.pdf) |
-| [L009 - Olot - Barcelona](<L009 - Olot - Barcelona.pdf>) | L009 | 2026-01-26 | [pdf_comarques_pdf33.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf33.pdf), [pdf_comarques_pdf58.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf58.pdf), [pdf_comarques_pdf84.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf84.pdf) |
-| [L010 - Olot - Barcelona](<L010 - Olot - Barcelona.pdf>) | L010 | 2026-07-22 | [pdf_comarques_pdf159.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf159.pdf), [pdf_comarques_pdf160.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf160.pdf), [pdf_comarques_pdf161.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf161.pdf) |
-| [L011, L038 - Girona - S'Agaró i Platja d'Aro](<L011, L038 - Girona - S'Agaró i Platja d'Aro.pdf>) | L011, L038 | 2025-10-03 | [pdf_comarques_pdf68.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf68.pdf), [pdf_comarques_pdf79.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf79.pdf), [pdf_comarques_pdf91.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf91.pdf), [pdf_comarques_pdf93.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf93.pdf), [pdf_comarques_pdf94.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf94.pdf), [pdf_comarques_pdf95.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf95.pdf) |
-| [L015 - Olot - UAB Bellaterra](<L015 - Olot - UAB Bellaterra.pdf>) | L015 | 2022-09-16 | [pdf_comarques_pdf39.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf39.pdf), [pdf_comarques_pdf76.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf76.pdf), [pdf_comarques_pdf83.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf83.pdf) |
-| [L018 - Olot - Lloret de Mar](<L018 - Olot - Lloret de Mar.pdf>) | L018 | 2021-11-30 | [pdf_comarques_pdf35.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf35.pdf), [pdf_comarques_pdf60.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf60.pdf) |
-| [L020 - Camprodon - Barcelona](<L020 - Camprodon - Barcelona.pdf>) | L020 | 2026-01-22 | [pdf_comarques_pdf18.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf18.pdf), [pdf_comarques_pdf81.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf81.pdf) |
-| [L021 - Setcases - Campdevànol](<L021 - Setcases - Campdevànol.pdf>) | L021 | 2026-10-08 | [pdf_comarques_pdf28.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf28.pdf) |
-| [L023 - Olot - Camprodon](<L023 - Olot - Camprodon.pdf>) | L023 | 2026-10-23 | [pdf_comarques_pdf27.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf27.pdf), [pdf_comarques_pdf54.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf54.pdf) |
-| [L025 - Camprodon - Prats de Molló](<L025 - Camprodon - Prats de Molló.pdf>) | L025 | 2026-10-21 | [pdf_comarques_pdf134.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf134.pdf) |
-| [L027 - Olot - UAB Bellaterra](<L027 - Olot - UAB Bellaterra.pdf>) | L027 | 2022-09-16 | [pdf_comarques_pdf40.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf40.pdf), [pdf_comarques_pdf82.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf82.pdf) |
-| [L028 - Girona - Lleida](<L028 - Girona - Lleida.pdf>) | L028 | 2026-07-06 | [pdf_linies28.pdf](https://www.teisa-bus.com/pdf/pdf_linies28.pdf) |
-| [L029 - Banyoles - Figueres](<L029 - Banyoles - Figueres.pdf>) | L029 | 2022-02-23 | [pdf_comarques_pdf41.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf41.pdf), [pdf_comarques_pdf72.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf72.pdf) |
-| [L032 - Girona - Llívia](<L032 - Girona - Llívia.pdf>) | L032 | 2025-01-30 | [pdf_comarques_pdf25.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf25.pdf), [pdf_comarques_pdf49.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf49.pdf), [pdf_comarques_pdf69.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf69.pdf) |
-| [L036 - Olot - Montagut](<L036 - Olot - Montagut.pdf>) | L036 | sense data | [pdf_comarques_pdf36.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf36.pdf) |
-| [L037 - Bus Transversal de la Garrotxa](<L037 - Bus Transversal de la Garrotxa.pdf>) | L037 | 2026-10-26 | [pdf_comarques_pdf29.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf29.pdf) |
-| [L039 - Amer - Sils](<L039 - Amer - Sils.pdf>) | L039 | 2023-04-12 | [pdf_comarques_pdf45.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf45.pdf) |
-| [L041 - Girona - Palafrugell](<L041 - Girona - Palafrugell.pdf>) | L041 | 2025-08-18 | [pdf_comarques_pdf70.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf70.pdf), [pdf_comarques_pdf80.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf80.pdf), [pdf_comarques_pdf92.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf92.pdf) |
-| [L042, L080 - Les Preses - Santa Pau](<L042, L080 - Les Preses - Santa Pau.pdf>) | L042, L080 | 2026-09-03 | [pdf_comarques_pdf141.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf141.pdf), [pdf_comarques_pdf149.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf149.pdf) |
-| [L043 - Vilarig - Figueres](<L043 - Vilarig - Figueres.pdf>) | L043 | 2020-09-15 | [pdf_comarques_pdf44.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf44.pdf) |
-| [L046 - Olot - Barcelona](<L046 - Olot - Barcelona.pdf>) | L046 | 2026-01-26 | [pdf_comarques_pdf157.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf157.pdf), [pdf_comarques_pdf158.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf158.pdf) |
-| [L048 - Girona - Caldes de Malavella](<L048 - Girona - Caldes de Malavella.pdf>) | L048 | 2022-09-28 | [pdf_comarques_pdf46.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf46.pdf), [pdf_comarques_pdf71.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf71.pdf) |
-| [L052 - Bus Pla de l'Estany](<L052 - Bus Pla de l'Estany.pdf>) | L052 | 2014-04-09 | [pdf_comarques_pdf77.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf77.pdf) |
-| [L053 - Bus Banyoles](<L053 - Bus Banyoles.pdf>) | L053 | 2024-02-19 | [pdf_comarques_pdf78.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf78.pdf) |
-| [L057 - Olot - Vic](<L057 - Olot - Vic.pdf>) | L057 | 2025-10-27 | [pdf_comarques_pdf155.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf155.pdf), [pdf_comarques_pdf156.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf156.pdf) |
-| [L059 - Camprodon - Vallter 2000](<L059 - Camprodon - Vallter 2000.pdf>) | L059 | 2026-02-03 | [pdf_comarques_pdf118.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf118.pdf), [pdf_comarques_pdf123.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf123.pdf), [pdf_linies64.pdf](https://www.teisa-bus.com/pdf/pdf_linies64.pdf) |
-| [L063 - Girona - Sant Gregori](<L063 - Girona - Sant Gregori.pdf>) | L063 | 2026-12-04 | [pdf_comarques_pdf101.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf101.pdf) |
-| [L073 - Figueres - Sant Llorenç de Cerdans](<L073 - Figueres - Sant Llorenç de Cerdans.pdf>) | L073 | 2021-06-01 | [pdf_comarques_pdf126.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf126.pdf) |
-| [L074 - Figueres - C.P. Puig de les Basses](<L074 - Figueres - C.P. Puig de les Basses.pdf>) | L074 | 2021-04-19 | [pdf_comarques_pdf128.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf128.pdf) |
-| [L076 - Figueres - El Voló](<L076 - Figueres - El Voló.pdf>) | L076 | 2026-06-16 | [pdf_comarques_pdf127.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf127.pdf) |
-| [L078 - Bicibus](<L078 - Bicibus.pdf>) | L078 | 2024-12-03 | [pdf_comarques_pdf137.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf137.pdf), [pdf_comarques_pdf145.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf145.pdf), [pdf_comarques_pdf146.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf146.pdf), [pdf_comarques_pdf147.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf147.pdf), [pdf_linies71.pdf](https://www.teisa-bus.com/pdf/pdf_linies71.pdf) |
-| [L081 - Hostalric - Vic](<L081 - Hostalric - Vic.pdf>) | L081 | 2025-12-23 | [pdf_comarques_pdf153.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf153.pdf) |
-| [L1, L2 - Roses - Santa Margarida i Almadrava](<L1, L2 - Roses - Santa Margarida i Almadrava.pdf>) | L1, L2 | 2026-06-04 | [pdf_comarques_pdf164.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf164.pdf), [pdf_linies85.pdf](https://www.teisa-bus.com/pdf/pdf_linies85.pdf), [pdf_linies88.pdf](https://www.teisa-bus.com/pdf/pdf_linies88.pdf), [pdf_linies89.pdf](https://www.teisa-bus.com/pdf/pdf_linies89.pdf) |
-| [L104 - Breda - Santa Coloma de Farners](<L104 - Breda - Santa Coloma de Farners.pdf>) | L104 | 2025-02-03 | [pdf_comarques_pdf125.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf125.pdf) |
-| [L121 - Figueres circular](<L121 - Figueres circular.pdf>) | L121 | 2026-06-04 | [pdf_comarques_pdf162.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf162.pdf) |
-| [L122, L123 - Figueres - Polígons i Logis Empordà](<L122, L123 - Figueres - Polígons i Logis Empordà.pdf>) | L122, L123 | 2026-11-24 | [pdf_comarques_pdf163.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf163.pdf) |
-| [L3 - Girona - Salt](<L3 - Girona - Salt.pdf>) | L3 | 2026-01-13 | [pdf_linies4.pdf](https://www.teisa-bus.com/pdf/pdf_linies4.pdf) |
-| [L4 - Girona - Salt](<L4 - Girona - Salt.pdf>) | L4 | 2026-09-01 | [pdf_linies91.pdf](https://www.teisa-bus.com/pdf/pdf_linies91.pdf) |
-| [L5 - Vilafant - Figueres](<L5 - Vilafant - Figueres.pdf>) | L5 | 2023-01-04 | [pdf_comarques_pdf139.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf139.pdf) |
-| [L6, L16 - Sant Julià de Ramis - Girona](<L6, L16 - Sant Julià de Ramis - Girona.pdf>) | L6, L16 | 2026-11-11 | [pdf_linies7.pdf](https://www.teisa-bus.com/pdf/pdf_linies7.pdf) |
-| [L9 - Salt - Girona](<L9 - Salt - Girona.pdf>) | L9 | 2026-10-13 | [pdf_linies92.pdf](https://www.teisa-bus.com/pdf/pdf_linies92.pdf) |
-| [LA - Les Tries - Bonavista](<LA - Les Tries - Bonavista.pdf>) | LA | 2025-03-10 | [pdf_linies41.pdf](https://www.teisa-bus.com/pdf/pdf_linies41.pdf) |
-| [LB - Sant Miquel - Pla de Dalt](<LB - Sant Miquel - Pla de Dalt.pdf>) | LB | 2025-03-10 | [pdf_linies43.pdf](https://www.teisa-bus.com/pdf/pdf_linies43.pdf) |
-| [LC - Les Tries - Hostal del Sol](<LC - Les Tries - Hostal del Sol.pdf>) | LC | 2025-03-10 | [pdf_linies42.pdf](https://www.teisa-bus.com/pdf/pdf_linies42.pdf) |
-| [LD - Sant Pere Màrtir - Hospital](<LD - Sant Pere Màrtir - Hospital.pdf>) | LD | 2025-03-10 | [pdf_linies40.pdf](https://www.teisa-bus.com/pdf/pdf_linies40.pdf) |
-| [Nadal 2026 - Horaris especials](<Nadal 2026 - Horaris especials.pdf>) | — | 2026-12-11 | [pdf_actualitat1500.pdf](https://www.teisa-bus.com/pdf/pdf_actualitat1500.pdf) |
-| [Ripoll - Les Llosses](<Ripoll - Les Llosses.pdf>) | — | 2013-11-20 | [pdf_comarques_pdf90.pdf](https://www.teisa-bus.com/pdf/pdf_comarques_pdf90.pdf) |
+| Fitxer | Línies al GTFS | Data |
+| --- | --- | --- |
+| [AVE - Figueres - Estació AVE](<AVE - Figueres - Estació AVE.pdf>) | AVE | 2026-11-09 |
+| [Clic.cat Garrotxa - R1 - Olot - La Vall d'en Bas](<Clic.cat Garrotxa - R1 - Olot - La Vall d'en Bas.pdf>) | GX1 (R1) | 2022-06-27 |
+| [Clic.cat Gironès - R1, R2, R3 - Girona - Sant Julià de Ramis, Campdorà i Llorà](<Clic.cat Gironès - R1, R2, R3 - Girona - Sant Julià de Ramis, Campdorà i Llorà.pdf>) | GI1 (R1), GI2 (R2), GI3 (R3) | 2024-10-03 |
+| [Clic.cat Pla de l'Estany - R1, R2, R3 - Banyoles - Mieres, Vilavenut i Can Puig](<Clic.cat Pla de l'Estany - R1, R2, R3 - Banyoles - Mieres, Vilavenut i Can Puig.pdf>) | PE1 (R1), PE2 (R2), PE3 (R3) | 2021-02-15 |
+| [Clic.cat Ripollès - R1, R2, R3, R4, R5 - Camprodon i Ripoll](<Clic.cat Ripollès - R1, R2, R3, R4, R5 - Camprodon i Ripoll.pdf>) | RP1 (R1), RP2 (R2), RP3 (R3), RP4 (R4), RP5 (R5) | 2025-09-12 |
+| [Clic.cat Vall del Llémena - R1, R2 - Sant Gregori - Sant Aniol de Finestres i Canet d'Adri](<Clic.cat Vall del Llémena - R1, R2 - Sant Gregori - Sant Aniol de Finestres i Canet d'Adri.pdf>) | VL1 (R1), VL2 (R2) | 2026-04-13 |
+| [Demanda - GX2 - Sant Aniol de Finestres - Les Planes d'Hostoles](<Demanda - GX2 - Sant Aniol de Finestres - Les Planes d'Hostoles.pdf>) | GX2 | 2024-05-13 |
+| [Demanda - L026, L031, L068 - Serveis de mercat a la Garrotxa](<Demanda - L026, L031, L068 - Serveis de mercat a la Garrotxa.pdf>) | L026, L031, L068 | 2021-10-06 |
+| [Demanda - PE4 - Banyoles - Veïnat de Fares](<Demanda - PE4 - Banyoles - Veïnat de Fares.pdf>) | PE4 | 2014-09-15 |
+| [Demanda - SE1 - Caldes de Malavella - Sant Andreu Salou](<Demanda - SE1 - Caldes de Malavella - Sant Andreu Salou.pdf>) | SE1 | 2014-09-15 |
+| [Groga, Verda, Vermella - Castelló d'Empúries - Empuriabrava](<Groga, Verda, Vermella - Castelló d'Empúries - Empuriabrava.pdf>) | Groga, Verda, Vermella | 2026-07-31 |
+| [L001 - Girona - Olot](<L001 - Girona - Olot.pdf>) | L001 | 2026-04-22 |
+| [L002, L022 - Girona - Ripoll](<L002, L022 - Girona - Ripoll.pdf>) | L002, L022 | 2026-04-22 |
+| [L003, L064, L065, L066, L067, L069 - Girona - Santa Coloma, Sant Hilari, Breda, Sant Celoni i Barcelona](<L003, L064, L065, L066, L067, L069 - Girona - Santa Coloma, Sant Hilari, Breda, Sant Celoni i Barcelona.pdf>) | L003, L064, L065, L066, L067, L069 | 2026-11-16 |
+| [L004 - Olot - Figueres](<L004 - Olot - Figueres.pdf>) | L004 | 2024-03-28 |
+| [L005, L062 - Girona - Olot i Osor](<L005, L062 - Girona - Olot i Osor.pdf>) | L005, L062 | 2025-07-23 |
+| [L008 - Lladó - Figueres](<L008 - Lladó - Figueres.pdf>) | L008 | 2020-09-07 |
+| [L009 - Olot - Barcelona](<L009 - Olot - Barcelona.pdf>) | L009 | 2026-01-26 |
+| [L010 - Olot - Barcelona](<L010 - Olot - Barcelona.pdf>) | L010 | 2026-07-22 |
+| [L011, L038 - Girona - S'Agaró i Platja d'Aro](<L011, L038 - Girona - S'Agaró i Platja d'Aro.pdf>) | L011, L038 | 2025-10-03 |
+| [L015 - Olot - UAB Bellaterra](<L015 - Olot - UAB Bellaterra.pdf>) | L015 | 2022-09-16 |
+| [L018 - Olot - Lloret de Mar](<L018 - Olot - Lloret de Mar.pdf>) | L018 | 2021-11-30 |
+| [L020 - Camprodon - Barcelona](<L020 - Camprodon - Barcelona.pdf>) | L020 | 2026-01-22 |
+| [L021 - Setcases - Campdevànol](<L021 - Setcases - Campdevànol.pdf>) | L021 | 2026-10-08 |
+| [L023 - Olot - Camprodon](<L023 - Olot - Camprodon.pdf>) | L023 | 2026-10-23 |
+| [L025 - Camprodon - Prats de Molló](<L025 - Camprodon - Prats de Molló.pdf>) | L025 | 2026-10-21 |
+| [L027 - Olot - UAB Bellaterra](<L027 - Olot - UAB Bellaterra.pdf>) | L027 | 2022-09-16 |
+| [L028 - Girona - Lleida](<L028 - Girona - Lleida.pdf>) | L028 | 2026-07-06 |
+| [L029 - Banyoles - Figueres](<L029 - Banyoles - Figueres.pdf>) | L029 | 2022-02-23 |
+| [L032 - Girona - Llívia](<L032 - Girona - Llívia.pdf>) | L032 | 2025-01-30 |
+| [L036 - Olot - Montagut](<L036 - Olot - Montagut.pdf>) | L036 | sense data |
+| [L037 - Bus Transversal de la Garrotxa](<L037 - Bus Transversal de la Garrotxa.pdf>) | L037 | 2026-10-26 |
+| [L039 - Amer - Sils](<L039 - Amer - Sils.pdf>) | L039 | 2023-04-12 |
+| [L041 - Girona - Palafrugell](<L041 - Girona - Palafrugell.pdf>) | L041 | 2025-08-18 |
+| [L042, L080 - Les Preses - Santa Pau](<L042, L080 - Les Preses - Santa Pau.pdf>) | L042, L080 | 2026-09-03 |
+| [L043 - Vilarig - Figueres](<L043 - Vilarig - Figueres.pdf>) | L043 | 2020-09-15 |
+| [L046 - Olot - Barcelona](<L046 - Olot - Barcelona.pdf>) | L046 | 2026-01-26 |
+| [L048 - Girona - Caldes de Malavella](<L048 - Girona - Caldes de Malavella.pdf>) | L048 | 2022-09-28 |
+| [L052 - Bus Pla de l'Estany](<L052 - Bus Pla de l'Estany.pdf>) | L052 | 2014-04-09 |
+| [L053 - Bus Banyoles](<L053 - Bus Banyoles.pdf>) | L053 | 2024-02-19 |
+| [L057 - Olot - Vic](<L057 - Olot - Vic.pdf>) | L057 | 2025-10-27 |
+| [L059 - Camprodon - Vallter 2000](<L059 - Camprodon - Vallter 2000.pdf>) | L059 | 2026-02-03 |
+| [L063 - Girona - Sant Gregori](<L063 - Girona - Sant Gregori.pdf>) | L063 | 2026-12-04 |
+| [L073 - Figueres - Sant Llorenç de Cerdans](<L073 - Figueres - Sant Llorenç de Cerdans.pdf>) | L073 | 2021-06-01 |
+| [L074 - Figueres - C.P. Puig de les Basses](<L074 - Figueres - C.P. Puig de les Basses.pdf>) | L074 | 2021-04-19 |
+| [L076 - Figueres - El Voló](<L076 - Figueres - El Voló.pdf>) | L076 | 2026-06-16 |
+| [L078 - Bicibus](<L078 - Bicibus.pdf>) | L078 | 2024-12-03 |
+| [L081 - Hostalric - Vic](<L081 - Hostalric - Vic.pdf>) | L081 | 2025-12-23 |
+| [L1, L2 - Roses - Santa Margarida i Almadrava](<L1, L2 - Roses - Santa Margarida i Almadrava.pdf>) | L1, L2 | 2026-06-04 |
+| [L104 - Breda - Santa Coloma de Farners](<L104 - Breda - Santa Coloma de Farners.pdf>) | L104 | 2025-02-03 |
+| [L121 - Figueres circular](<L121 - Figueres circular.pdf>) | L121 | 2026-06-04 |
+| [L122, L123 - Figueres - Polígons i Logis Empordà](<L122, L123 - Figueres - Polígons i Logis Empordà.pdf>) | L122, L123 | 2026-11-24 |
+| [L3 - Girona - Salt](<L3 - Girona - Salt.pdf>) | L3 | 2026-01-13 |
+| [L4 - Girona - Salt](<L4 - Girona - Salt.pdf>) | L4 | 2026-09-01 |
+| [L5 - Vilafant - Figueres](<L5 - Vilafant - Figueres.pdf>) | L5 | 2023-01-04 |
+| [L6, L16 - Sant Julià de Ramis - Girona](<L6, L16 - Sant Julià de Ramis - Girona.pdf>) | L6, L16 | 2026-11-11 |
+| [L9 - Salt - Girona](<L9 - Salt - Girona.pdf>) | L9 | 2026-10-13 |
+| [LA - Les Tries - Bonavista](<LA - Les Tries - Bonavista.pdf>) | LA | 2025-03-10 |
+| [LB - Sant Miquel - Pla de Dalt](<LB - Sant Miquel - Pla de Dalt.pdf>) | LB | 2025-03-10 |
+| [LC - Les Tries - Hostal del Sol](<LC - Les Tries - Hostal del Sol.pdf>) | LC | 2025-03-10 |
+| [LD - Sant Pere Màrtir - Hospital](<LD - Sant Pere Màrtir - Hospital.pdf>) | LD | 2025-03-10 |
+| [Nadal 2026 - Horaris especials](<Nadal 2026 - Horaris especials.pdf>) | — | 2026-12-11 |
+| [Ripoll - Les Llosses](<Ripoll - Les Llosses.pdf>) | — | 2013-11-20 |

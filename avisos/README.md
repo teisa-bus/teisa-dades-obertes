@@ -6,6 +6,7 @@ Avisos vigents publicats a l'apartat [Actualitat](https://www.teisa-bus.com/ca/a
 - **Vigent**: afectació temporal en curs o futura, o canvi que encara no ha entrat en vigor. Quan un avís deixa de ser vigent, passa a la carpeta `arxiu/`.
 - **Sense PDF**: alguns avisos no tenen PDF al web. En aquest cas només hi ha l'enllaç a l'avís.
 - **Data de revisió**: 16/12/2026.
+- **Darrer avís revisat al web: núm. 1502.** Els avisos amb un número més alt encara no s'han revisat.
 
 | Data | Núm. | Títol | Línies | Vigència | Document |
 | --- | --- | --- | --- | --- | --- |
