@@ -18,6 +18,16 @@ Els enllaços següents apunten sempre a la darrera versió:
 - Els canvis de cada versió són al [CHANGELOG.md](CHANGELOG.md).
 - Per rebre un avís quan es publiqui una versió nova, feu *Watch → Custom → Releases* en aquest repositori.
 
+## Avisos de servei (GTFS-Realtime)
+
+Els avisos vigents que afecten el servei (parades anul·lades o traslladades, desviaments, retards, horaris especials…) es publiquen en format [GTFS-Realtime](https://gtfs.org/documentation/realtime/) (*Service Alerts*):
+
+<https://teisa-bus.github.io/teisa-dades-obertes/alertes.pb>
+
+- El feed es regenera cada 12 hores a partir de [avisos/alertes.json](avisos/alertes.json). Els avisos caducats en surten sols.
+- Els identificadors de línia (`route_id`) i parada (`stop_id`) són els del GTFS publicat.
+- Els textos són en català i cada avís enllaça a la seva pàgina del web de TEISA.
+
 ## Contingut del repositori
 
 | Carpeta o fitxer | Contingut |
@@ -25,7 +35,7 @@ Els enllaços següents apunten sempre a la darrera versió:
 | [gtfs/](gtfs/) | Fitxers `.txt` de la darrera versió de GTFS Teisa |
 | [gtfs-flex/](gtfs-flex/) | Fitxers `.txt` de la darrera versió de GTFS Flex Teisa |
 | [horaris/](horaris/) | PDF d'horaris publicats al web, amb el nom de les línies ([README](horaris/README.md)) |
-| [avisos/](avisos/) | Avisos vigents publicats al web ([README](avisos/README.md)) |
+| [avisos/](avisos/) | Avisos vigents publicats al web i `alertes.json`, la font del feed GTFS-Realtime ([README](avisos/README.md)) |
 | [documents/](documents/) | Carta de serveis, polítiques i informació per als usuaris ([README](documents/README.md)) |
 | [CHANGELOG.md](CHANGELOG.md) | Canvis de cada versió del GTFS, la més nova a dalt |
 | [LICENSE](LICENSE) | Text de la llicència CC BY 4.0 |

@@ -8,6 +8,22 @@ Avisos vigents publicats a l'apartat [Actualitat](https://www.teisa-bus.com/ca/a
 - **Data de revisió**: 16/12/2026.
 - **Darrer avís revisat al web: núm. 1502.** Els avisos amb un número més alt encara no s'han revisat.
 
+## Avisos estructurats i feed GTFS-Realtime
+
+[alertes.json](alertes.json) recull en format estructurat els avisos vigents que afecten el servei: línies, parades o horaris. No hi van els de tarifes ni d'oficines. A partir d'aquest fitxer, cada 12 hores es genera el feed GTFS-Realtime (*Service Alerts*) <https://teisa-bus.github.io/teisa-dades-obertes/alertes.pb>, del qual els avisos caducats surten sols.
+
+| Camp | Contingut |
+| --- | --- |
+| `id`, `avis` | Identificador de l'alerta i número de l'avís al web |
+| `url` | Pàgina de l'avís al web de TEISA |
+| `periodes` | Períodes de vigència (`inici` i `final`, ISO 8601 amb zona horària; `final` buit vol dir fins a nou avís) |
+| `causa`, `efecte` | Valors de GTFS-Realtime (per exemple, `CONSTRUCTION` i `STOP_MOVED`) |
+| `afecta` | Empresa (`agency_id`), línies (`route_id`) i parades (`stop_id`) del GTFS publicat |
+| `titol`, `text` | Resum de l'avís, en català |
+| `nota` | Aclariments sobre com s'ha interpretat l'avís; no va al feed |
+
+## Avisos vigents
+
 | Data | Núm. | Títol | Línies | Vigència | Document |
 | --- | --- | --- | --- | --- | --- |
 | 16/12/2026 | [1502](https://www.teisa-bus.com/ca/actualitat/novetatsl6reactivacioparadesplpompeufabraiplmercatdellleo/1/1502) | Novetats L6 (reactivació parades pl. Pompeu Fabra i pl. Mercat del Lleó) | L6 | Des del 21/12/2026 | [PDF](<2026-12-16 - 1502 - Novetats L6 (reactivació parades pl. Pompeu Fabra i pl. Mercat del Lleó).pdf>) |

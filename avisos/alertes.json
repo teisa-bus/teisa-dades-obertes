@@ -1,0 +1,81 @@
+{
+ "descripcio": "Avisos de servei vigents en format estructurat, a partir dels avisos del web de TEISA. És la font del feed GTFS-Realtime (Service Alerts) https://teisa-bus.github.io/teisa-dades-obertes/alertes.pb. Els identificadors route_id i stop_id són els del GTFS de la carpeta gtfs/.",
+ "alertes": [
+  {
+   "id": "1424",
+   "avis": 1424,
+   "url": "https://www.teisa-bus.com/ca/actualitat/afectacionsl6obresplpompeufabra/1/1424",
+   "periodes": [{"inici": "2026-08-03T00:00:00+02:00", "final": "2026-12-21T00:00:00+01:00"}],
+   "causa": "CONSTRUCTION",
+   "efecte": "STOP_MOVED",
+   "afecta": [
+    {"route_id": "420", "stop_id": "5738"},
+    {"route_id": "420", "stop_id": "5715"}
+   ],
+   "titol": "L6: parades de la pl. Pompeu Fabra i del Mercat del Lleó traslladades",
+   "text": "Per obres, l'L6 no fa les parades de la pl. Pompeu Fabra i del Mercat del Lleó (sentit Vila-roja). Hi ha una parada provisional a l'av. Jaume I, 76, davant de la comissaria dels Mossos d'Esquadra. Des del dilluns 21 de desembre es tornen a fer les parades habituals (avís 1502).",
+   "nota": "El final ve de l'avís 1502."
+  },
+  {
+   "id": "1354",
+   "avis": 1354,
+   "url": "https://www.teisa-bus.com/ca/actualitat/paradesanulladesl6direcciocorreus/1/1354",
+   "periodes": [{"inici": "2026-02-23T00:00:00+01:00", "final": null}],
+   "causa": "MAINTENANCE",
+   "efecte": "STOP_MOVED",
+   "afecta": [
+    {"route_id": "420", "stop_id": "5751"},
+    {"route_id": "420", "stop_id": "5749"}
+   ],
+   "titol": "L6: parades de la Pujada de les Pedreres i l'av. Sant Francesc anul·lades",
+   "text": "Les parades de la Pujada de les Pedreres i l'av. Sant Francesc (sentit Correus) estan anul·lades fins a nou avís. L'L6 fa parada davant de la comissaria dels Mossos d'Esquadra, a l'av. Jaume I."
+  },
+  {
+   "id": "1486",
+   "avis": 1486,
+   "url": "https://www.teisa-bus.com/ca/actualitat/retardssantceloniobresc35/1/1486",
+   "periodes": [{"inici": "2026-11-23T00:00:00+01:00", "final": "2027-03-23T00:00:00+01:00"}],
+   "causa": "CONSTRUCTION",
+   "efecte": "SIGNIFICANT_DELAYS",
+   "afecta": [
+    {"route_id": "1625"},
+    {"route_id": "1652"},
+    {"route_id": "1623"}
+   ],
+   "titol": "Retards a Sant Celoni per obres a la C-35",
+   "text": "Des del 23 de novembre i durant 4 mesos hi ha obres a la C-35 entre les entrades de Ponent i de Llevant de Sant Celoni. Les línies que hi circulen poden tenir retards.",
+   "nota": "Final deduït: l'avís diu «durant 4 mesos». Línies: les que paren a Sant Celoni segons el GTFS (L065, L066 i L067)."
+  },
+  {
+   "id": "1500",
+   "avis": 1500,
+   "url": "https://www.teisa-bus.com/ca/actualitat/horarisespecialsdenadal2026/1/1500",
+   "periodes": [
+    {"inici": "2026-12-25T00:00:00+01:00", "final": "2026-12-26T00:00:00+01:00"},
+    {"inici": "2027-01-01T00:00:00+01:00", "final": "2027-01-02T00:00:00+01:00"},
+    {"inici": "2027-01-06T00:00:00+01:00", "final": "2027-01-07T00:00:00+01:00"}
+   ],
+   "causa": "HOLIDAY",
+   "efecte": "MODIFIED_SERVICE",
+   "afecta": [{"agency_id": "98"}],
+   "titol": "Horaris especials de Nadal",
+   "text": "Els dies 25 de desembre, 1 de gener i 6 de gener hi ha horaris especials de Nadal. Consulteu-los al web de TEISA."
+  },
+  {
+   "id": "1501",
+   "avis": 1501,
+   "url": "https://www.teisa-bus.com/ca/actualitat/serveisolotestudiantsbarcelonaiuabfestesdenadal/1/1501",
+   "periodes": [{"inici": "2026-12-15T00:00:00+01:00", "final": "2027-01-16T00:00:00+01:00"}],
+   "causa": "HOLIDAY",
+   "efecte": "REDUCED_SERVICE",
+   "afecta": [
+    {"route_id": "1645"},
+    {"route_id": "1641"},
+    {"route_id": "1638"},
+    {"route_id": "1642"}
+   ],
+   "titol": "Serveis d'estudiants d'Olot per Nadal",
+   "text": "Els serveis especials per a estudiants de les línies Olot - Barcelona i Olot - UAB no circulen durant les festes. Últims serveis: 20:30 Olot - Barcelona per Amer, diumenge 13 de desembre; 14:15 Bellaterra - Olot (per Amer i per Banyoles) i 20:30 Barcelona - Olot per Banyoles, divendres 18 de desembre. Es reprenen: 19:30 Olot - Bellaterra per Amer i 20:30 Olot - Barcelona per Amer, diumenge 10 de gener; 06:30 Olot - Bellaterra (per Amer i per Banyoles), dilluns 11 de gener; 20:30 Barcelona - Olot per Banyoles, divendres 15 de gener."
+  }
+ ]
+}
