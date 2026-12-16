@@ -1,0 +1,2 @@
+agency_url,agency_name,agency_id,agency_timezone,agency_lang,agency_phone
+https://www.teisa-bus.com,Teisa Interurbans,98,Europe/Madrid,ca,+34 972204868

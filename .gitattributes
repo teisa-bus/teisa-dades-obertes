@@ -1,0 +1,4 @@
+# Les dades GTFS i els PDF es desen byte a byte, sense convertir els finals de línia
+*.txt -text
+*.pdf binary
+*.zip binary

@@ -1,0 +1,12 @@
+booking_rule_id,booking_type,prior_notice_duration_min,prior_notice_last_day,prior_notice_last_time,prior_notice_service_id,message,phone_number,info_url
+D15H,2,,1,15:00:00,6097,"Cal reserva prèvia el dia feiner anterior, abans de les 15 h, trucant al 972 260 196.",+34 972260196,https://www.teisa-bus.com
+D17H_GX,2,,1,17:00:00,6097,"Cal reserva prèvia abans de les 17 h del dia laborable anterior, al 972 26 01 96 o a tad@teisa-bus.com.",+34 972260196,https://www.teisa-bus.com
+D17H_RP,2,,1,17:00:00,6097,Transport a la demanda: cal trucar al 972 74 71 81 abans de les 17 h del dia feiner anterior. Sense reserva el servei no es realitzarà.,+34 972747181,https://www.teisa-bus.com
+D18H_PE,2,,1,18:00:00,6097,Cal trucar al 972 57 00 53 abans de les 18 h del dia laborable anterior al del servei.,+34 972570053,https://www.teisa-bus.com
+D18H_SE,2,,1,18:00:00,6097,Cal trucar al 972 20 48 68 abans de les 18 h del dia laborable anterior al del servei.,+34 972204868,https://www.teisa-bus.com
+GX15,1,15,,,,"Cal reservar amb l'app NEMI com a mínim 15 minuts abans de la sortida de la primera parada de la línia (972 204 868 / 972 260 196, tad@teisa-bus.com).",+34 972260196,https://www.teisa-bus.com
+L053,1,15,,,,Cal reservar com a mínim 15 minuts abans de la sortida de la primera parada de la línia amb l'app NEMI o al 972 57 00 53.,+34 972570053,https://www.teisa-bus.com
+L062,1,1440,,,,"El tram Osor - Anglès només es fa a la demanda: cal reservar plaça al 972 20 48 68 el dia laborable anterior, amb un mínim de 24 h d'antelació.",+34 972204868,https://www.teisa-bus.com
+L081,1,15,,,,Només s'atura a demanda: cal reservar 15 minuts abans de l'inici de la línia amb l'app NEMI.,,https://www.teisa-bus.com
+NEMI15,1,15,,,,"Cal reservar amb l'app NEMI (TAD-TEISA) com a mínim 15 minuts abans de la sortida de la primera parada de la línia, o per telèfon de dilluns a divendres feiners (8-20 h).",+34 972204868,https://www.teisa-bus.com
+NEMI45,1,45,,,,Cal reservar amb l'app NEMI com a mínim 45 minuts abans de la sortida de la primera parada de la línia (972 204 868 / 972 702 095 / 972 74 71 81).,+34 972747181,https://www.teisa-bus.com
