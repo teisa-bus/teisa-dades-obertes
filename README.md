@@ -26,7 +26,7 @@ Els enllaços següents apunten sempre a la darrera versió:
 | [gtfs-flex/](gtfs-flex/) | Fitxers `.txt` de la darrera versió de GTFS Flex Teisa |
 | [horaris/](horaris/) | PDF d'horaris publicats al web, amb el nom de les línies ([README](horaris/README.md)) |
 | [avisos/](avisos/) | Avisos vigents publicats al web ([README](avisos/README.md)) |
-| [documents/](documents/) | Carta de serveis i polítiques publicades al web ([README](documents/README.md)) |
+| [documents/](documents/) | Carta de serveis, polítiques i informació per als usuaris ([README](documents/README.md)) |
 | [CHANGELOG.md](CHANGELOG.md) | Canvis de cada versió del GTFS, la més nova a dalt |
 | [LICENSE](LICENSE) | Text de la llicència CC BY 4.0 |
 
