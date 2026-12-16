@@ -1,6 +1,6 @@
 # Dades obertes de TEISA
 
-Horaris programats de les línies de TEISA en format [GTFS](https://gtfs.org), els PDF d'horaris i els avisos que es publiquen al [web de TEISA](https://www.teisa-bus.com).
+Horaris programats de les línies de TEISA en format [GTFS](https://gtfs.org), i els PDF d'horaris, els avisos i els documents públics que es publiquen al [web de TEISA](https://www.teisa-bus.com).
 
 ## Descàrrega del GTFS
 
@@ -26,22 +26,27 @@ Els enllaços següents apunten sempre a la darrera versió:
 | [gtfs-flex/](gtfs-flex/) | Fitxers `.txt` de la darrera versió de GTFS Flex Teisa |
 | [horaris/](horaris/) | PDF d'horaris publicats al web, amb el nom de les línies ([README](horaris/README.md)) |
 | [avisos/](avisos/) | Avisos vigents publicats al web ([README](avisos/README.md)) |
+| [documents/](documents/) | Carta de serveis i polítiques publicades al web ([README](documents/README.md)) |
 | [CHANGELOG.md](CHANGELOG.md) | Canvis de cada versió del GTFS, la més nova a dalt |
 | [LICENSE](LICENSE) | Text de la llicència CC BY 4.0 |
 
 ## Abast
 
 - El GTFS descriu el servei programat. No inclou les incidències en temps real ni totes les afectacions puntuals, que es publiquen com a avisos.
-- La font oficial dels horaris i dels avisos és el web de TEISA. Si hi ha cap diferència, preval el web.
+- La font oficial dels horaris, dels avisos i dels documents és el web de TEISA. Si hi ha cap diferència, preval el web.
 
 ## Llicència
 
-Les dades i els documents d'aquest repositori es publiquen amb la llicència [Creative Commons Reconeixement 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.ca). Es poden reutilitzar, també amb finalitats comercials, sempre que se'n citi la font:
+- **GTFS, horaris i avisos**: llicència [Creative Commons Reconeixement 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.ca), que trobareu a [LICENSE](LICENSE). Es poden reutilitzar i modificar, també amb finalitats comercials, sempre que se'n citi la font.
+- **Carpeta [documents/](documents/)**: llicència [Creative Commons Reconeixement-SenseObraDerivada 4.0 Internacional (CC BY-ND 4.0)](https://creativecommons.org/licenses/by-nd/4.0/deed.ca), que trobareu a [documents/LICENSE](documents/LICENSE). Es poden copiar i redistribuir sense modificar-los i citant la font.
 
-> Font: TEISA (Transports Elèctrics Interurbans, SA), amb llicència CC BY 4.0.
+Per citar la font:
 
-La llicència no inclou els logotips ni les marques que apareixen als documents.
+> Font: TEISA (Transports Elèctrics Interurbans, SA).
+
+Cap de les dues llicències no inclou els logotips ni les marques que apareixen als documents.
 
 ## Contacte
 
-teisa-bus@teisa-bus.com
+- Telèfon: 972 20 48 68
+- Correu: teisa-bus@teisa-bus.com
