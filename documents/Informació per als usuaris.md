@@ -8,7 +8,7 @@ Recull de la informació per als usuaris que TEISA publica al web, sobretot a [I
 | --- | --- |
 | Informació i horaris | 972 20 48 68 (de dilluns a divendres, de 8 a 20 h) · bot de WhatsApp al 972 20 48 68 |
 | Incidències, retards i avaries | Apartat [Actualitat](https://www.teisa-bus.com/ca/actualitat) del web · @TEISA1920 a X (Twitter) · 972 20 48 68 |
-| Reclamacions, queixes i suggeriments | Telèfon gratuït 900 730 620 · formulari «Suggeriments» d'[Atenció al client](https://www.teisa-bus.com/ca/atencio-client) · qualitat@teisa-bus.com |
+| Reclamacions, queixes i suggeriments | Formulari «Suggeriments» d'[Atenció al client](https://www.teisa-bus.com/ca/atencio-client) · qualitat@teisa-bus.com |
 | Devolucions i indemnitzacions | qualitat@teisa-bus.com, amb totes les dades del viatge |
 | Objectes perduts | [Formulari d'objectes perduts](https://forms.gle/jwgeNV8kpFSedUhz9) |
 | Lloguer d'autocars | [Lloguer d'autocars](https://www.teisa-bus.com/ca/lloguer-autocars) · comercial@teisa-bus.com, indicant el dia, l'hora, el lloc de sortida i d'arribada i el nombre de persones |
