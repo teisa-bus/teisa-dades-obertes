@@ -76,6 +76,18 @@
    ],
    "titol": "Serveis d'estudiants d'Olot per Nadal",
    "text": "Els serveis especials per a estudiants de les línies Olot - Barcelona i Olot - UAB no circulen durant les festes. Últims serveis: 20:30 Olot - Barcelona per Amer, diumenge 13 de desembre; 14:15 Bellaterra - Olot (per Amer i per Banyoles) i 20:30 Barcelona - Olot per Banyoles, divendres 18 de desembre. Es reprenen: 19:30 Olot - Bellaterra per Amer i 20:30 Olot - Barcelona per Amer, diumenge 10 de gener; 06:30 Olot - Bellaterra (per Amer i per Banyoles), dilluns 11 de gener; 20:30 Barcelona - Olot per Banyoles, divendres 15 de gener."
+  },
+  {
+   "id": "1503",
+   "avis": 1503,
+   "url": "https://www.teisa-bus.com/ca/actualitat/labatlloriaparadaanullada19desembre/1/1503",
+   "periodes": [{"inici": "2026-12-19T00:00:00+01:00", "final": "2026-12-20T00:00:00+01:00"}],
+   "causa": "OTHER_CAUSE",
+   "efecte": "STOP_MOVED",
+   "afecta": [{"route_id": "1623", "stop_id": "21503"}],
+   "titol": "La Batllòria: parada anul·lada el 19 de desembre",
+   "text": "Per la Festa Major d'Hivern de la Batllòria, el dissabte 19 de desembre s'anul·la la parada de la Batllòria. Només afecta l'expedició Barcelona - Sant Hilari de les 09:30. S'habilita la parada de la pl. del Mercat de Riells i Viabrea.",
+   "nota": "Línia deduïda: l'expedició Barcelona - Sant Hilari és de l'L067 (route_id 1623). Parada: Sant Celoni - La Batllòria - Carrer Escoles (stop_id 21503). Causa: festa major, sense valor específic a GTFS-Realtime."
   }
  ]
 }
