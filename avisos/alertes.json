@@ -88,6 +88,33 @@
    "titol": "La Batllòria: parada anul·lada el 19 de desembre",
    "text": "Per la Festa Major d'Hivern de la Batllòria, el dissabte 19 de desembre s'anul·la la parada de la Batllòria. Només afecta l'expedició Barcelona - Sant Hilari de les 09:30. S'habilita la parada de la pl. del Mercat de Riells i Viabrea.",
    "nota": "Línia deduïda: l'expedició Barcelona - Sant Hilari és de l'L067 (route_id 1623). Parada: Sant Celoni - La Batllòria - Carrer Escoles (stop_id 21503). Causa: festa major, sense valor específic a GTFS-Realtime."
+  },
+  {
+   "id": "1504",
+   "avis": 1504,
+   "url": "https://www.teisa-bus.com/ca/actualitat/afectacionsl6tallcxuncladesarriadeterdiumenge20desembre/1/1504",
+   "periodes": [{"inici": "2026-12-20T08:00:00+01:00", "final": "2026-12-20T13:00:00+01:00"}],
+   "causa": "DEMONSTRATION",
+   "efecte": "STOP_MOVED",
+   "afecta": [
+    {"route_id": "420", "stop_id": "5763"},
+    {"route_id": "420", "stop_id": "5761"}
+   ],
+   "titol": "L6: parades del c. Xuncla i del pg. Capellades anul·lades el 20 de desembre",
+   "text": "Per la Cursa St. Silvestre Sarrianenca, el diumenge 20 de desembre, de 08:00 a 13:00, es talla el carrer Xuncla de Sarrià de Ter. L'L6 no fa les parades del c. Xuncla i del passeig Capellades. S'habilita una parada alternativa (vegeu el mapa de l'avís).",
+   "nota": "Parades deduïdes: les de l'L6 al c. Xunclà (stop_id 5763) i al pg. Capellades / c. Flaçà (stop_id 5761), totes dues direcció Sant Julià. La parada alternativa només surt en un mapa del PDF."
+  },
+  {
+   "id": "1505",
+   "avis": 1505,
+   "url": "https://www.teisa-bus.com/ca/actualitat/canviubicacioparadalladodilluns21dedesembre/1/1505",
+   "periodes": [{"inici": "2026-12-21T00:00:00+01:00", "final": "2026-12-22T00:00:00+01:00"}],
+   "causa": "CONSTRUCTION",
+   "efecte": "STOP_MOVED",
+   "afecta": [{"route_id": "1647", "stop_id": "21448"}],
+   "titol": "Lladó: parada traslladada el 21 de desembre",
+   "text": "Per obres a l'entrada de Lladó, el dilluns 21 de desembre la parada de la línia Figueres - Lladó es trasllada tot el dia al pàrquing del Cementiri.",
+   "nota": "Línia: L008 Lladó - Figueres (route_id 1647). Parada deduïda: Lladó - Taller Asparó (stop_id 21448), l'única de Lladó al GTFS."
   }
  ]
 }
