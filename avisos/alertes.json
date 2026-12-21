@@ -2,21 +2,6 @@
  "descripcio": "Avisos de servei vigents en format estructurat, a partir dels avisos del web de TEISA. És la font del feed GTFS-Realtime (Service Alerts) https://teisa-bus.github.io/teisa-dades-obertes/alertes.pb. Els identificadors route_id i stop_id són els del GTFS de la carpeta gtfs/.",
  "alertes": [
   {
-   "id": "1424",
-   "avis": 1424,
-   "url": "https://www.teisa-bus.com/ca/actualitat/afectacionsl6obresplpompeufabra/1/1424",
-   "periodes": [{"inici": "2026-08-03T00:00:00+02:00", "final": "2026-12-21T00:00:00+01:00"}],
-   "causa": "CONSTRUCTION",
-   "efecte": "STOP_MOVED",
-   "afecta": [
-    {"route_id": "420", "stop_id": "5738"},
-    {"route_id": "420", "stop_id": "5715"}
-   ],
-   "titol": "L6: parades de la pl. Pompeu Fabra i del Mercat del Lleó traslladades",
-   "text": "Per obres, l'L6 no fa les parades de la pl. Pompeu Fabra i del Mercat del Lleó (sentit Vila-roja). Hi ha una parada provisional a l'av. Jaume I, 76, davant de la comissaria dels Mossos d'Esquadra. Des del dilluns 21 de desembre es tornen a fer les parades habituals (avís 1502).",
-   "nota": "El final ve de l'avís 1502."
-  },
-  {
    "id": "1354",
    "avis": 1354,
    "url": "https://www.teisa-bus.com/ca/actualitat/paradesanulladesl6direcciocorreus/1/1354",
@@ -76,21 +61,6 @@
    ],
    "titol": "Serveis d'estudiants d'Olot per Nadal",
    "text": "Els serveis especials per a estudiants de les línies Olot - Barcelona i Olot - UAB no circulen durant les festes. Últims serveis: 20:30 Olot - Barcelona per Amer, diumenge 13 de desembre; 14:15 Bellaterra - Olot (per Amer i per Banyoles) i 20:30 Barcelona - Olot per Banyoles, divendres 18 de desembre. Es reprenen: 19:30 Olot - Bellaterra per Amer i 20:30 Olot - Barcelona per Amer, diumenge 10 de gener; 06:30 Olot - Bellaterra (per Amer i per Banyoles), dilluns 11 de gener; 20:30 Barcelona - Olot per Banyoles, divendres 15 de gener."
-  },
-  {
-   "id": "1504",
-   "avis": 1504,
-   "url": "https://www.teisa-bus.com/ca/actualitat/afectacionsl6tallcxuncladesarriadeterdiumenge20desembre/1/1504",
-   "periodes": [{"inici": "2026-12-20T08:00:00+01:00", "final": "2026-12-20T13:00:00+01:00"}],
-   "causa": "DEMONSTRATION",
-   "efecte": "STOP_MOVED",
-   "afecta": [
-    {"route_id": "420", "stop_id": "5763"},
-    {"route_id": "420", "stop_id": "5761"}
-   ],
-   "titol": "L6: parades del c. Xuncla i del pg. Capellades anul·lades el 20 de desembre",
-   "text": "Per la Cursa St. Silvestre Sarrianenca, el diumenge 20 de desembre, de 08:00 a 13:00, es talla el carrer Xuncla de Sarrià de Ter. L'L6 no fa les parades del c. Xuncla i del passeig Capellades. S'habilita una parada alternativa (vegeu el mapa de l'avís).",
-   "nota": "Parades deduïdes: les de l'L6 al c. Xunclà (stop_id 5763) i al pg. Capellades / c. Flaçà (stop_id 5761), totes dues direcció Sant Julià. La parada alternativa només surt en un mapa del PDF."
   },
   {
    "id": "1505",
