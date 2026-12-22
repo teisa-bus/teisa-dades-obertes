@@ -61,18 +61,6 @@
    ],
    "titol": "Serveis d'estudiants d'Olot per Nadal",
    "text": "Els serveis especials per a estudiants de les línies Olot - Barcelona i Olot - UAB no circulen durant les festes. Últims serveis: 20:30 Olot - Barcelona per Amer, diumenge 13 de desembre; 14:15 Bellaterra - Olot (per Amer i per Banyoles) i 20:30 Barcelona - Olot per Banyoles, divendres 18 de desembre. Es reprenen: 19:30 Olot - Bellaterra per Amer i 20:30 Olot - Barcelona per Amer, diumenge 10 de gener; 06:30 Olot - Bellaterra (per Amer i per Banyoles), dilluns 11 de gener; 20:30 Barcelona - Olot per Banyoles, divendres 15 de gener."
-  },
-  {
-   "id": "1505",
-   "avis": 1505,
-   "url": "https://www.teisa-bus.com/ca/actualitat/canviubicacioparadalladodilluns21dedesembre/1/1505",
-   "periodes": [{"inici": "2026-12-21T00:00:00+01:00", "final": "2026-12-22T00:00:00+01:00"}],
-   "causa": "CONSTRUCTION",
-   "efecte": "STOP_MOVED",
-   "afecta": [{"route_id": "1647", "stop_id": "21448"}],
-   "titol": "Lladó: parada traslladada el 21 de desembre",
-   "text": "Per obres a l'entrada de Lladó, el dilluns 21 de desembre la parada de la línia Figueres - Lladó es trasllada tot el dia al pàrquing del Cementiri.",
-   "nota": "Línia: L008 Lladó - Figueres (route_id 1647). Parada deduïda: Lladó - Taller Asparó (stop_id 21448), l'única de Lladó al GTFS."
   }
  ]
 }
