@@ -5,7 +5,7 @@ Avisos vigents publicats a l'apartat [Actualitat](https://www.teisa-bus.com/ca/a
 - **Nom**: `AAAA-MM-DD - Núm. - Títol`. La data és la que mostra el web; el número és el de l'avís al web.
 - **Vigent**: afectació temporal en curs o futura, o canvi que encara no ha entrat en vigor. Quan un avís deixa de ser vigent, passa a la carpeta `arxiu/`.
 - **Sense PDF**: alguns avisos no tenen PDF al web. En aquest cas només hi ha l'enllaç a l'avís.
-- **Data de revisió**: 21/12/2026.
+- **Data de revisió**: 22/12/2026.
 - **Darrer avís revisat al web: núm. 1505.** Els avisos amb un número més alt encara no s'han revisat.
 
 ## Avisos estructurats i feed GTFS-Realtime
@@ -26,8 +26,6 @@ Avisos vigents publicats a l'apartat [Actualitat](https://www.teisa-bus.com/ca/a
 
 | Data | Núm. | Títol | Línies | Vigència | Document |
 | --- | --- | --- | --- | --- | --- |
-| 18/12/2026 | [1505](https://www.teisa-bus.com/ca/actualitat/canviubicacioparadalladodilluns21dedesembre/1/1505) | Canvi ubicació parada Lladó (dilluns 21 de desembre) | L008 | 21/12/2026 | [PDF](<2026-12-18 - 1505 - Canvi ubicació parada Lladó (dilluns 21 de desembre).pdf>) |
-| 16/12/2026 | [1502](https://www.teisa-bus.com/ca/actualitat/novetatsl6reactivacioparadesplpompeufabraiplmercatdellleo/1/1502) | Novetats L6 (reactivació parades pl. Pompeu Fabra i pl. Mercat del Lleó) | L6 | Des del 21/12/2026 | [PDF](<2026-12-16 - 1502 - Novetats L6 (reactivació parades pl. Pompeu Fabra i pl. Mercat del Lleó).pdf>) |
 | 15/12/2026 | [1501](https://www.teisa-bus.com/ca/actualitat/serveisolotestudiantsbarcelonaiuabfestesdenadal/1/1501) | Serveis Olot Estudiants (Barcelona i UAB) FESTES DE NADAL | L009, L010, L015, L027 (serveis d'estudiants) | Fins al 15/01/2027 | [PDF](<2026-12-15 - 1501 - Serveis Olot Estudiants (Barcelona i UAB) FESTES DE NADAL.pdf>) |
 | 11/12/2026 | [1500](https://www.teisa-bus.com/ca/actualitat/horarisespecialsdenadal2026/1/1500) | Horaris especials de Nadal 2026 | Diverses (vegeu el PDF) | 25/12/2026, 01/01/2027 i 06/01/2027 | [PDF](<2026-12-11 - 1500 - Horaris especials de Nadal 2026.pdf>) |
 | 30/11/2026 | [1486](https://www.teisa-bus.com/ca/actualitat/retardssantceloniobresc35/1/1486) | Retards Sant Celoni (obres C-35) | Línies amb pas per Sant Celoni | Des del 23/11/2026, durant 4 mesos | Sense PDF |
