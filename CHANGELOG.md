@@ -2,6 +2,12 @@
 
 Versions de GTFS Teisa i GTFS Flex Teisa, la més nova a dalt. Cada versió es pot descarregar des de les [releases](https://github.com/teisa-bus/teisa-dades-obertes/releases). La versió és el `feed_version` de `feed_info.txt`.
 
+## 2027_v3 (22/12/2026)
+
+- **Vigència**: de l'01/11/2026 al 31/12/2027.
+- **L080 Les Preses - Olot - Santa Pau (Rumbus)**: calendari de serveis del 2027, de l'01/01/2027 al 31/12/2027. Les expedicions vermelles circulen del 20 al 29 de març, cada dia del 21 de juny al 31 d'agost, i els caps de setmana i festius indicats de setembre a l'8 de desembre. Sense servei els dies 1 i 6 de gener i 25 i 26 de desembre.
+- **L042 Olot - Santa Pau** (i el tram a demanda Santa Pau - Mieres): calendari del 2027 complet, els dies marcats en gris al mateix horari.
+
 ## 2027_v2 (16/12/2026)
 
 - **Vigència**: de l'01/11/2026 al 31/12/2027.
