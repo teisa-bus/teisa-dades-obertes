@@ -9,7 +9,7 @@ Versió actual de l'horari de cada línia, tal com es publica a l'apartat [Horar
   - La columna «Línies al GTFS» dona l'equivalència de cada horari amb el `route_short_name` del GTFS.
   - Algunes línies regulars tenen un tram o una parada a demanda: L005/L062 (tram Osor - Anglès), L025, L042/L080 (tram Santa Pau - Mieres), L053 i L081. Ho indica el PDF de cada línia.
 - **Data**: data de modificació que porta el mateix PDF.
-- **Comprovació**: el 16/12/2026 tots els fitxers es van contrastar amb els del web, sense diferències.
+- **Comprovació**: el 23/12/2026 tots els fitxers es van contrastar amb els del web, sense diferències.
 
 | Fitxer | Línies al GTFS | Data |
 | --- | --- | --- |
@@ -47,7 +47,7 @@ Versió actual de l'horari de cada línia, tal com es publica a l'apartat [Horar
 | [L037 - Bus Transversal de la Garrotxa](<L037 - Bus Transversal de la Garrotxa.pdf>) | L037 | 2026-10-26 |
 | [L039 - Amer - Sils](<L039 - Amer - Sils.pdf>) | L039 | 2023-04-12 |
 | [L041 - Girona - Palafrugell](<L041 - Girona - Palafrugell.pdf>) | L041 | 2025-08-18 |
-| [L042, L080 - Les Preses - Santa Pau](<L042, L080 - Les Preses - Santa Pau.pdf>) | L042, L080 | 2026-09-03 |
+| [L042, L080 - Les Preses - Santa Pau](<L042, L080 - Les Preses - Santa Pau.pdf>) | L042, L080 | sense data |
 | [L043 - Vilarig - Figueres](<L043 - Vilarig - Figueres.pdf>) | L043 | 2020-09-15 |
 | [L046 - Olot - Barcelona](<L046 - Olot - Barcelona.pdf>) | L046 | 2026-01-26 |
 | [L048 - Girona - Caldes de Malavella](<L048 - Girona - Caldes de Malavella.pdf>) | L048 | 2022-09-28 |
