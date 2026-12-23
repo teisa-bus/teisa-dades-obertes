@@ -36,7 +36,7 @@ route_type,route_id,route_short_name,route_long_name,agency_id,route_color,route
 3,423,L9,Salt (Espai Gironès) - Girona (UdG Montilivi),98,1162ab,ffffff,https://www.teisa-bus.com/pdf/pdf_linies92.pdf
 3,1640,L029,Banyoles - Figueres,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf41.pdf
 3,1623,L067,Sant Hilari Sacalm - Barcelona,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf103.pdf
-3,1622,L068,Maià de Montcal - Beuda - Besalú,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf117.pdf
+3,1622,L068,Maià de Montcal - Beuda - Besalú,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf39.pdf
 3,1621,L076,Figueres - La Jonquera - El Voló,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf127.pdf
 3,1646,L022,Girona - Olot - Ripoll per Sant Joan de les Abadesses,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf24.pdf
 3,1627,L062,Osor - Girona,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf52.pdf
@@ -45,7 +45,7 @@ route_type,route_id,route_short_name,route_long_name,agency_id,route_color,route
 3,1624,L104,Breda - Santa Coloma de Farners,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf125.pdf
 3,1670,L057,Olot - Vic per Bracons,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf155.pdf
 3,1629,L052,Bus Pla de l'Estany,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf77.pdf
-3,1628,L059,Girona - Banyoles - Olot - Camprodon - Vallter2000,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf124.pdf
+3,1628,L059,Girona - Banyoles - Olot - Camprodon - Vallter2000,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf118.pdf
 3,1649,L038,Girona - Aeroport C.B. - Platja d'Aro,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf68.pdf
 3,1648,L053,Bus Banyoles,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf78.pdf
 3,1671,L011,Girona - Sant Feliu de Guíxols - S'Agaró,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf68.pdf
@@ -55,11 +55,11 @@ route_type,route_id,route_short_name,route_long_name,agency_id,route_color,route
 3,1669,L069,Girona - Santa Coloma Farners - Sant Hilari - Arbúcies,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf103.pdf
 3,1668,L036,Olot - Polígon Poliger - Tortellà - Montagut,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf36.pdf
 3,1667,L001,Girona - Olot per Banyoles,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf53.pdf
-3,1665,L031,Olot - Oix,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf117.pdf
+3,1665,L031,Olot - Oix,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf37.pdf
 3,1660,L032,Girona - Olot - Ripoll - Puigcerdà - Llívia,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf25.pdf
 3,1663,L041,Girona - Palamós - Palafrugell (Bus Nocturn),98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf70.pdf
 3,1662,L037,Bus Transversal de la Garrotxa,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf29.pdf
-3,1661,L026,Olot - Batet,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf117.pdf
+3,1661,L026,Olot - Batet,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf35.pdf
 3,1642,L027,Olot - U.A.Bellaterra per Amer,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf40.pdf
 3,1166,L16,Sant Julià de Ramis - Sarrià de Ter - Girona,98,C6178D,ffffff,https://www.teisa-bus.com/pdf/pdf_linies7.pdf
 3,1726,L081,Hostalric - Sant Hilari Sacalm - Vic,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf153.pdf
