@@ -59,4 +59,4 @@ Cap de les dues llicències no inclou els logotips ni les marques que apareixen 
 ## Contacte
 
 - Telèfon: 972 20 48 68
-- Correu: teisa-bus@teisa-bus.com
+- Correu: operacions@teisa-bus.com
