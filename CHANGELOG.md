@@ -2,6 +2,11 @@
 
 Versions de GTFS Teisa i GTFS Flex Teisa, la més nova a dalt. Cada versió es pot descarregar des de les [releases](https://github.com/teisa-bus/teisa-dades-obertes/releases). La versió és el `feed_version` de `feed_info.txt`.
 
+## 2027_v4 (23/12/2026)
+
+- **Vigència**: de l'01/11/2026 al 31/12/2027.
+- **Contacte del feed**: el correu de contacte (`feed_contact_email`) passa a ser operacions@teisa-bus.com. Els horaris i els calendaris no canvien.
+
 ## 2027_v3 (22/12/2026)
 
 - **Vigència**: de l'01/11/2026 al 31/12/2027.
