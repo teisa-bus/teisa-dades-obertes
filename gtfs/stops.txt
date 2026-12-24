@@ -946,3 +946,5 @@ stop_lon,stop_lat,stop_name,stop_code,stop_id,location_type
 2.757977,42.020983,Sant Gregori - La Vileta / Can Vila,,26675,0
 2.765963,42.023208,Sant Gregori - Cartellà (església),,26676,0
 2.821451,41.980376,Girona - Comissaria Mossos d'Esquadra,,26677,0
+3.02158,41.79012,Sant Feliu de Guíxols - Vilartagues (direcció estació),,26678,0
+3.02178,41.79024,Sant Feliu de Guíxols - Vilartagues (direcció Girona),,26679,0
