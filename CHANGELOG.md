@@ -2,6 +2,13 @@
 
 Versions de GTFS Teisa i GTFS Flex Teisa, la més nova a dalt. Cada versió es pot descarregar des de les [releases](https://github.com/teisa-bus/teisa-dades-obertes/releases). La versió és el `feed_version` de `feed_info.txt`.
 
+## 2027_v7 (24/12/2026)
+
+- **Vigència**: de l'01/11/2026 al 31/12/2027.
+- **Codis de parada** (`stop_id` i `stop_code`): el `stop_id` de les 949 parades passa a ser el codi propi de TEISA, el mateix que `stop_code` (per exemple, `P0200` en lloc de `21054`). Si feu servir els `stop_id` d'una versió anterior, els heu d'actualitzar. El nom i la posició de cada parada no canvien, i serveixen per relacionar els identificadors antics amb els nous. El feed d'avisos GTFS-Realtime fa servir els codis nous.
+- **Codis nous**: 506 parades estrenen `stop_code`, del `P0373` al `P0878`. Són les que tenien un codi antic (302), les que no en tenien cap (203) i «Figueres - Rambla (direcció Vilafant)», que compartia el `P0357` amb «Platja d'Aro - Estació d'autobusos». Ara no hi ha cap codi repetit. La resta de `stop_code` no canvien.
+- Els horaris, els calendaris i els `route_id` no canvien.
+
 ## 2027_v6 (24/12/2026)
 
 - **Vigència**: de l'01/11/2026 al 31/12/2027.

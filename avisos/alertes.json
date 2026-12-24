@@ -9,8 +9,8 @@
    "causa": "MAINTENANCE",
    "efecte": "STOP_MOVED",
    "afecta": [
-    {"route_id": "L6", "stop_id": "5751"},
-    {"route_id": "L6", "stop_id": "5749"}
+    {"route_id": "L6", "stop_id": "P0159"},
+    {"route_id": "L6", "stop_id": "P0158"}
    ],
    "titol": "L6: parades de la Pujada de les Pedreres i l'av. Sant Francesc anul·lades",
    "text": "Les parades de la Pujada de les Pedreres i l'av. Sant Francesc (sentit Correus) estan anul·lades fins a nou avís. L'L6 fa parada davant de la comissaria dels Mossos d'Esquadra, a l'av. Jaume I."

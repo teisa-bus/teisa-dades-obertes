@@ -1,950 +1,950 @@
 stop_lon,stop_lat,stop_name,stop_code,stop_id,location_type
-2.498979,42.188524,Olot - Parc dels Ocells - La Rodona,120038,6756,0
-2.74364,42.16742,Serinyà - Rotonda,P0353,21567,0
-2.24577,42.009441,Les Masies de Voltregà - Despujol / Ctra. Sant Hipòlit,99B,21566,0
-2.24566,42.00951,Les Masies de Voltregà - Despujol / Ctra. Sant Hipòlit,99A,21565,0
-2.2451,42.017849,Les Masies de Voltregà - Vinyoles d'Orís,98B,21564,0
-2.75408,41.99077,Sant Gregori - Aparcament Rocapruna,P0369,26470,0
-2.21734,42.10044,Sant Quirze de Besora (direcció Montesquiu),97B,21562,0
-2.80633,41.98977,Girona - c. Roberto Bolaño (sentit Girona),P0371,26472,0
-2.81006,41.99222,Girona - Escola de música Sant Gregori (direcció Girona),P0372,26473,0
-2.483755,42.192723,Olot - Comissaria Mossos d'Esquadra,120005,6729,0
-2.479988,42.184059,Olot - Mas La Creu,120031,6791,0
-2.82341,41.97435,Girona - Emili Grahit - UdG Centre (direcció Salt),619B,21408,0
-2.49756,42.2072,La Vall de Bianya - La Canya - Carrer Esperança (direcció Ripoll),620A,21409,0
-2.6529,41.91944,Brunyola - Sant Martí Sapresa (direcció Anglès),617B,21404,0
-2.5002,42.19342,Olot - Alba Rosa (direcció La Canya),618A,21405,0
-2.82371,41.97419,Girona - Emili Grahit - Església Sant Josep (direcció Quart),619A,21407,0
-2.63993,42.21761,Argelaguer cruïlla (direcció Sant Jaume),615A,21400,0
-2.64116,42.21603,Argelaguer cruïlla (direcció Tortellà),615B,21401,0
-2.77116,42.10442,Porqueres - Carrer Colom,616,21402,0
-2.65354,41.91885,Brunyola - Sant Martí Sapresa (direcció Santa Coloma),617A,21403,0
-2.16924,42.22969,Campdevànol - Pavelló (direcció Ribes),P0205,21089,0
-2.498999,42.188387,Olot - Parc dels Ocells - La Rodona,120037,6758,0
-2.482314,42.176336,Olot - Passeig de Sant Roc,120057,6848,0
-2.75067,42.2063,Maià de Montcal - Cruïlla N260 (direcció Olot),P0090,21151,0
-2.484736,42.179208,Olot - Plaça Catalunya,120048,6842,0
-2.65545,41.74681,Massanes cruïlla - Huijbregts (direcció Hostalric),637A,21431,0
-2.483754,42.180445,Olot - Escola Pia,120084,6840,0
-2.482256,42.176684,Olot - Passeig de Sant Roc,120056,6846,0
-2.48422,42.179038,Olot - Plaça Catalunya,120047,6844,0
-2.45026,42.12931,La Vall d'en Bas - Polígon La Serra (direcció Olot),635B,21430,0
-2.49756,42.197983,Olot - Institut Escola Greda,120002,6723,0
-2.494031,42.184785,Olot - Plaça del Carme,120033,6795,0
-2.493679,42.184348,Olot - Plaça del Carme,120034,6793,0
-2.496851,42.200568,Olot - C. del Conflent,120001,6722,0
-2.73264,41.91186,Vilobí d'Onyar - Sant Dalmai - Can Gros (direcció Girona),P0081,21082,0
-2.496281,42.186644,Olot - Sant Miquel,120036,6799,0
-2.74677,41.90778,Vilobí d'Onyar - Salitja - pl. Major,P0082,21083,0
-2.499505,42.189005,Olot - La Rodona,120014,6753,0
-2.24498,42.017849,Les Masies de Voltregà - Vinyoles d'Orís,98A,21563,0
-2.80643,41.98988,Girona - c. Roberto Bolaño (sentit Sant Gregori),P0370,26471,0
-2.45368,42.21113,La Vall de Bianya - Hostalnou (direcció Ripoll),P0217,21101,0
-2.48398,42.20878,La Vall de Bianya - Llocalou (direcció Olot),P0216,21100,0
-2.44001,42.22176,La Vall de Bianya - Can Pairó (direcció Ripoll),P0219,21103,0
-2.45325,42.21107,La Vall de Bianya - Hostalnou (direcció Olot),P0218,21102,0
-2.73904,41.88805,Vilobí d'Onyar - c. Sant Narcís,P0085,21105,0
-2.21662,42.10092,Sant Quirze de Besora (direcció Sant Hipòlit),97A,21561,0
-2.40948,42.24292,La Vall de Bianya - Sant Salvador de Bianya (direcció Olot),P0222,21107,0
-2.41092,42.24292,La Vall de Bianya - Sant Salvador de Bianya (direcció Ripoll),P0221,21106,0
-2.52725,42.175152,Olot - Batet de la Serra,P0224,21109,0
-2.32631,42.246639,Sant Joan de les Abadesses - Túnel-rotonda,P0223,21108,0
-2.20819,42.10901,Montesquiu (direcció Ripoll),96B,21560,0
-3.02249,41.78085,Sant Feliu de Guíxols - Estació d'autobusos,P0356,21531,0
-2.499494,42.188885,Olot - La Rodona,120015,6754,0
-2.30364,42.19809,Vallfogona de Ripollès - ctra. d'Olot (direcció Olot),P0071,21068,0
-2.21059,42.19569,Ripoll - Font del Sofre (direcció Ripoll),P0072,21069,0
-2.37865,42.20343,Riudaura - La Cantina (direcció Olot),P0069,21066,0
-2.30328,42.1981,Vallfogona de Ripollès - ctra. d'Olot (direcció Ripoll),P0070,21067,0
-2.40779,42.19784,Riudaura - Serrota (direcció Olot),P0067,21064,0
-2.37926,42.20321,Riudaura - La Cantina (direcció Ripoll),P0068,21065,0
-2.819217,41.996586,Girona - Hospital Trueta (direcció Girona),P0148,21062,0
-2.40747,42.19799,Riudaura - Serrota (direcció Ripoll),P0066,21063,0
-2.4173,42.19673,Riudaura - Cruïlla N260z (direcció Olot),P0054,21060,0
-2.819371,41.997322,Girona - Hospital Trueta (direcció Sarrià),P0110,21061,0
-2.781508,41.97247,Salt - c. Joaquim Ruyra (direcció Girona),P0004,5671,0
-2.962186,42.264236,Figueres - c. Col·legi (direcció Figueres),P0195,5778,0
-2.784873,41.97344,Salt - Plaça Jacint Verdaguer (direcció Girona),P0005,5672,0
-2.788231,41.97444,Salt - c. Doctor Ferran (direcció Girona),P0006,5673,0
-2.792721,41.97533,Salt - Ajuntament (direcció Girona),P0007,5674,0
-2.795316,41.97569,Salt - c. Miguel de Cervantes (direcció Girona),P0008,5675,0
-2.798494,41.97613,Salt - Plaça del Veïnat (direcció Girona),P0009,5676,0
-2.79298,41.96876,Salt - Escola Universitària de la Salut i l'Esport (EUSES 2),P0011,5677,0
-2.75046,42.20618,Maià de Montcal - Cruïlla N260 (direcció Figueres),P0089,21150,0
-3.07983,41.858139,Calonge - Supermercat Pijoan,373,21203,0
-2.74274,41.88659,Vilobí d'Onyar - Escola Madrenys (direcció Santa Coloma),P0298,21200,0
-2.946959,42.258181,Vilafant - Rotonda ctra. Olot (direcció Figueres),P0192,5772,0
-2.79605,41.93369,Fornells de la Selva - Polígon Riudellots de la Selva (direcció Riudellots),375A,21206,0
-2.79676,41.93377,Fornells de la Selva - Polígon Fornells de la Selva (direcció Girona),375B,21207,0
-2.76905,41.89912,Vilobí d'Onyar - CIM Selva (direcció aeroport),374A,21204,0
-2.76905,41.89893,Vilobí d'Onyar - CIM Selva (direcció Riudellots),374B,21205,0
-2.9241,42.41963,Cantallops,473,21325,0
-2.82075,42.2209,Cabanelles - Can Vila (direcció Olot),P0096,21198,0
-2.68405,41.904171,Brunyola - Plaça de Brunyola,P0297,21199,0
-2.79074,42.10119,Cornellà del Terri - Borgonyà - Xocolates Torres (direcció Girona),P0350,21456,0
-2.95215,42.25925,Vilafant - av. Maria Torres (direcció Figueres),P0292,21192,0
-2.94023,42.25089,Vilafant - Ajuntament / Obres Públiques (direcció Figueres),P0293,21193,0
-2.89935,42.23982,Vilanant - Cruïlla ctra. Taravaus (direcció Olot),P0197,21190,0
-2.95211,42.25934,Vilafant - av. Maria Torres (direcció Olot),P0291,21191,0
-2.9547,42.25412,Vilafant - C.A.P. (direcció Figueres),P0296,21196,0
-2.79114,42.10113,Cornellà del Terri - Borgonyà - Sergasa (direcció Banyoles),P0349,21455,0
-2.94,42.25094,Vilafant - Ajuntament / Obres públiques (direcció Avinyonet),P0294,21194,0
-2.95481,42.25401,Vilafant - C.A.P. (direcció Olot),P0295,21195,0
-2.63608,41.95716,Anglès (direcció Olot),43A,21291,0
-2.67424,41.9705,Bescanó - Vilanna (direcció Girona),42B,21290,0
-2.63614,41.95703,Anglès (direcció Santa Coloma),43B,21292,0
-2.62227,41.96916,La Cellera de Ter - Farmàcia (direcció Anglès),44B,21295,0
-2.62206,41.96934,La Cellera de Ter (direcció Olot),44A,21294,0
-2.40931,42.14924,La Vall d'en Bas - Sant Privat d'en Bas,452,21297,0
-2.26522,42.42674,Setcases - Vallter 2000 - Estació esquí,450,21296,0
-2.44439,42.14767,La Vall d'en Bas - Les Olletes (direcció Les Preses),453B,21299,0
-2.88301,42.40124,La Jonquera - C.C. Gran Jonquera (direcció La Jonquera),470A,21321,0
-2.60329,42.01049,Amer (direcció Anglès),46B,21320,0
-2.95888,42.24382,Vilafant - Pavelló,P0183,13669,0
-2.71461,41.82626,Riudarenes - C.A.P. (direcció Sils),68A,21451,0
-2.65514,41.89684,Brunyola cruïlla - Can Merla (direcció Anglès),67B,21450,0
-2.54007,42.05696,Les Planes d'Hostoles,47A,21336,0
-2.54006,42.05686,Les Planes d'Hostoles (direcció Anglès),47B,21337,0
-2.14627,41.37761,Barcelona - Carrer Tarragona 129,644,21442,0
-2.17052,41.39089,Barcelona - Avinguda Gran Via 658,645,21443,0
-2.9205,42.33671,Biure - E.S. Montroig (direcció Jonquera),478A,21332,0
-2.9197,42.33734,Biure - E.S. Montroig (direcció Figueres),478B,21333,0
-2.92113,42.31533,Pont de Molins (direcció Les Escaules),477A,21330,0
-2.92107,42.31527,Pont de Molins (direcció Figueres),477B,21331,0
-2.81613,42.24792,Lladó - Taller Asparó,66,21448,0
-2.6548,41.8922,Brunyola cruïlla - Can Merla (direcció Santa Coloma),67A,21449,0
-2.88378,42.39025,Agullana - Dallas (direcció França),480A,21338,0
-2.88299,42.39302,Agullana - Dallas (direcció Girona),480B,21339,0
-2.819576,41.99375,Girona - Sant Ponç (direcció Sarrià),P0109,5708,0
-2.80237,41.9744,Girona - c. del Turó (direcció Girona),P0104,5704,0
-2.821274,41.9899,Girona - pg. de la Devesa (La Copa),P0108,5707,0
-2.80924,41.9764,Girona - c. Riu Güell (direcció Girona),P0308,20190,0
-2.478105,42.189656,Olot - Estadi Municipal d'Esports,120087,6808,0
-2.83002,41.9741,Girona - c. del Carme 72 (direcció Girona),P0134,13745,0
-2.47354,42.18867,Olot - Av. President Lluís Companys,120090,6806,0
-2.507588,42.19037,Olot - Ctra. Les Tries,120019,6764,0
-2.473504,42.188714,Olot - Av. President Lluís Companys,120088,6804,0
-2.469128,42.187345,Olot - Hospital Nou,120089,6802,0
-2.500582,42.195065,Olot - C. d'Esteve Molas,120082,6800,0
-2.71467,41.76902,Maçanet de la Selva - Mas Altaba cruïlla (direcció Maçanet),639A,21435,0
-2.70076,41.77421,Maçanet de la Selva - Maçanet Residencial - Avinguda dels Arbres (direcció Hostalric),638B,21434,0
-2.56869,42.14624,Santa Pau (direcció Olot),63A,21437,0
-2.71484,41.76914,Maçanet de la Selva - Mas Altaba cruïlla (direcció Residencial),639B,21436,0
-2.84238,41.70126,Lloret de Mar - Estació d'autobusos,84,21538,0
-2.3652,42.30973,Camprodon - Estació d'autobusos,86,21539,0
-2.70104,41.77416,Maçanet de la Selva - Maçanet Residencial - Avinguda dels Arbres (direcció Maçanet),638A,21433,0
-2.65588,41.7472,Massanes cruïlla - Huijbregts (direcció Maçanet),637B,21432,0
-3.04861,41.79176,Platja d'Aro - S'Agaró - Rotonda Avinguda Vall d'Aro,80,21534,0
-2.10313,41.50374,Cerdanyola del Vallès - Universitat Autònoma de Bellaterra - Terminal Sud,82A,21535,0
-2.77746,41.79135,Vidreres - Mercadona (direcció Sils),83A,21536,0
-2.77711,41.79142,Vidreres - Mercadona (direcció Lloret),83B,21537,0
-2.99444,41.81387,Santa Cristina d'Aro - Esclat (direcció Llagostera),78B,21530,0
-2.5688,42.14623,Santa Pau (direcció Banyoles),63B,21438,0
-2.78092,42.10729,Porqueres - Mata - CaixaBank (direcció Banyoles),P0351,21532,0
-2.7802,42.10761,Porqueres - Mata - Estanc (direcció Girona),P0352,21533,0
-2.81391,42.05788,Palol de Revardit - Riudellots de la Creu - Rotonda (direcció Girona),P0344,21251,0
-2.81514,42.05828,Palol de Revardit - Riudellots de la Creu - Rotonda (direcció Banyoles),P0343,21250,0
-2.7883,41.97194,Salt - pl. Sant Cugat (Mercat Municipal) (direcció Girona),P0024,21028,0
-2.78832,41.9721,Salt - Mercat Municipal (direcció Salt),P0003,21029,0
-2.495863,42.180293,Olot - C. Sant Cristòfor,120054,6891,0
-2.476634,42.169739,Olot - Parc de Pequín,120076,6890,0
-2.495974,42.180288,Olot - C. Sant Cristòfor,120055,6892,0
-2.491929,42.181353,Olot - Estació d'Autobusos,120512,6895,0
-2.491455,42.181379,Olot - Estació d'Autobusos,120511,6894,0
-2.491591,42.181051,Olot - Estació d'Autobusos,120513,6897,0
-2.485656,42.180838,Olot - Plaça Clarà,120095,6899,0
-2.491151,42.181,Olot - Estació d'Autobusos,120514,6898,0
-2.76285,42.12485,Banyoles - Vila Olímpica (direcció Girona),P0340,21259,0
-2.76321,42.1244,Banyoles - Vila Olímpica (direcció Serinyà),P0339,21258,0
-2.29822,42.34234,Vilallonga de Ter - Cruïlla de Tregurà (direcció Camprodon),P0213,21097,0
-2.29841,42.34238,Vilallonga de Ter - Cruïlla de Tregurà (direcció Setcases),P0212,21096,0
-2.31002,42.33155,Vilallonga de Ter - Zona esportiva (direcció Camprodon),P0211,21095,0
-2.30999,42.33166,Vilallonga de Ter - Zona esportiva (direcció Setcases),P0210,21094,0
-2.3433,42.32028,Llanars - Bar Mercè (direcció Camprodon),P0208,21092,0
-2.34129,42.253502,Sant Pau de Segúries - Mas Repuntxó,P0207,21091,0
-2.83793,42.283878,Cistella - Vilarig - Cruïlla GIP-5102,P0269,21159,0
-3.12662,41.85422,Palamós - Estació d'autobusos,P0266,21156,0
-3.13987,41.87611,Vall-llobrega - Polígon,P0267,21157,0
-3.10024,41.84682,Calonge - Sant Antoni de Calonge - c. Vaixell (direcció Palamós),P0264,21154,0
-3.09958,41.84681,Calonge - Sant Antoni de Calonge - c. Vaixell (direcció Platja d'Aro),P0265,21155,0
-3.06809,41.81936,Platja d'Aro - c. Marina (direcció Palamós),P0262,21152,0
-3.06821,41.81964,Platja d'Aro - c. Marina (direcció Girona),P0263,21153,0
-2.48365,42.20888,La Vall de Bianya - Llocalou (direcció Ripoll),P0215,21099,0
-2.3004,42.37304,Setcases - Rotonda entrada,P0214,21098,0
-2.802599,41.97635,Girona - Plaça del Barco (direcció Salt),P0144,5735,0
-2.819032,42.01765,Sarrià de Ter - Pla de Vinyers (direcció Sant Julià),P0324,5757,0
-2.828499,41.97419,Girona - c. Julià de Chia (direcció Girona),P0160,5756,0
-2.84234,41.96975,Girona - Vila-Roja - Escola Sagrada Família (direcció Quart),71A,21485,0
-2.8423,41.96984,Girona - Vila-Roja - Escola Sagrada Família (direcció Girona),71B,21486,0
-2.51387,41.87381,Sant Hilari Sacalm - Carretera d'Arbúcies (direcció Santa Coloma),717B,21480,0
-2.824645,41.99697,Girona - c. de Pedret / Centre Cívic (direcció Vila-roja),P0335,5754,0
-2.76618,42.09707,Camós - La Bòbila (direcció Banyoles),412B,21273,0
-2.76611,42.09725,Camós - La Bòbila (direcció Palol),412A,21272,0
-2.66818,41.85621,Santa Coloma de Farners - I.E.S.,601,21378,0
-2.7661,42.10233,Camós - Farmàcia Camós (direcció Palol),411A,21270,0
-2.77557,42.1066,Porqueres - Pavelló,416,21277,0
-2.77689,42.10464,Porqueres - Marià Fortuny,415,21276,0
-2.76745,42.10399,Porqueres - Carrer Colom,414,21275,0
-2.76729,42.09418,Camós - Ajuntament,413,21274,0
-2.48142,42.1921,Olot - Polígon Pla de Baix - Avinguda d'Europa (direcció Figueres),598A,21372,0
-2.48084,42.19202,Olot - Polígon Pla de Baix - Avinguda Europa (direcció Ripoll),598B,21373,0
-2.77042,42.11204,Banyoles - Plaça Sant Pere,418,21279,0
-2.772,42.10993,Banyoles - Escola Pla Ametller,417,21278,0
-2.81538,42.08651,Cornellà del Terri - Els Belluguets (direcció Banyoles),P0347,21376,0
-2.81497,42.08646,Cornellà del Terri - Els Belluguets (direcció Girona),P0348,21377,0
-2.49876,42.19951,Olot - Institut Escola Greda (direcció La Canya),599A,21374,0
-2.49868,42.19927,Olot - Institut Escola Greda (direcció Olot),599B,21375,0
-2.843852,41.97124,Girona - c. Planura,P0146,5737,0
-2.816675,42.01328,Sarrià de Ter - c. Joan Fuster / c. Segarra (direcció Sant Julià),P0326,5758,0
-2.490457,42.178101,Olot - Pont de Cal Russet,120058,6834,0
-2.9549,42.26458,Figueres - c. Empordà / c. Damas Calvet (direcció Les Forques),P0175,13666,0
-2.487135,42.180632,Olot - Hospital de Sant Jaume,120050,6838,0
-2.95951,42.25274,Figueres - Olivar Gran (direcció hospital),P0185,25184,0
-2.51409,41.87385,Sant Hilari Sacalm - Carretera d'Arbúcies (direcció Sant Hilari),717A,21479,0
-2.50847,41.87831,Sant Hilari Sacalm - Estació d'autobusos - Ajuntament,716,21478,0
-2.76028,41.99052,Sant Gregori - Ajuntament (direcció Girona),712B,21471,0
-2.76028,41.9906,Sant Gregori - Ajuntament (direcció Llorà),712A,21470,0
-2.95604,42.26216,Figueres - Poble Nou (direcció hospital),P0189,25182,0
-2.77457,41.99002,Sant Gregori - Ham Session (direcció Girona),714B,21475,0
-2.77456,41.99027,Sant Gregori - Club de pàdel (direcció Sant Gregori),714A,21474,0
-2.81638,42.0049,Sarrià de Ter - Polígon Pla d'en Xunclà - TUCO (direcció Sarrià),P0052,5692,0
-2.78279989958,41.9711152015,Salt - Pavelló (direcció Bescanó),P0037,5690,0
-2.824103,42.01491,Sarrià de Ter - Pont de l'Aigua (direcció Girona),P0057,5694,0
-2.8163,41.97946,Girona - Estació d'autobusos (exterior),P0201,22278,0
-2.478875,42.172381,Olot - Parc Nou,120071,6854,0
-2.93613,42.24709,Vilafant - c. Comerç (direcció Figueres),P0363,21248,0
-2.477455,42.172397,Olot - Institut Bosc de la Coma,120070,6856,0
-2.480269,42.167477,Olot - Piscina Municipal,120083,6850,0
-2.479538,42.173333,Olot - Recinte Firal,120072,6852,0
-2.475229,42.169799,Olot - Av. del Puig Roig,120069,6858,0
-2.960824,42.266501,Figueres - Rambla (direcció Vilafant),P0357,25188,0
-2.63922,41.74622,Hostalric - Plaça dels Bous (direcció Sant Celoni),734B,21505,0
-2.63928,41.74614,Hostalric - Plaça dels Bous (direcció Girona),734A,21504,0
-2.54897,41.72007,Riells - Plaça del mercat (direcció Sant Celoni),735B,21507,0
-2.54911,41.72007,Riells - Plaça del mercat (direcció Breda),735A,21506,0
-2.56688,41.7287,Breda - Cruïlla estació (direcció Breda),732A,21501,0
-2.56145,41.74893,Breda - C.A.P. (direcció Riells),731B,21500,0
-2.54673,41.71744,Sant Celoni - La Batllòria - Carrer Escoles,733,21503,0
-2.56527,41.72758,Breda - Cruïlla Estació (direcció Sant Celoni),732B,21502,0
-2.480147,42.186025,Olot - Mas Bosser,120086,6789,0
-2.62615,41.74525,Hostalric - Rústic Gastrobar (direcció Girona),736B,21509,0
-2.62703,41.74572,Hostalric - Repsol (direcció Sant Celoni),736A,21508,0
-1.27392,41.673752,Cervera - Estació d'autobusos,P0227,21112,0
-1.83342,41.731831,Manresa - Estació d'autobusos,P0228,21113,0
-0.63191,41.62122,Lleida - Estació d'autobusos,P0225,21110,0
-1.13805,41.65044,Tàrrega - Estació d'autobusos,P0226,21111,0
-2.76966,42.1472,Fontcoberta - Melianta (direcció Banyoles),P0231,21116,0
-2.79495,42.17727,Esponellà - Plaça 1 d'octubre (direcció Banyoles),P0232,21117,0
-2.76569,41.896729,Vilobí d'Onyar - Aeroport Girona Costa Brava,P0229,21114,0
-2.76979,42.14679,Fontcoberta - Melianta (direcció Figueres),P0230,21115,0
-2.79502,42.1773,Esponellà - Plaça 1 d'octubre (direcció Figueres),P0233,21118,0
-2.72006,41.89074,Vilobí d'Onyar - L'Esquirol (direcció Santa Coloma),P0086,21119,0
-2.41736,42.19677,Riudaura - Cruïlla N260z (direcció Ripoll),P0053,21059,0
-2.82178,41.986301,Girona - av. Ramon Folch (Rest. Argadà),P0118,21058,0
-2.43824,42.19584,Riudaura - Bastons - ctra. N260z (direcció Olot),P0049,21053,0
-2.43824,42.19593,Riudaura - Bastons - ctra. N260z (direcció Ripoll),P0048,21052,0
-2.49153,42.180775,Olot - Estació d'autobusos,P0047,21051,0
-2.4976,42.20602,La Vall de Bianya - La Canya - ctra. d'Olot (direcció Ripoll),P0046,21050,0
-2.82198,41.986523,Girona - av. Ramon Folch (Jutjats),P0107,21057,0
-2.80625,41.97505,Girona - Pavelló Santa Eugènia (direcció Girona),P0105,21056,0
-2.80624,41.97525,Girona - Pavelló Santa Eugènia (direcció Salt),P0103,21055,0
-2.81538,41.97761,Girona - Estació d'autobusos (interior),P0200,21054,0
-2.471273,42.169009,Olot - Pl. de Pablo Ruiz Picasso,120073,6874,0
-2.78809,41.96871,Salt - Escoles/Comissaries (direcció Espai),P0300,20220,0
-2.496206,42.186704,Olot - Sant Miquel,120035,6797,0
-2.461442,42.184461,Olot - Les Planotes,120021,6769,0
-2.55984,41.75151,Breda - Can Blanc,727,21494,0
-2.458107,42.183881,Olot - Pisos Garrotxa,120020,6767,0
-2.95822,42.26594,Figueres - Plaça del Sol / av. Salvador Dalí (direcció hospital),P0191,13673,0
-2.95479,42.25416,Vilafant - C.A.P. (direcció hospital),P0186,13670,0
-2.76404,41.9697,Bescanó - Montfullà (direcció Girona),391B,21236,0
-2.7661,41.96944,Bescanó - Montfullà (direcció Olot),391A,21235,0
-2.41022,42.188999,Riudaura,390,21234,0
-2.91912,42.24562,Avinyonet de Puigventós - Cruïlla (direcció Olot),P0362,21233,0
-2.91927,42.24544,Avinyonet de Puigventós - Cruïlla (direcció Figueres),P0361,21232,0
-2.81059,41.8967,Riudellots de la Selva - Estació tren (direcció Riudellots),389B,21231,0
-2.81082,41.89682,Riudellots de la Selva - Estació tren (direcció Cassà),389A,21230,0
-2.500099,42.193134,Olot - Av. Alba Rosa,120007,6737,0
-2.51143,42.16137,Olot - Can Blanc (direcció Olot),393B,21239,0
-2.51118,42.16149,Olot - Can Blanc (direcció Santa Pau),393A,21238,0
-2.825208,42.01007,Girona - Pisos Sindicals (direcció Sarrià),P0331,5663,0
-2.824958,42.00675,Girona - pg. Sant Joan Bosco / Farmàcia (direcció Celrà),P0114,5662,0
-2.8247,42.0034,Girona - Institut Narcís Xifra (direcció Sarrià),P0120,5661,0
-2.824512,42.00072,Girona - c. Pedret / Museu d'Arqueologia (direcció Sarrià),P0330,5660,0
-2.825614,42.019609,Sarrià de Ter - c. del Carrilet (direcció Sant Julià),P0051,5667,0
-2.825045,42.01688,Sarrià de Ter - Ajuntament (direcció Sant Julià),P0050,5666,0
-2.82469,42.01476,Sarrià de Ter - Pont de l'Aigua / c. Major (direcció Sant Julià),P0332,5665,0
-2.825777,42.01259,Girona - Parròquia Pont Major (direcció Celrà),P0112,5664,0
-2.502919,42.189626,Olot - Ctra. Les Tries,120016,6760,0
-2.475951,42.183925,Olot - Mas Baix,120029,6785,0
-2.44,42.22125,La Vall de Bianya - Can Pairó (direcció Olot),P0220,21104,0
-2.74014,41.96613,Bescanó (direcció Girona),41B,21282,0
-2.76195,42.11485,Banyoles - Clínica Salus,420,21283,0
-2.76531,42.11308,Banyoles - Passeig Mossèn Lluís Constants,419,21280,0
-2.73858,41.96635,Bescanó (direcció Olot),41A,21281,0
-2.77436,42.10392,Porqueres - C. Martí i Pol,423,21286,0
-2.78162,42.12079,Banyoles - Carrer Ramils (direcció Banyoles),424A,21287,0
-2.74343,41.80927,Sils - Ajuntament (direcció Riudarenes),69B,21454,0
-2.7719,42.14824,Fontcoberta - Carrer,422,21285,0
-2.78147,42.12066,Banyoles - Carrer Ramils (direcció Puigpalter),424B,21288,0
-2.67417,41.9706,Bescanó - Vilanna (direcció Anglès),42A,21289,0
-2.80107,41.97364,Salt - c. Alfons Moré (direcció Salt),P0040,5781,0
-2.77189,42.14721,Fontcoberta - Carrer Manel Alemany,421,21284,0
-2.805533,41.97715,Girona - c. de la Sèquia Monar (direcció Salt),P0143,5734,0
-2.90636,41.82936,Llagostera - Polígon Llagostera - Citroën (direcció Sant Feliu),621A,21411,0
-2.92875,42.31389,Pont de Molins - Centre Cívic,461A,21303,0
-2.60561,41.98405,La Cellera de Ter - El Pasteral (direcció Anglès),45B,21302,0
-2.6059,41.98399,La Cellera de Ter - El Pasteral (direcció Olot),45A,21301,0
-2.93762,42.28617,Figueres - C.P. Puig de les Basses,455,21300,0
-2.85947,42.33245,Boadella (direcció Les Escaules),463B,21307,0
-2.85961,42.33244,Boadella (direcció Biure),463A,21306,0
-2.88322,42.32081,Boadella - Les Escaules,462,21305,0
-2.92568,42.31489,Pont de Molins - Ajuntament,461B,21304,0
-2.89372,42.33724,Biure (direcció Pont de Molins),464A,21308,0
-2.81721,41.98138,Girona - Plaça Joan Brossa,P0100,19769,0
-2.841502,41.97177,Girona - Pavelló de Vila-roja,P0127,5719,0
-2.838939,41.97068,Girona - c. Mas Ramadà (direcció Font),P0126,5718,0
-2.82954,41.9741,Girona - c. Carme 72 (direcció Vila-roja),P0125,5717,0
-2.825878,41.97489,Girona - Pont Font del Rei (direcció Vila-roja),P0124,5716,0
-2.822448,41.98119,Girona - pl. Pompeu Fabra / pl. Catalunya (direcció Vila-roja),P0147,5738,0
-2.81992,41.98384,Girona - av. Jaume I / pl. 1 d'Octubre (direcció Vila-roja),P0121,5714,0
-2.82462,41.991,Girona - c. Palafrugell / Pista esportiva (direcció Vila-roja),P0119,5713,0
-2.8251,42.00982,Girona - Pisos Sindicals (direcció Vila-roja),P0113,5711,0
-2.81793,41.99957,Girona - pl. de la Vila de Perpinyà (direcció Sarrià),P0111,5710,0
-2.86824,41.89137,Cassà de la Selva - Entrada (direcció Girona),P0368,26463,0
-2.86634,41.89227,Cassà de la Selva - Entrada (direcció Llagostera),P0367,26462,0
-2.46859,42.183348,Olot - Institut Garrotxa,120025,6775,0
-2.46907,42.18736,Olot - Hospital Nou,626,21419,0
-2.479988,42.180737,Olot - C. Gladiols,120043,6818,0
-2.28756,42.23424,Sant Joan de les Abadesses (direcció Camprodon),91B,21551,0
-2.479093,42.183035,Olot - Plaça de Montolivet,120039,6810,0
-2.82446,41.99979,Girona - c. Pedret 95 / Museu Arqueologia (direcció Vila-roja),P0334,5766,0
-2.479295,42.183073,Olot - Plaça de Montolivet,120040,6812,0
-2.476437,42.182577,Olot - C. Geranis,120041,6814,0
-2.477748,42.181816,Olot - Església Sant Pere Màrtir,120042,6816,0
-2.477652,42.190421,Olot - Estadi Municipal d'Esports,120010,6744,0
-2.484816,42.190258,Olot - Institut Montsacopa,120094,6747,0
-2.484917,42.190335,Olot - Institut Montsacopa,120012,6746,0
-2.507052,42.193863,Olot - C. Eduard Toldrà,120009,6741,0
-2.478025,42.189604,Olot - Estadi Municipal d'Esports,120011,6743,0
-2.484557,42.188468,Olot - Escola Morrot,120085,6749,0
-2.74489,42.2213,Maià de Montcal - Plaça Teresa Bordanoba,632,21426,0
-2.70719,42.23579,Beuda - Zona de bústies,633,21427,0
-2.44306,42.1227,La Vall d'en Bas - Can Trona (direcció autovia),630B,21424,0
-2.73515,42.20543,Maià de Montcal - Urbanització El Molí d'en Llorenç,631,21425,0
-2.24929,41.93273,Vic - Estació d'autobusos,62,21422,0
-2.44289,42.12251,La Vall d'en Bas - Can Trona,630A,21423,0
-2.42522,42.12087,La Vall d'en Bas - Joanetes - Can Barris (direcció Sant Esteve),629A,21420,0
-2.42517,42.12087,La Vall d'en Bas - Joanetes - Can Barris (direcció Bracons),629B,21421,0
-2.35931,42.29488,Camprodon - Colònia Estabanell (direcció Camprodon),87B,21541,0
-2.35927,42.29472,Camprodon - Colònia Estabanell (direcció Sant Pau),87A,21540,0
-2.36822,42.28119,Sant Pau de Segúries - La Ral (direcció Camprodon),88B,21543,0
-2.3681,42.28125,Sant Pau de Segúries - La Ral (direcció Sant Pau),88A,21542,0
-2.3665,42.26283,Sant Pau de Segúries - Església (direcció Camprodon),89B,21545,0
-2.36622,42.2626,Sant Pau de Segúries - Església (direcció Ripoll),89A,21544,0
-2.44389,42.17617,La Vall d'en Bas - La Pinya - Can Gaburra,634,21428,0
-2.45029,42.12968,La Vall d'en Bas - Polígon La Serra (direcció Vic),635A,21429,0
-2.10453,42.31843,Planoles - ctra. del Collet (direcció Ribes),P0243,21130,0
-2.09815,42.32076,Planoles - Planes de Rigart (direcció La Molina),P0244,21131,0
-2.471082,42.171611,Olot - C. de la Garrotxa,120064,6868,0
-2.474487,42.171829,Olot - Casal de Sant Roc,120066,6864,0
-2.471596,42.171878,Olot - C. de la Garrotxa,120065,6866,0
-2.474894,42.169806,Olot - Av. del Puig Roig,120068,6860,0
-2.474554,42.17198,Olot - Església de Sant Roc,120067,6862,0
-2.463838,42.182449,Olot - La Faja,120022,6771,0
-2.76386,41.93813,Aiguaviva - Supermercat (direcció Girona),P0079,21080,0
-2.73245,41.91219,Vilobí d'Onyar - Sant Dalmai - Can Gros (direcció Santa Coloma),P0080,21081,0
-2.80412,41.89442,Riudellots de la Selva - Centre (direcció Cassà),P0279,21169,0
-2.8053,41.89474,Riudellots de la Selva - Farmàcia (direcció aeroport),P0278,21168,0
-2.823287,42.019829,Sarrià de Ter - Hostal Jocana,P0083,21084,0
-2.82208,42.01897,Sarrià de Ter - Biblioteca (direcció Girona),P0084,21085,0
-2.24278,42.00357,Les Masies de Voltregà - La Gleva (direcció Vic),P0202,21086,0
-2.24283,42.00327,Les Masies de Voltregà - La Gleva (direcció Ripoll),P0203,21087,0
-2.16713,42.22223,Campdevànol - Hospital,P0204,21088,0
-2.88837,42.25669,Vilanant - c. del Bosc (direcció Cistella),P0272,21162,0
-2.84929,42.27011,Cistella - c. Sant Sebastià (direcció Vilarig),P0270,21160,0
-2.77294,42.20548,Crespià - La Guixera (direcció Olot),P0092,21167,0
-2.77394,42.20531,Crespià - La Guixera (direcció figueres),P0091,21166,0
-2.78963,41.90351,Riudellots de la Selva - Polígon / Rodi (direcció Girona),P0275,21165,0
-2.78978,41.90326,Riudellots de la Selva - Polígon / Rodi (direcció Cassà),P0274,21164,0
-2.464109,42.18222,Olot - La Canal,120023,6773,0
-2.40588,42.35235,Molló Parc d'animals (direcció França),485A,21347,0
-2.83365,42.52576,El Voló (Le Boulou) - Place André Maratrat,484B,21346,0
-2.83355,42.52547,El Voló (Le Boulou) - Place de la République,484A,21345,0
-2.61182,42.38533,Sant Llorenç de Cerdans,483,21344,0
-2.86708,42.42967,La Jonquera - Aduana (direcció Figueres),482B,21343,0
-2.8677,42.43016,La Jonquera - Aduana (direcció França),482A,21342,0
-2.87706,42.40907,La Jonquera - Cal Manyo - Grues Nadal (direcció Figueres),481B,21341,0
-2.87724,42.40934,La Jonquera - Cal Manyo - Grues Nadal (direcció França),481A,21340,0
-2.40432,42.36225,Molló - Espinavell cruïlla (direcció França),486A,21349,0
-2.40579,42.35236,Molló Parc d'animals (direcció Molló),485B,21348,0
-2.82569,42.01256,Girona - c. del Pont Major / Parròquia (direcció Vila-roja),P0333,5753,0
-2.819833,41.98298,Girona - Gran Via de Jaume I (direcció Sarrià),P0327,5752,0
-2.82434,41.98027,Girona - Pujada de les Pedreres,P0159,5751,0
-2.824822,41.97558,Girona - c. de l'Olivera / Pont Font del Rei (direcció centre),P0164,5750,0
-2.96752,42.26482,Figueres - Estació d'autobusos,P0099,21268,0
-2.76704,42.1048,Porqueres - Carretera Camós - Miànigues,410,21269,0
-2.84279,41.97081,Girona - c. de la Font (direcció Sarrià),P0165,5755,0
-2.791295,41.97262,Salt - pg. Països Catalans / c. Ramon Sambola (direcció Salt),P0021,5684,0
-2.77237,42.11139,Banyoles - Carrer Formiga (direcció Pedreres),407A,21264,0
-2.77245,42.11137,Banyoles - Carrer Formiga (direcció centre),407B,21265,0
-2.76974,42.10887,Banyoles - Parc Manel Saderra,408,21266,0
-2.76738,42.11012,Banyoles - I.E.S. Estany,409,21267,0
-2.7635,42.12042,Banyoles - Escola La Vila (direcció Serinyà),405A,21260,0
-2.76342,42.12037,Banyoles - Escola La Vila (direcció Girona),405B,21261,0
-2.77274,42.11274,Banyoles - Avinguda Països Catalans - Farmàcia (direcció Mata),P0359,21262,0
-2.77288,42.11286,Banyoles - Avinguda Països Catalans - Farmàcia (direcció centre),P0360,21263,0
-2.96054,42.24778,Vilafant - Les Forques,P0184,25185,0
-2.81373,41.9795,Girona - c. Narcís Monturiol (direcció Girona),P0149,5740,0
-2.954177,42.266893,Figueres - Ronda del Parc (direcció Les Forques),P0174,25187,0
-2.95826,42.24701,Vilafant - c. Mare de Déu del Mont (direcció Les Forques),P0182,25186,0
-2.9505,42.255415,Vilafant - c. Mossèn Cinto Verdaguer (direcció Les Forques),P0179,25181,0
-2.95215,42.2592,Vilafant - av. Maria Torres (direcció Les Forques),P0177,25180,0
-2.95773,42.26296,Figueres - c. Via Emporitana (direcció hospital),P0190,25183,0
-2.813769,41.97789,Girona - c. Ramon Muntaner,P0150,5741,0
-2.7661,42.1016,Camós - Farmàcia Camós (direcció Banyoles),411B,21271,0
-2.91079,41.82993,Llagostera Residencial - Urbanització Els Escuts,602,21379,0
-2.81534,41.9758,Girona - ctra. Barcelona (direcció UdG),P0306,20188,0
-2.8023,41.9745,Girona - c. del Turó (direcció Salt),P0153,5744,0
-2.823578,41.97969,Girona - Mercat del Lleó (direcció Vila-roja),P0123,5715,0
-2.813024,41.97994,Girona - pl. Rodona (direcció Salt),P0154,5745,0
-2.472412,42.184153,Olot - Mas El Casés,120026,6779,0
-2.811941,41.97655,Girona - c. Cristòfol Colom (direcció UdG),P0161,5746,0
-2.813813,41.97786,Girona - c. Ramon Muntaner (direcció Girona),P0162,5747,0
-2.81385,41.97922,Girona - c. Narcís Monturiol (direcció Salt),P0163,5748,0
-2.822519,41.98232,Girona - av. Sant Francesc,P0158,5749,0
-2.48278,42.18216,Olot - Centre - Les Pedretes (direcció Riudaura),597A,21370,0
-2.48219,42.18223,Olot - Centre - Escola Cor de Maria (direcció estació),597B,21371,0
-2.81724,41.9921,Girona - Rambla Xavier Cugat (direcció centre),706B,21462,0
-2.59202,41.95055,Osor - Les Mines d'Osor - Pont (direcció Anglès),707A,21463,0
-2.79552,41.98984,Girona - Rotonda Nestlé (direcció Girona),705B,21460,0
-2.81767,41.99234,Girona - Rambla Xavier Cugat (direcció Sant Gregori),706A,21461,0
-2.59206,41.95036,Osor - Les Mines d'Osor - Pont (direcció Osor),707B,21464,0
-2.55608,41.94568,Osor - Bústies carrer Major,708,21465,0
-2.799454,41.97387,Salt - pl. Catalunya (direcció Girona),P0026,5689,0
-2.791282,41.97249,Salt - c. Sambola (direcció Girona),P0025,5688,0
-2.37799,42.31707,Camprodon - Comissaria Policia (direcció Molló),640A,21439,0
-2.78503,41.97141,Salt - pg. Marquès Camps (direcció Girona),P0023,5686,0
-2.78099,41.96741,Salt - Espai Gironès,P0015,5681,0
-2.799388,41.97398,Salt - pg. Països Catalans / pl. Catalunya (direcció Salt),P0020,5683,0
-2.781621,41.9705,Salt - c. Miquel Martí i Pol (Terminal Bus),P0019,5682,0
-2.482848,42.182133,Olot - Maria Reina,120045,6820,0
-2.482162,42.182289,Olot - Maria Reina,120044,6822,0
-2.497962,42.182071,Olot - Escola Bisaroques,120052,6824,0
-2.497255,42.181466,Olot - Escola Bisaroques,120053,6826,0
-2.493284,42.177499,Olot - Casal de les Fonts,120060,6828,0
-2.825925,41.99422,Girona - c. de Pedret 110 (direcció Sarrià),P0117,5657,0
-2.49072,41.6859,Sant Celoni - Estació de tren,740,21516,0
-2.18287,41.38273,Barcelona - Plaça Pla de Palau 22,744,21517,0
-2.84275,41.96328,Quart - La Creueta (direcció Quart),73A,21514,0
-2.84285,41.96314,Quart - La Creueta (direcció Girona),73B,21515,0
-2.5546,41.72352,Riells - Ajuntament /trencant piscines (direcció Sant Celoni),739A,21512,0
-2.55573,41.72382,Riells - Ajuntament /trencant piscines (direcció Breda),739B,21513,0
-2.48883,41.68958,Sant Celoni - Plaça Comptes del Montseny,737,21510,0
-2.48807,41.68573,Sant Celoni - Carrer Dr. Trueta,738,21511,0
-2.80128,41.97365,Salt - c. Alfons Moré (direcció Girona),P0042,10985,0
-2.20803,42.10912,Montesquiu (direcció Sant Quirze),96A,21559,0
-2.82428,41.97747,Girona - c. Vista Alegre (direcció Vila-roja),P0155,13663,0
-2.8259,41.96927,Girona - av. Montilivi (direcció Salt),P0122,13662,0
-2.95485,42.26807,Figueres - Hospital,P0173,13665,0
-2.83609,41.97211,Girona - Cementiri Vila-roja (direcció Vila-roja),P0156,13664,0
-2.57461,41.72638,Sant Feliu de Buixalleu - Garden Ponç,745,21518,0
-2.73155,41.77615,Maçanet de la Selva - Ajuntament,746A,21519,0
-2.88033,41.88509,Cassà de la Selva - Farmàcia (direcció Girona),P0365,26460,0
-2.58094,42.22115,Montagut - Rotonda N260z,P0036,21044,0
-2.54703,42.21922,Castellfollit de la Roca - ctra. d'Olot (direcció Olot),P0039,21045,0
-2.54712,42.21913,Castellfollit de la Roca - ctra. d'Olot (direcció Banyoles),P0041,21046,0
-2.51277,42.21251,Sant Joan les Fonts - ctra. d'Olot (direcció Olot),P0043,21047,0
-2.64241,42.21593,Argelaguer - ctra. d'Olot (direcció Figueres),P0032,21040,0
-2.64239,42.21604,Argelaguer - ctra. d'Olot (direcció Olot),P0033,21041,0
-2.60727,42.21283,Sant Jaume de Llierca - c. Major (direcció Olot),P0034,21042,0
-2.60738,42.21261,Sant Jaume de Llierca - c. Major (direcció Figueres),P0035,21043,0
-2.16694,42.30599,Ribes de Freser - Carrer Major (direcció La Molina),P0240,21127,0
-2.528725,42.271385,Montagut - Oix - Plaça Major,P0239,21126,0
-2.52283,42.19214,Sant Joan les Fonts - Begudà - Capella Sant Cosme (direcció Olot),P0238,21125,0
-2.52249,42.19196,Sant Joan les Fonts - Begudà - Capella Sant Cosme (direcció Girona),P0237,21124,0
-2.51295,42.21239,Sant Joan les Fonts - ctra. d'Olot (direcció Figueres),P0044,21048,0
-2.80091,42.18846,Crespià - Carrer Gènova (direcció Banyoles),P0235,21122,0
-2.80086,42.18839,Crespià - Carrer Gènova (direcció Figueres),P0234,21121,0
-2.72038,41.89057,Vilobí d'Onyar - L'Esquirol (direcció Girona),P0087,21120,0
-2.94383,42.26473,Vilafant - Estació AVE,P0260,5771,0
-2.480909,42.192044,Olot - Av. d'Europa,120004,6725,0
-2.952259,42.262747,Figueres - ctra. Olot / c. Balmes (direcció Vilafant),P0198,5775,0
-2.947072,42.258312,Vilafant - ctra. Olot / c. Puig Grau (direcció Vilafant),P0199,5774,0
-2.476001,42.193365,Olot - Hostal del Sol,120003,6724,0
-2.81488,41.97108,Girona - Plaça Salvador Dalí (direcció centre),383B,21220,0
-2.80187,41.90253,Riudellots de la Selva - Polígon Riudellots - Taller Panella (direcció Cassà),384A,21221,0
-2.48224,42.17666,Olot - Ambulatori (direcció Les Preses),608B,21389,0
-2.48229,42.17634,Olot - Ambulatori (direcció estació),608A,21388,0
-2.74572,41.93208,Bescanó - Estanyol cruïlla (direcció Aiguaviva),385B,21224,0
-2.69067,41.869011,Santa Coloma de Farners - Santa Coloma Residencial,386,21225,0
-2.83933,41.96701,Girona - Parc Tecnològic UdG (direcció Quart),387A,21226,0
-2.83934,41.96707,Girona - Parc Tecnològic UdG (direcció Girona),387B,21227,0
-2.91295,42.25045,Avinyonet de Puigventós (direcció Vilafant),605B,21383,0
-2.91321,42.25052,Avinyonet de Puigventós (direcció Vilanant),605A,21382,0
-2.78012,42.12252,Banyoles - C.C. Pla de l'Estany - El Coiet,603,21380,0
-2.47657,42.16982,Olot - Parc Pequín (direcció Les Preses),607B,21387,0
-2.47659,42.16973,Olot - Parc Pequín (direcció estació),607A,21386,0
-2.47221,42.16485,Olot - La Solfa (direcció Les Preses),606B,21385,0
-2.47209,42.16439,Les Preses - La Solfa (direcció estació),606A,21384,0
-2.82485,41.97172,Girona - av. Pericot (direcció Salt),P0303,20185,0
-2.82443,41.98982,Girona - c. Pedret / c. del Bellaire (direcció Sarrià),P0328,5658,0
-2.824586,41.99724,Girona - c. Pedret / Centre Cívic (direcció Sarrià),P0329,5659,0
-2.82715,41.96496,Girona - Institut Montilivi (direcció Salt),P0301,20182,0
-2.952381,42.262791,Figueres - ctra. Olot (direcció Figueres),P0193,5653,0
-2.82698,41.9649,Girona - Institut Montilivi (direcció UdG),P0302,20183,0
-2.82583,41.9693,Girona - av. Montilivi (direcció UdG),P0102,13661,0
-2.78524,41.97154,Salt - pg. Països Catalans / pg. Marquès Camps (direcció Salt),P0010,13660,0
-2.468272,42.183098,Olot - Institut Garrotxa,120024,6777,0
-2.82119,42.22083,Cabanelles - Can Vila (direcció Figueres),P0095,21197,0
-2.77135,42.12376,Banyoles - Canaleta - Agraris,402B,21255,0
-2.77176,42.12442,Banyoles - Canaleta - Boi Jucafresa,402A,21254,0
-2.76678,42.1228,Banyoles - Mas Palau 2 - Cervantes,403B,21257,0
-2.76751,42.12443,Banyoles - Mas Palau 1 - Joan XXIII,403A,21256,0
-2.90419,42.35613,Campmany - Carretera de Capmany,469,21318,0
-2.60323,42.01073,Amer (direcció Olot),46A,21319,0
-2.77363,42.12211,Banyoles - Can Puig (direcció Mata),401B,21253,0
-2.77362,42.12231,Banyoles - Can Puig (direcció Estany),401A,21252,0
-2.75336,42.38492,Maçanet de Cabrenys (direcció Darnius),466B,21314,0
-2.94389,42.29197,Llers - Hostalets de Llers (direcció Figueres),467A,21315,0
-2.94402,42.2919,Llers - Hostalets de Llers (direcció Pont de Molins),467B,21316,0
-2.95782,42.27188,Figueres - Avinguda de Perpinyà,468,21317,0
-2.83674,42.36601,Darnius - Camp de futbol (direcció Maçanet),465A,21310,0
-2.83105,42.3663,Darnius (direcció Maçanet de Cabrenys),465B,21311,0
-2.74676,42.3857,Maçanet de Cabrenys (direcció Tapis),466A,21313,0
-2.80221,41.97663,Girona - Plaça del Barco (direcció Girona),P0137,5728,0
-2.806543,41.97724,Girona - Carrer Sant Sebastià (direcció Girona),P0138,5729,0
-2.841366,41.97308,Girona - Centre cívic de Font de la Pòlvora (direcció Font),P0130,5722,0
-2.843038,41.97203,Girona - c. Barranc,P0131,5723,0
-2.840225,41.97208,Girona - c. de l'Hortènsia (direcció Font),P0128,5720,0
-2.84212,41.97459,Girona - Font de la Pòlvora,P0129,5721,0
-2.83731,41.97133,Girona - Cementiri Vila-roja (direcció Girona),P0135,5726,0
-2.82438,41.97782,Girona - c. Carme / c. Vista Alegre (direcció centre),P0136,5727,0
-2.845073,41.97311,Girona - c. Pineda,P0132,5724,0
-2.841812,41.97017,Girona - Pujada 1r de Maig - Bar Córdoba (direcció Sarrià),P0133,5725,0
-2.481156,42.191897,Olot - Av. d'Europa,120091,6727,0
-2.30526,42.24108,Sant Joan de les Abadesses - Colònia Llaudet (direcció Santa Pau),90B,21549,0
-2.30514,42.24093,Sant Joan de les Abadesses - Colònia Llaudet (direcció Sant Joan),90A,21548,0
-2.48391,42.192492,Olot - Comissaria Mossos d'Esquadra,120092,6731,0
-2.485694,42.192352,Olot - C. de la Serra de Sant Valentí,120093,6733,0
-2.485737,42.192466,Olot - C. de la Serra de Sant Valentí,120006,6735,0
-2.44387,42.14759,La Vall d'en Bas - Les Olletes (direcció Sant Privat),453A,21298,0
-2.500193,42.193325,Olot - Av. Alba Rosa,120008,6739,0
-2.90573,41.82944,Llagostera - Polígon Llagostera - Citroën (direcció Llagostera),621B,21412,0
-2.20416,42.13189,Les Llosses - La Farga de Bebié - Pont de l'Entrada,95,21558,0
-2.49743,42.20705,La Vall de Bianya - La Canya - Carrer Esperança (direcció Olot),620B,21410,0
-2.49547,42.18596,Olot - Sant Miquel - Consultori Olot Nord (direcció La Canya),625A,21417,0
-2.82351,42.02405,Sant Julià de Ramis - Pavelló (direcció Girona),P0342,21416,0
-2.82378,42.02362,Sant Julià de Ramis - Pavelló (direcció Montagut),P0341,21415,0
-2.26022,42.22776,Sant Joan de les Abadesses - Cal Gat (direcció Ripoll),92A,21552,0
-2.26029,42.2277,Sant Joan de les Abadesses - Cal Gat (direcció Sant Joan),92B,21553,0
-2.28779,42.23441,Sant Joan de les Abadesses (direcció Ripoll),91A,21550,0
-2.49621,42.18672,Olot - Sant Miquel - Consultori Olot Nord (direcció estació),625B,21418,0
-2.22887,42.21971,Ripoll - Rama (direcció Ripoll),94A,21556,0
-2.22959,42.21967,Ripoll - Rama (direcció Sant Joan),94B,21557,0
-2.23437,42.22112,Sant Joan de les Abadesses - Ribamala (direcció Ripoll),93A,21554,0
-2.23431,42.22081,Ripoll - Ribamala (direcció Sant Joan),93B,21555,0
-2.95468,42.25415,Vilafant - CAP,P0180,25178,0
-2.95328,42.25691,Vilafant - Les Mèlies (direcció Les Forques),P0178,25179,0
-2.76419,42.11743,Banyoles - Plaça del Dr. Rovira (direcció Girona),P0338,21547,0
-2.4715,42.165332,Olot - La Solfa,120078,6878,0
-2.471364,42.168915,Olot - Pl. de Pablo Ruiz Picasso,120074,6876,0
-2.76433,42.11746,Banyoles - Plaça Dr. Rovira (direcció Serinyà),P0337,21546,0
-2.469535,42.1707,Olot - C. de Sant Roc,120062,6872,0
-2.469316,42.170479,Olot - C. de Sant Roc,120063,6870,0
-2.10434,42.31866,Planoles - ctra. del Collet (direcció La Molina),P0242,21129,0
-2.16686,42.30148,Ribes de Freser - Carrer Major (direcció Ripoll),P0241,21128,0
-2.82405,41.97124,Girona - av. Pericot (direcció UdG),P0304,20186,0
-2.80053,41.840801,Caldes de Malavella - Estació de tren,P0284,21174,0
-2.79597,42.069778,Palol de Revardit - Castell,P0287,21177,0
-2.83274,41.8963,Campllong - c. Sant Quirze (direcció Cassà),P0280,21170,0
-2.83121,41.89673,Campllong - Can Barris (direcció Riudellots),P0281,21171,0
-2.82833,41.85667,Sant Andreu Salou - Cruïlla GIV-6741 (direcció Caldes),P0282,21172,0
-2.82863,41.85677,Sant Andreu Salou - Cruïlla GIV-6741 (direcció Cassà),P0283,21173,0
-2.40473,42.346161,Molló - Hotel Calitxó,P0236,21123,0
-2.8154,41.97597,Girona - ctra. Barcelona (direcció Salt),P0305,20187,0
-2.80266,42.09418,Cornellà del Terri - Polígon Pont Xetmar / Mas Rufí (direcció Banyoles),P0288,21178,0
-2.80298,42.09311,Cornellà del Terri - Polígon Pont Xetmar / Mas Rufí (direcció Girona),P0289,21179,0
-2.4975,42.20608,La Vall de Bianya - La Canya - ctra. d'Olot (direcció Olot),P0045,21049,0
-2.764,41.93827,Aiguaviva - Supermercat (direcció Santa Coloma),P0078,21079,0
-2.79735,41.95439,Vilablareix - El Perelló (direcció Girona),P0077,21078,0
-2.48225,42.17631,Olot - Passeig Sant Roc (direcció Olot),P0168,21075,0
-2.46812,42.16002,Les Preses - Bosc de Tosca (direcció Les Preses),P0171,21074,0
-2.79537,41.95278,Vilablareix - El Perelló (direcció Santa Coloma),P0076,21077,0
-2.48225,42.17668,Olot - Passeig Sant Roc (direcció Les Preses),P0172,21076,0
-2.19521,42.197109,Ripoll - Estació d'autobusos,P0074,21071,0
-2.21056,42.19562,Ripoll - Font del Sofre (direcció Olot),P0073,21070,0
-2.46811,42.15974,Les Preses - Bosc de Tosca (direcció Olot),P0167,21073,0
-2.46843,42.15266,Les Preses - Àrea recepció visitants RUMBUS,P0166,21072,0
-2.37798,42.31718,Camprodon - Comissaria Policia (direcció Sant Pau),640B,21440,0
-2.16534,41.39265,Barcelona - Carrer Aragó 271,643,21441,0
-2.89616,42.36638,Campmany - Banys de la Mercè (direcció La Jonquera),479A,21334,0
-2.89582,42.36796,Campmany - Banys de la Mercè (direcció Figueres),479B,21335,0
-2.40417,42.36233,Molló - Espinavell cruïlla (direcció Molló),486B,21350,0
-2.45608,42.36698,Molló - Coll d'Ares - Mirador (direcció França),487A,21351,0
-2.45609,42.36709,Molló - Coll d'Ares - Mirador (direcció Molló),487B,21352,0
-2.4802,42.40392,Prats de Molló,488,21353,0
-2.70177,42.38019,Maçanet de Cabrenys - Tapis - Supermercat El Celler (direcció Costoja),489A,21354,0
-2.70137,42.37988,Maçanet de Cabrenys - Tapis - Supermercat El Celler (direcció Maçanet),489B,21355,0
-2.50588,42.07809,Sant Feliu de Pallerols (direcció Olot),48A,21356,0
-2.50566,42.0781,Sant Feliu de Pallerols (direcció Girona),48B,21357,0
-2.64953,42.36716,Costoja (direcció Sant Llorenç),490A,21358,0
-2.64965,42.36707,Costoja (direcció Tapis),490B,21359,0
-2.81501,41.97171,Girona - Plaça Salvador Dalí (direcció Fornells),383A,21219,0
-2.80769,41.96467,Girona - Plaça de Salt - Skoda (direcció Girona),382A,21218,0
-2.486819,42.180719,Olot - Hospital de Sant Jaume,120049,6836,0
-3.04734,41.79378,Platja d'Aro - Avinguda Platja d'Aro (direcció Girona),378B,21211,0
-3.04766,41.79418,Platja d'Aro - Avinguda Platja d'Aro (direcció Platja d'Aro),378A,21210,0
-2.86071,42.22518,Navata - c. de la Creu (direcció Figueres),P0097,21213,0
-3.06069,41.812618,Platja d'Aro - Estació d'autobusos,P0357,21212,0
-2.78236,41.97096,Salt - Pavelló (direcció Girona),P0276,5762,0
-2.86147,42.22776,Navata - c. de Cistella (direcció Olot),P0098,21214,0
-2.817512,42.01583,Sarrià de Ter - c. Joan Fuster / CAP (direcció Sant Julià),P0323,5760,0
-2.81099,41.968948,Girona - av. Sant Narcís - c. Bilbao,381,21216,0
-2.89951,42.23971,Vilanant - Cruïlla ctra. Taravaus (direcció Figueres),P0196,21189,0
-2.905882,42.241638,Avinyonet de Puigventós - Urbanització Mas Pau,P0290,21188,0
-2.95659,42.26519,Figueres - Plaça del Sol (direcció Figueres),P0194,21181,0
-2.956423,42.265205,Figueres - Plaça del Sol (direcció Vilafant),P0358,21182,0
-2.80202,42.21269,Cabanelles - Cruïlla N260 (direcció Figueres),P0093,21185,0
-2.80175,42.21261,Cabanelles - Cruïlla N260 (direcció Olot),P0094,21186,0
-2.7731,41.96861,Salt - Sala La Mirona,P0016,19191,0
-2.77528,41.96653,Salt - Polígon Torremirona - Bar Montfullà,P0018,19190,0
-2.64005,41.95514,Anglès - Passeig Ramon Fuster (direcció Bescanó),702A,21457,0
-2.84743,42.39562,Agullana,472,21324,0
-2.95778,42.26764,Figueres - Avinguda Salvador Dalí (direcció estació),475,21327,0
-2.86425,42.45958,La Jonquera - Els Límits (direcció França),474,21326,0
-2.74334,41.80921,Sils - Ajuntament (direcció Vidreres),69A,21453,0
-2.71468,41.82641,Riudarenes - C.A.P. (direcció Santa Coloma),68B,21452,0
-2.87478,42.41526,La Jonquera - Institut,471,21323,0
-2.88257,42.40195,La Jonquera - C.C. Gran Jonquera (direcció Pont de Molins),470B,21322,0
-2.49858,42.189208,Olot - La Rodona,120013,6751,0
-2.93703,42.29918,Llers - Polígon Padrosa (direcció Figueres),476B,21329,0
-2.93692,42.29922,Llers - Polígon Padrosa (direcció presó),476A,21328,0
-2.79565,41.98986,Girona - Rotonda Nestlé (direcció Sant Gregori),705A,21459,0
-2.63965,41.95556,Anglès - Carrer Girona - Jardins de Can Cendra (direcció Santa Coloma),702B,21458,0
-2.44976,42.10172,La Vall d'en Bas - Hostalets d'en Bas - Plaça Major,53,21369,0
-2.56188,42.14609,Santa Pau - Urbanització Puig de Mar (direcció Olot),397B,21247,0
-2.54411,42.14835,Santa Pau - Àrea Santa Margarida (direcció Olot),396A,21244,0
-2.54365,42.14847,Santa Pau - Àrea Santa Margarida (direcció Santa Pau),396B,21245,0
-2.81311,41.97989,Girona - Plaça Rodona (direcció Girona),P0140,5731,0
-2.810113,41.97864,Girona - c. Rovira i Virgili (direcció Girona),P0139,5730,0
-2.491278,42.178128,Olot - Pont de Cal Russet,120059,6832,0
-2.493389,42.177437,Olot - Casal de les Fonts,120061,6830,0
-2.810029,41.97871,Girona - c. Rovira i Virgili (direcció Salt),P0142,5733,0
-2.95218,42.26282,Figueres - c. Empordà / c. Balmes (direcció Les Forques),P0176,13667,0
-2.815752,41.98102,Girona - La Punxa (direcció Salt),P0141,5732,0
-2.51098,41.81824,Arbúcies - La Farga (direcció Les Magnòlies),726B,21493,0
-2.5109,41.81818,Arbúcies - La Farga (direcció Ajuntament),726A,21492,0
-2.85047,41.92102,Llambilles - Farmàcia (direcció Cassà),75A,21523,0
-2.84159,41.93776,Quart - Centre (direcció Girona),74B,21522,0
-2.84177,41.93707,Quart - Centre (direcció Sant Feliu),74A,21521,0
-2.73207,41.77625,Maçanet de la Selva - Ajuntament (direcció Girona),746B,21520,0
-2.8958,41.82869,Llagostera - Pàrquing municipal (direcció Sant Feliu),77A,21527,0
-2.87313,41.88982,Cassà de la Selva - Caprabo (direcció Girona),76B,21526,0
-2.87686,41.88971,Cassà de la Selva - Centre (direcció Llagostera),76A,21525,0
-2.85064,41.92092,Llambilles - Farmàcia (direcció Quart),75B,21524,0
-2.95242,42.25914,Vilafant - av. Maria Torres (direcció hospital),P0188,13672,0
-2.82756,41.96242,Girona - UdG Montilivi,72,21497,0
-2.99675,41.81275,Santa Cristina d'Aro - Plaça del Mercat (direcció Sant Feliu),78A,21529,0
-2.89418,41.82922,Llagostera - Carrer de Cantallops (direcció Cassà),77B,21528,0
-2.503231,42.189505,Olot - Ctra. Les Tries,120017,6762,0
-0.89661,41.63218,Mollerussa - Estació d'autobusos,500,21364,0
-2.823626,41.974158,Girona - c. Emili Grahit / Església St. Josep (direcció UdG),P0314,5784,0
-2.817736,41.975425,Girona - c. Emili Grahit / c. Manel Quer,P0312,5785,0
-2.82337,41.97431,Girona - UdG Centre (direcció Salt),P0311,5787,0
-2.81925,41.97506,Girona - c. Emili Grahit 4 / Biblioteca Carles Rahola (direcció UdG),P0310,5780,0
-2.51768,41.82144,Arbúcies - Rotonda Urbanització Pujals (direcció Hostalric),729A,21495,0
-2.45899,42.11923,La Vall d'en Bas - Sant Esteve d'en Bas (direcció Anglès),50B,21366,0
-2.827641,41.96241,Girona - UdG (Facultat de Ciències),P0309,5788,0
-2.798807,41.97092,Salt - Hospital Santa Caterina (direcció Salt),P0001,21031,0
-2.798662,41.970837,Salt - Hospital Santa Caterina (direcció Girona),P0152,21030,0
-2.794848,41.97319,Salt - Estació Jove (direcció Salt),P0002,21033,0
-2.794854,41.97307,Salt - Estació Jove (direcció Girona),P0038,21032,0
-2.73637,42.18559,Sant Ferriol - Fares (direcció Olot),P0029,21035,0
-2.73629,42.18486,Sant Ferriol - Fares (direcció Banyoles),P0028,21034,0
-2.69502,42.20056,Besalú - c. Piscina (direcció Olot),P0031,21039,0
-2.69497,42.20046,Besalú - c. Piscina (direcció Girona),P0030,21038,0
-2.66752,41.861439,Santa Coloma de Farners - Estació d'autobusos,P0088,21133,0
-2.06124,42.33055,Toses - Fornells de la Muntanya (direcció La Molina),P0246,21134,0
-2.06134,42.33046,Toses - Fornells de la Muntanya (direcció Girona),P0247,21135,0
-1.95594,42.34529,Alp - La Molina - Estació de tren (direcció Puigcerdà),P0248,21136,0
-1.9556,42.34538,Alp - La Molina - Estació de tren (direcció Ribes),P0249,21137,0
-2.476577,42.166258,Olot - C. del Noguer,120077,6886,0
-2.477187,42.164896,Olot - Pl. de la Rosella,120081,6884,0
-2.473983,42.16381,Les Preses - C. de l'Avet,120080,6882,0
-2.471653,42.165134,Olot - La Solfa,120079,6880,0
-2.475213,42.167405,Olot - C. del Roure,120075,6888,0
-2.507849,42.190527,Olot - Ctra. Les Tries,120018,6765,0
-2.94042,42.24974,Vilafant - Ajuntament,P0181,13668,0
-2.88028,41.88492,Cassà de la Selva - Farmàcia (direcció Llagostera),P0366,26461,0
-2.80175,41.90263,Riudellots de la Selva - Polígon Riudellots - Taller Panella (direcció Girona),384B,21222,0
-2.82579,42.02277,Sant Julià de Ramis - NIIa - Hostal Les Claus,P0318,16357,0
-2.74546,41.93212,Bescanó - Estanyol cruïlla (direcció Santa Coloma),385A,21223,0
-2.47829,42.171909,Olot - Parc Nou (direcció Les Preses),P0261,21149,0
-2.47885,42.172379,Olot - Parc Nou (direcció centre),P0259,21148,0
-2.63506,42.23324,Tortellà - Cementiri (direcció Montagut),P0256,21145,0
-2.63496,42.23325,Tortellà - Cementiri (direcció Argelaguer),P0255,21144,0
-2.59596,42.23184,Montagut - Piscina municipal (direcció Olot),P0258,21147,0
-2.59597,42.23177,Montagut - Piscina municipal (direcció Argelaguer),P0257,21146,0
-1.924839,42.429611,Puigcerdà - Estació de tren,P0252,21141,0
-2.82489,42.00681,Girona - pg. Joan Bosco / Farmàcia (direcció Vila-roja),P0116,5764,0
-2.59517,42.220112,Sant Jaume de Llierca - Polígon Poliger nord,P0254,21143,0
-1.97978,42.462921,Llívia - pg. Sant Guillem,P0277,21142,0
-2.82456377689,42.0034425299,Girona - Institut Narcís Xifra (direcció Vila-roja),P0115,5765,0
-2.813627,42.011,Sarrià de Ter - c. Xunclà (direcció Sant Julià),P0322,5763,0
-2.95378,42.25705,Vilafant - Les Mèlies (direcció hospital),P0187,13671,0
-3.05663,41.80686,Platja d'Aro - Cinemes (Platja d'Aro),388A,21228,0
-2.813003,41.97667,Girona - pg. Olot / av. Sant Narcís,P0151,5742,0
-3.05655,41.80695,Platja d'Aro - Cinemes (direcció s'Agaró),388B,21229,0
-2.814516,42.00946,Sarrià de Ter - pg. Capellades / c. Flaçà (direcció Sant Julià),P0321,5761,0
-2.472442,42.184065,Olot - Mas El Casés,120027,6781,0
-2.47597,42.183984,Olot - Mas Baix,120028,6783,0
-2.56167,42.14584,Santa Pau - Urbanització Puig de Mar (direcció Santa Pau),397A,21246,0
-2.45915,42.14548,Les Preses (direcció Girona),51B,21368,0
-2.56156,41.74894,Breda - C.A.P. (direcció Arbúcies),731A,21499,0
-2.51825,41.81471,Arbúcies - Plaça Can Reus - Estació d'autobusos,730,21498,0
-2.53187,42.1483,Santa Pau - La Cot - Can Xel (direcció Santa Pau),395A,21242,0
-2.53184,42.14838,Santa Pau - La Cot - Can Xel (direcció Olot),395B,21243,0
-2.51573,42.1552,Olot - Àrea La Fageda d'en Jordà (direcció Olot),394A,21240,0
-2.51542,42.15521,Santa Pau - Àrea La Fageda d'en Jordà (direcció Santa Pau),394B,21241,0
-2.49552,42.09819,Sant Feliu de Pallerols - Sant Miquel de Pineda (direcció Girona),49B,21361,0
-2.49564,42.09793,Sant Feliu de Pallerols - Sant Miquel de Pineda (direcció Olot),49A,21360,0
-2.81485,42.07273,Palol de Revardit - La Banyeta (direcció Girona),P0346,21363,0
-2.81621,42.0725,Palol de Revardit - La Banyeta (direcció Banyoles),P0345,21362,0
-2.45882,42.11942,La Vall d'en Bas - Sant Esteve d'en Bas (direcció Olot),50A,21365,0
-2.51792,41.82178,Arbúcies - Rotonda Urbanització Pujals (direcció Sant Hilari),729B,21496,0
-2.45932,42.14553,Les Preses (direcció Olot),51A,21367,0
-2.9361,42.24719,Vilafant - c. Comerç (direcció Olot),P0364,21249,0
-2.480074,42.186005,Olot - Mas Bosser,120030,6787,0
-3.15762,41.915821,Palafrugell - Estació d'autobusos,P0268,21158,0
-2.80921,41.97655,Girona - c. Riu Güell (direcció Salt),P0307,20189,0
-2.49907,42.18833,Olot - Sant Miquel rotonda (direcció estació),P0354,21394,0
-2.49898,42.18854,Olot - Sant Miquel rotonda (direcció La Canya),P0355,21395,0
-2.50323,42.18959,Olot - Carretera Les Tries (direcció Club Natació),612A,21396,0
-2.50286,42.18962,Olot - Carretera Les Tries (direcció estació),612B,21397,0
-2.48463,42.17919,Olot - Plaça Catalunya - Bar Legends (direcció estació),609A,21390,0
-2.48423,42.17904,Olot - Plaça Catalunya (direcció Les Preses),609B,21391,0
-2.48713,42.18066,Olot - Hospital Sant Jaume (direcció estació),610A,21392,0
-2.48686,42.18072,Olot - Hospital Sant Jaume (direcció Riudaura),610B,21393,0
-2.53435,42.20033,Sant Joan les Fonts - Polígon de Begudà,613,21398,0
-2.59366,42.21478,Sant Jaume de Llierca - Polígon Poliger sud,614,21399,0
-2.509402,42.189766,Olot - Càmping Les Tries,120098,26474,0
-2.504825,42.191829,Olot - C. Mestre Falla,120099,26475,0
-2.509887,42.189306,Olot - Club Natació,120097,26476,0
-2.462036,42.148012,Les Preses - Carrer Lilà,,26477,0
-2.373420,42.313694,Camprodon - Rotonda CAP,,26478,0
-2.186752,41.4197,Barcelona - La Sagrera (Av. Meridiana),,26479,0
-2.559619,41.746508,"Breda - Carretera d'Arbúcies, 17 (direcció Sant Celoni)",,26480,0
-2.873443,41.885128,Cassà de la Selva - Ajuntament,,26481,0
-2.819735,41.981485,Girona - Av. Álvarez de Castro,,26482,0
-0.631872,41.620633,Lleida - c. Príncep de Viana (exterior estació),,26483,0
-2.811992,41.963941,"Girona - Clínica Girona (c. Barcelona, 197)",,26484,0
-2.815486,42.016475,Sarrià de Ter - c. Mossèn Cinto Verdaguer (direcció Girona),P0317,10634,0
-2.815057,42.00906,Sarrià de Ter - pg. Capellades - Pla dels Socs,P0064,5700,0
-2.82448,42.00315,Girona - Rotonda Institut Narcís Xifra,P0336,23396,0
-2.819953,41.98983,Girona - Devesa / c. Pont de la Barca,P0145,5736,0
-2.819109,42.01775,Sarrià de Ter - Pla dels Vinyers,P0060,5696,0
-2.81741380692,42.016133719,Sarrià de Ter - C.A.P.,P0061,5697,0
-2.814827,42.01296,Sarrià de Ter - c. de Sant Ferriol,P0063,5699,0
-2.81836,41.99254,Girona - Rotonda del pont de la Barca (direcció Girona),P0157,13749,0
-2.82380118198,42.02343037,Sant Julià de Ramis - Pavelló (direcció Girona),P0320,16364,0
-2.81624,42.00499,Sarrià de Ter - Polígon Pla d'en Xunclà - TUCO (direcció Girona),P0065,13656,0
-2.82212142161,42.0284644095,Sant Julià de Ramis - rotonda Montagut,P0319,16359,0
-2.813604,42.01114,Sarrià de Ter - c. Xunclà (Marquesina),P0075,5759,0
-2.82327711582,42.0198640643,Sarrià de Ter - av. de França 242 / Biblioteca (direcció Sant Julià),P0325,5768,0
-2.822548,42.020334,Sarrià de Ter - Pla de la Rasa,P0059,5769,0
-2.416252,41.868653,Espinelves - Camp de futbol,,26485,0
-2.356857,41.891747,Sant Sadurní d'Osormort - La Fullaca (direcció Vic),,26486,0
-2.356373,41.890684,Sant Sadurní d'Osormort - La Fullaca (direcció Girona),,26487,0
-2.247199,41.933806,Vic - Universitat (direcció Estació),,26488,0
-2.247867,41.933980,Vic - Universitat (direcció Sant Hilari),,26489,0
-2.968684,42.226786,Vilamalla - C. Empordà / C. Girona,,26490,0
-2.969733,42.219018,Vilamalla - Poble,,26491,0
-2.992697,42.208994,Siurana,,26492,0
-2.977922,42.205731,Garrigàs - Tonyà,,26493,0
-2.952371,42.194023,Garrigàs,,26494,0
-2.956250,42.175871,Garrigàs - Santa Eulàlia i Palau de Santa Eulàlia,,26495,0
-2.954827,42.169757,Garrigàs - Arenys d'Empordà,,26496,0
-2.957844,42.164108,Garrigàs - Veïnat de Cases Noves,,26497,0
-2.955957,42.143913,Vilaür,,26498,0
-2.965102,42.122035,Camallera - Estació de Renfe,,26499,0
-2.925603,42.149401,Bàscara - Calabuig,,26500,0
-2.911156,42.157120,Bàscara,,26501,0
-2.927650,42.174245,Pontós - Vilajoan (cruïlla),,26502,0
-2.917466,42.185243,Pontós,,26503,0
-2.934750,42.211200,Borrassà - Creixell,,26504,0
-2.909487,42.219043,Ordis,,26505,0
-2.927717,42.219739,Borrassà,,26506,0
-2.951988,42.234591,Santa Llogaia d'Àlguema,,26507,0
-2.968198,42.258540,Figueres - Ronda Sud,,26508,0
-2.971688,42.248642,Figueres - Suca / St. Pau de Calçada,,26509,0
-2.970170,42.239534,Vilafant - Friolisa / Can Costa,,26510,0
-2.962113,42.232812,Vilamalla - Taller Mercedes,,26511,0
-2.959141,42.229205,Vilamalla - Taller Cuadrado,,26512,0
-2.962334,42.226660,Vilamalla - Esfabe Girona,,26513,0
-2.982150,42.228615,Vilamalla - Logística Dedo,,26514,0
-2.982598,42.226255,Vilamalla - Miquel Alimentació,,26515,0
-2.984710,42.226314,Vilamalla - Pacfren,,26516,0
-2.990388,42.227139,Vilamalla - Pa Fi - Mafesa,,26517,0
-2.998919,42.229030,Vilamalla - Fridasa,,26518,0
-2.991446,42.233957,El Far d'Empordà - Logis Empordà,,26519,0
-2.983984,42.266895,Figueres - Marca de l'Ham (direcció Logis Empordà),,26520,0
-2.983372,42.266990,Figueres - Marca de l'Ham (direcció Figueres),,26521,0
-3.171446,42.265039,Roses - Turisme (direcció Santa Margarida),,26522,0
-3.171696,42.264861,Roses - Turisme,,26523,0
-3.154164,42.269690,Roses - Querabs 1,,26524,0
-3.149748,42.270958,Roses - Querabs 2,,26525,0
-3.142673,42.267645,Roses - Port Joan,,26526,0
-3.146824,42.267454,Roses - Estel,,26527,0
-3.150633,42.263951,Roses - Bocana,,26528,0
-3.149613,42.260820,Roses - Estany 1,,26529,0
-3.152643,42.262595,Roses - Estany 2,,26530,0
-3.156138,42.263546,Roses - Estany 3,,26531,0
-3.158745,42.264477,Roses - Estany 4,,26532,0
-3.158530,42.265923,Roses - Bergantí,,26533,0
-3.155900,42.266381,Roses - Reig 1,,26534,0
-3.155692,42.268568,Roses - Reig 2,,26535,0
-3.176691,42.260954,Roses - Rhode,,26536,0
-3.181428,42.257239,Roses - Port,,26537,0
-3.185392,42.246575,Roses - Far (direcció Almadrava),,26538,0
-3.198168,42.246678,Roses - Canyelles (direcció Almadrava),,26539,0
-3.203140,42.242414,Roses - Almadrava 1 (direcció Almadrava 2),,26540,0
-3.207525,42.242743,Roses - Almadrava 2,,26541,0
-3.203787,42.242479,Roses - Almadrava 1 (direcció Roses),,26542,0
-3.197708,42.246992,Roses - Canyelles (direcció Roses),,26543,0
-3.185522,42.246576,Roses - Far (direcció Roses),,26544,0
-3.182000,42.255811,Roses - Moll,,26545,0
-3.185038,42.259217,Roses - Cuana,,26546,0
-3.180557,42.264487,Roses - Estació d'autobusos,,26547,0
-3.176893,42.266918,Roses - Cines,,26548,0
-3.074980,42.251390,Castelló d'Empúries - Castelló Nou,,26549,0
-3.074973,42.251405,Castelló d'Empúries - Zona Industrial,,26550,0
-3.070373,42.262402,Castelló d'Empúries - El Botxí,,26551,0
-3.076884,42.255919,Castelló d'Empúries - Hort d'en Negre (direcció Empuriabrava),,26552,0
-3.076135,42.255823,Castelló d'Empúries - Hort d'en Negre (direcció Castelló),,26553,0
-3.078315,42.258342,Castelló d'Empúries - Centres Escolars - CAP,,26554,0
-3.102384,42.251994,Castelló d'Empúries - Empuriabrava - Trabuc (direcció Empuriabrava),,26555,0
-3.103138,42.252076,Castelló d'Empúries - Empuriabrava - Trabuc (direcció Castelló),,26556,0
-3.102412,42.262496,Castelló d'Empúries - Empuriabrava - C-260 Policia Local,,26557,0
-3.104579,42.260564,Castelló d'Empúries - Empuriabrava - Ampuria Inn,,26558,0
-3.104640,42.257397,Castelló d'Empúries - Empuriabrava - Plaça de la Font,,26559,0
-3.106133,42.248345,Castelló d'Empúries - Empuriabrava - Comercial Alberes (direcció platja),,26560,0
-3.111604,42.245347,Castelló d'Empúries - Empuriabrava - Comercial Alberes (direcció Castelló),,26561,0
-3.111518,42.245297,Castelló d'Empúries - Empuriabrava - Montgrí (direcció platja),,26562,0
-3.115904,42.243356,Castelló d'Empúries - Empuriabrava - Montgrí (direcció Castelló),,26563,0
-3.121079,42.241273,Castelló d'Empúries - Empuriabrava - Els Arcs (direcció platja),,26564,0
-3.121082,42.241373,Castelló d'Empúries - Empuriabrava - Els Arcs (direcció Castelló),,26565,0
-3.124626,42.239868,Castelló d'Empúries - Empuriabrava - Xon's - Centre Cívic,,26566,0
-3.128881,42.243076,Castelló d'Empúries - Empuriabrava - Platja,,26567,0
-3.128864,42.243518,Castelló d'Empúries - Empuriabrava - Passarel·la Platja,,26568,0
-3.127288,42.244957,Castelló d'Empúries - Empuriabrava - Capitan - Port Salins (direcció platja),,26569,0
-3.126924,42.244752,Castelló d'Empúries - Empuriabrava - Capitan - Port Salins (direcció Castelló),,26570,0
-3.123085,42.247073,Castelló d'Empúries - Empuriabrava - Empúries A,,26571,0
-3.131135,42.252325,Castelló d'Empúries - Empuriabrava - Rubina Resort,,26572,0
-3.119359,42.247935,Castelló d'Empúries - Empuriabrava - Portofino (direcció Castelló),,26573,0
-3.119488,42.247574,Castelló d'Empúries - Empuriabrava - Portofino (direcció platja),,26574,0
-3.118093,42.248323,Castelló d'Empúries - Empuriabrava - Pení - Port Empordà,,26575,0
-3.112893,42.251336,Castelló d'Empúries - Empuriabrava - Pení - Port Banyuls (direcció Castelló),,26576,0
-3.112850,42.251274,Castelló d'Empúries - Empuriabrava - Pení - Port Banyuls (direcció platja),,26577,0
-3.107210,42.256712,Castelló d'Empúries - Empuriabrava - Interboat - Aeroclub (direcció Castelló),,26578,0
-3.107117,42.256733,Castelló d'Empúries - Empuriabrava - Interboat - Aeroclub (direcció platja),,26579,0
-3.134516,42.248600,Castelló d'Empúries - Empuriabrava - Platja Petita,,26580,0
-3.128325,42.247363,Castelló d'Empúries - Empuriabrava - Club Nàutic,,26581,0
-3.099055,42.260457,Castelló d'Empúries - Empuriabrava - Puigmal - Escola Bruel i INS,,26582,0
-2.754990,42.115313,Banyoles - Estany,,26583,0
-2.753637,42.113676,Banyoles - Urb. Font Pudosa,,26584,0
-2.741541,42.119044,Porqueres - Cal Germà,,26585,0
-2.683739,42.126240,Sant Miquel de Campmajor,,26586,0
-2.639730,42.127320,Mieres - Carretera,,26587,0
-2.639997,42.123274,Mieres - Centre,,26588,0
-2.818948,42.105237,Cornellà del Terri - Pujals dels Cavallers,,26589,0
-2.833728,42.106705,Cornellà del Terri - Pujals dels Pagesos,,26590,0
-2.852151,42.111548,Vilademuls - Vilamarí,,26591,0
-2.877779,42.114828,Vilademuls - Sant Esteve de Guialbes,,26592,0
-2.888934,42.118264,Vilademuls - Terradelles,,26593,0
-2.888692,42.138824,Vilademuls,,26594,0
-2.873856,42.148919,Vilademuls - Galliners (entrada poble),,26595,0
-2.820529,42.139293,Fontcoberta - Vilavenut,,26596,0
-2.792871,42.122769,Banyoles - Puigpalter de Dalt,,26597,0
-2.782927,42.121852,Banyoles - Can Puig 1 (c. Mestre Mateu / c. Catalunya),,26598,0
-2.779135,42.120663,"Banyoles - Can Puig 2 (c. Mestre Mateu, 2)",,26599,0
-2.776756,42.121662,Banyoles - Can Puig 3 (c. Bosc / c. Figueres),,26600,0
-2.774448,42.122171,Banyoles - Can Puig 4 (c. Figueres),,26601,0
-2.797350,42.134282,Fontcoberta - Veïnat de Fares,,26602,0
-2.811392,41.839493,Caldes de Malavella - Ajuntament,,26603,0
-2.825445,41.873267,Sant Andreu Salou - Poble,,26604,0
-2.437516,42.188914,Riudaura - Bústies,,26605,0
-2.408658,42.188876,Riudaura - C. d'Olot,,26606,0
-2.443570,42.176623,La Vall d'en Bas - La Pinya - Parc Infantil Can Gaburra,,26607,0
-2.436816,42.167829,La Vall d'en Bas - La Pinya - Veïnat de l'Avellana,,26608,0
-2.435733,42.153060,La Vall d'en Bas - El Mallol - Veïnat Nou,,26609,0
-2.446268,42.151716,La Vall d'en Bas - El Mallol - Veïnat Cirera,,26610,0
-2.455960,42.143732,Les Preses - Verntallat (c. Pau Casals),,26611,0
-2.444807,42.147827,La Vall d'en Bas - El Mallol - Les Olletes,,26612,0
-2.438264,42.147574,La Vall d'en Bas - El Mallol - Entrada al puig del Mallol,,26613,0
-2.424113,42.150131,La Vall d'en Bas - Sant Privat - CAP,,26614,0
-2.417756,42.149641,La Vall d'en Bas - Sant Privat - Ca la Carmelita,,26615,0
-2.413887,42.149710,La Vall d'en Bas - Sant Privat - Veïnat del Salt de Sallent,,26616,0
-2.419837,42.148923,La Vall d'en Bas - Sant Privat - Veïnat de Pocafarina,,26617,0
-2.436138,42.142052,La Vall d'en Bas - Puigpardines - Trencant,,26618,0
-2.441664,42.133519,La Vall d'en Bas - Puigpardines - Cooperativa,,26619,0
-2.439645,42.126564,La Vall d'en Bas - Joanetes - Can Trona (Centre de Cultura i Natura),,26620,0
-2.426181,42.121359,La Vall d'en Bas - Joanetes - Local social (Can Barris),,26621,0
-2.416771,42.120930,La Vall d'en Bas - Joanetes - L'Hostal de Dalt,,26622,0
-2.431690,42.119564,La Vall d'en Bas - Joanetes - La Coromina,,26623,0
-2.442212,42.121776,La Vall d'en Bas - Joanetes - Ctra. de Sant Esteve a Can Trona,,26624,0
-2.447968,42.103784,La Vall d'en Bas - Hostalets d'en Bas - Trencant del cementiri,,26625,0
-2.450336,42.101082,La Vall d'en Bas - Hostalets d'en Bas - Local social,,26626,0
-2.451579,42.102555,La Vall d'en Bas - Hostalets d'en Bas - Aparcament,,26627,0
-2.453992,42.116255,La Vall d'en Bas - Sant Esteve d'en Bas - CAP,,26628,0
-2.456011,42.117949,La Vall d'en Bas - Sant Esteve d'en Bas - C. Ample,,26629,0
-2.450763,42.121095,La Vall d'en Bas - Sant Esteve d'en Bas - Cruïlla Alberg,,26630,0
-2.587611,42.089976,Sant Aniol de Finestres - Centre,,26631,0
-2.614100,42.062800,Sant Aniol de Finestres - Sant Esteve de Llémena,,26632,0
-2.575822,42.066038,Les Planes d'Hostoles - Les Encies,,26633,0
-2.331016,42.322546,Vilallonga de Ter - La Roca,,26634,0
-2.315936,42.318357,Vilallonga de Ter - Abella,,26635,0
-2.281191,42.339454,Vilallonga de Ter - Tregurà de Baix,,26636,0
-2.287400,42.343460,Vilallonga de Ter - Tregurà de Dalt,,26637,0
-2.416093,42.321281,Camprodon - Fontrubí,,26638,0
-2.451124,42.338546,Camprodon - Rocabruna,,26639,0
-2.479218,42.321508,Camprodon - Beget,,26640,0
-2.244634,42.195597,Ripoll - Sant Bernabé - Cruïlla de Llaés,,26641,0
-2.268724,42.197074,Vallfogona de Ripollès - Mas Xixar,,26642,0
-2.278524,42.199151,Vallfogona de Ripollès - La Cooperativa,,26643,0
-2.304715,42.197285,Vallfogona de Ripollès - Centre,,26644,0
-2.196647,42.171434,Ripoll - Colònia Santa Maria,,26645,0
-2.276637,42.265995,Ogassa - Centre,,26646,0
-2.819790,42.015852,Sarrià de Ter - Pavelló (N-II),,26647,0
-2.823791,42.023064,Sant Julià de Ramis - Montagut / Pla de Baix,,26648,0
-2.821866,42.030041,Sant Julià de Ramis - Urb. Les Comes,,26649,0
-2.815295,42.029310,Sant Julià de Ramis - Golf (c. Bateria / Castell Montagut),,26650,0
-2.809051,42.035415,Sant Julià de Ramis - Golf (rotonda Castell Montagut),,26651,0
-2.804641,42.034597,"Sant Julià de Ramis - Golf (c. Can Casica, 6)",,26652,0
-2.805023,42.033607,"Sant Julià de Ramis - Golf (c. Can Casica, 30)",,26653,0
-2.838488,42.024852,Girona - Campdorà centre,,26654,0
-2.831473,42.022152,Girona - Campdorà disseminat,,26655,0
-2.808857,41.992904,Girona - Germans Sàbat - Centre Cívic,,26656,0
-2.788187,41.999032,Sant Gregori - Taialà,,26657,0
-2.774504,42.019042,Sant Gregori - Residència Els Avets,,26658,0
-2.773298,42.026272,Sant Gregori - Sant Medir,,26659,0
-2.768333,42.025721,Sant Gregori - Desviament de Cartellà,,26660,0
-2.759871,42.035886,Canet d'Adri - Montcal / Santa Cecília,,26661,0
-2.747173,42.046716,Canet d'Adri - Ctra. a Collsacarrera,,26662,0
-2.739173,42.051733,Canet d'Adri - La Vidella d'Adri,,26663,0
-2.728500,42.051173,Canet d'Adri - Can Colomé d'Adri,,26664,0
-2.734552,42.036492,Canet d'Adri - Camí de la Font,,26665,0
-2.737200,42.033450,Canet d'Adri - Ajuntament,,26666,0
-2.702690,42.023174,Sant Martí de Llémena - Llorà (marquesina),,26667,0
-2.682630,42.021526,Sant Martí de Llémena - Pla de Sant Joan,,26668,0
-2.647240,42.036890,Sant Martí de Llémena - Centre (Can Reixac),,26669,0
-2.643540,42.056680,Sant Martí de Llémena - Granollers de Rocacorba,,26670,0
-2.600343,42.073958,Sant Aniol de Finestres - Cruïlla de les Encies,,26671,0
-2.737650,41.992040,Sant Gregori - Veïnat de l'Església,,26672,0
-2.742014,42.000396,Sant Gregori - Escola Joan Riu,,26673,0
-2.733881,42.003229,Sant Gregori - Santa Afra,,26674,0
-2.757977,42.020983,Sant Gregori - La Vileta / Can Vila,,26675,0
-2.765963,42.023208,Sant Gregori - Cartellà (església),,26676,0
-2.821451,41.980376,Girona - Comissaria Mossos d'Esquadra,,26677,0
-3.02158,41.79012,Sant Feliu de Guíxols - Vilartagues (direcció estació),,26678,0
-3.02178,41.79024,Sant Feliu de Guíxols - Vilartagues (direcció Girona),,26679,0
+2.498979,42.188524,Olot - Parc dels Ocells - La Rodona,120038,120038,0
+2.74364,42.16742,Serinyà - Rotonda,P0353,P0353,0
+2.24577,42.009441,Les Masies de Voltregà - Despujol / Ctra. Sant Hipòlit,P0451,P0451,0
+2.24566,42.00951,Les Masies de Voltregà - Despujol / Ctra. Sant Hipòlit,P0450,P0450,0
+2.2451,42.017849,Les Masies de Voltregà - Vinyoles d'Orís,P0449,P0449,0
+2.75408,41.99077,Sant Gregori - Aparcament Rocapruna,P0369,P0369,0
+2.21734,42.10044,Sant Quirze de Besora (direcció Montesquiu),P0447,P0447,0
+2.80633,41.98977,Girona - c. Roberto Bolaño (sentit Girona),P0371,P0371,0
+2.81006,41.99222,Girona - Escola de música Sant Gregori (direcció Girona),P0372,P0372,0
+2.483755,42.192723,Olot - Comissaria Mossos d'Esquadra,120005,120005,0
+2.479988,42.184059,Olot - Mas La Creu,120031,120031,0
+2.82341,41.97435,Girona - Emili Grahit - UdG Centre (direcció Salt),P0604,P0604,0
+2.49756,42.2072,La Vall de Bianya - La Canya - Carrer Esperança (direcció Ripoll),P0605,P0605,0
+2.6529,41.91944,Brunyola - Sant Martí Sapresa (direcció Anglès),P0601,P0601,0
+2.5002,42.19342,Olot - Alba Rosa (direcció La Canya),P0602,P0602,0
+2.82371,41.97419,Girona - Emili Grahit - Església Sant Josep (direcció Quart),P0603,P0603,0
+2.63993,42.21761,Argelaguer cruïlla (direcció Sant Jaume),P0597,P0597,0
+2.64116,42.21603,Argelaguer cruïlla (direcció Tortellà),P0598,P0598,0
+2.77116,42.10442,Porqueres - Carrer Colom,P0599,P0599,0
+2.65354,41.91885,Brunyola - Sant Martí Sapresa (direcció Santa Coloma),P0600,P0600,0
+2.16924,42.22969,Campdevànol - Pavelló (direcció Ribes),P0205,P0205,0
+2.498999,42.188387,Olot - Parc dels Ocells - La Rodona,120037,120037,0
+2.482314,42.176336,Olot - Passeig de Sant Roc,120057,120057,0
+2.75067,42.2063,Maià de Montcal - Cruïlla N260 (direcció Olot),P0090,P0090,0
+2.484736,42.179208,Olot - Plaça Catalunya,120048,120048,0
+2.65545,41.74681,Massanes cruïlla - Huijbregts (direcció Hostalric),P0622,P0622,0
+2.483754,42.180445,Olot - Escola Pia,120084,120084,0
+2.482256,42.176684,Olot - Passeig de Sant Roc,120056,120056,0
+2.48422,42.179038,Olot - Plaça Catalunya,120047,120047,0
+2.45026,42.12931,La Vall d'en Bas - Polígon La Serra (direcció Olot),P0621,P0621,0
+2.49756,42.197983,Olot - Institut Escola Greda,120002,120002,0
+2.494031,42.184785,Olot - Plaça del Carme,120033,120033,0
+2.493679,42.184348,Olot - Plaça del Carme,120034,120034,0
+2.496851,42.200568,Olot - C. del Conflent,120001,120001,0
+2.73264,41.91186,Vilobí d'Onyar - Sant Dalmai - Can Gros (direcció Girona),P0081,P0081,0
+2.496281,42.186644,Olot - Sant Miquel,120036,120036,0
+2.74677,41.90778,Vilobí d'Onyar - Salitja - pl. Major,P0082,P0082,0
+2.499505,42.189005,Olot - La Rodona,120014,120014,0
+2.24498,42.017849,Les Masies de Voltregà - Vinyoles d'Orís,P0448,P0448,0
+2.80643,41.98988,Girona - c. Roberto Bolaño (sentit Sant Gregori),P0370,P0370,0
+2.45368,42.21113,La Vall de Bianya - Hostalnou (direcció Ripoll),P0217,P0217,0
+2.48398,42.20878,La Vall de Bianya - Llocalou (direcció Olot),P0216,P0216,0
+2.44001,42.22176,La Vall de Bianya - Can Pairó (direcció Ripoll),P0219,P0219,0
+2.45325,42.21107,La Vall de Bianya - Hostalnou (direcció Olot),P0218,P0218,0
+2.73904,41.88805,Vilobí d'Onyar - c. Sant Narcís,P0085,P0085,0
+2.21662,42.10092,Sant Quirze de Besora (direcció Sant Hipòlit),P0446,P0446,0
+2.40948,42.24292,La Vall de Bianya - Sant Salvador de Bianya (direcció Olot),P0222,P0222,0
+2.41092,42.24292,La Vall de Bianya - Sant Salvador de Bianya (direcció Ripoll),P0221,P0221,0
+2.52725,42.175152,Olot - Batet de la Serra,P0224,P0224,0
+2.32631,42.246639,Sant Joan de les Abadesses - Túnel-rotonda,P0223,P0223,0
+2.20819,42.10901,Montesquiu (direcció Ripoll),P0445,P0445,0
+3.02249,41.78085,Sant Feliu de Guíxols - Estació d'autobusos,P0356,P0356,0
+2.499494,42.188885,Olot - La Rodona,120015,120015,0
+2.30364,42.19809,Vallfogona de Ripollès - ctra. d'Olot (direcció Olot),P0071,P0071,0
+2.21059,42.19569,Ripoll - Font del Sofre (direcció Ripoll),P0072,P0072,0
+2.37865,42.20343,Riudaura - La Cantina (direcció Olot),P0069,P0069,0
+2.30328,42.1981,Vallfogona de Ripollès - ctra. d'Olot (direcció Ripoll),P0070,P0070,0
+2.40779,42.19784,Riudaura - Serrota (direcció Olot),P0067,P0067,0
+2.37926,42.20321,Riudaura - La Cantina (direcció Ripoll),P0068,P0068,0
+2.819217,41.996586,Girona - Hospital Trueta (direcció Girona),P0148,P0148,0
+2.40747,42.19799,Riudaura - Serrota (direcció Ripoll),P0066,P0066,0
+2.4173,42.19673,Riudaura - Cruïlla N260z (direcció Olot),P0054,P0054,0
+2.819371,41.997322,Girona - Hospital Trueta (direcció Sarrià),P0110,P0110,0
+2.781508,41.97247,Salt - c. Joaquim Ruyra (direcció Girona),P0004,P0004,0
+2.962186,42.264236,Figueres - c. Col·legi (direcció Figueres),P0195,P0195,0
+2.784873,41.97344,Salt - Plaça Jacint Verdaguer (direcció Girona),P0005,P0005,0
+2.788231,41.97444,Salt - c. Doctor Ferran (direcció Girona),P0006,P0006,0
+2.792721,41.97533,Salt - Ajuntament (direcció Girona),P0007,P0007,0
+2.795316,41.97569,Salt - c. Miguel de Cervantes (direcció Girona),P0008,P0008,0
+2.798494,41.97613,Salt - Plaça del Veïnat (direcció Girona),P0009,P0009,0
+2.79298,41.96876,Salt - Escola Universitària de la Salut i l'Esport (EUSES 2),P0011,P0011,0
+2.75046,42.20618,Maià de Montcal - Cruïlla N260 (direcció Figueres),P0089,P0089,0
+3.07983,41.858139,Calonge - Supermercat Pijoan,P0452,P0452,0
+2.74274,41.88659,Vilobí d'Onyar - Escola Madrenys (direcció Santa Coloma),P0298,P0298,0
+2.946959,42.258181,Vilafant - Rotonda ctra. Olot (direcció Figueres),P0192,P0192,0
+2.79605,41.93369,Fornells de la Selva - Polígon Riudellots de la Selva (direcció Riudellots),P0455,P0455,0
+2.79676,41.93377,Fornells de la Selva - Polígon Fornells de la Selva (direcció Girona),P0456,P0456,0
+2.76905,41.89912,Vilobí d'Onyar - CIM Selva (direcció aeroport),P0453,P0453,0
+2.76905,41.89893,Vilobí d'Onyar - CIM Selva (direcció Riudellots),P0454,P0454,0
+2.9241,42.41963,Cantallops,P0540,P0540,0
+2.82075,42.2209,Cabanelles - Can Vila (direcció Olot),P0096,P0096,0
+2.68405,41.904171,Brunyola - Plaça de Brunyola,P0297,P0297,0
+2.79074,42.10119,Cornellà del Terri - Borgonyà - Xocolates Torres (direcció Girona),P0350,P0350,0
+2.95215,42.25925,Vilafant - av. Maria Torres (direcció Figueres),P0292,P0292,0
+2.94023,42.25089,Vilafant - Ajuntament / Obres Públiques (direcció Figueres),P0293,P0293,0
+2.89935,42.23982,Vilanant - Cruïlla ctra. Taravaus (direcció Olot),P0197,P0197,0
+2.95211,42.25934,Vilafant - av. Maria Torres (direcció Olot),P0291,P0291,0
+2.9547,42.25412,Vilafant - C.A.P. (direcció Figueres),P0296,P0296,0
+2.79114,42.10113,Cornellà del Terri - Borgonyà - Sergasa (direcció Banyoles),P0349,P0349,0
+2.94,42.25094,Vilafant - Ajuntament / Obres públiques (direcció Avinyonet),P0294,P0294,0
+2.95481,42.25401,Vilafant - C.A.P. (direcció Olot),P0295,P0295,0
+2.63608,41.95716,Anglès (direcció Olot),P0377,P0377,0
+2.67424,41.9705,Bescanó - Vilanna (direcció Girona),P0376,P0376,0
+2.63614,41.95703,Anglès (direcció Santa Coloma),P0378,P0378,0
+2.62227,41.96916,La Cellera de Ter - Farmàcia (direcció Anglès),P0380,P0380,0
+2.62206,41.96934,La Cellera de Ter (direcció Olot),P0379,P0379,0
+2.40931,42.14924,La Vall d'en Bas - Sant Privat d'en Bas,P0518,P0518,0
+2.26522,42.42674,Setcases - Vallter 2000 - Estació esquí,P0517,P0517,0
+2.44439,42.14767,La Vall d'en Bas - Les Olletes (direcció Les Preses),P0520,P0520,0
+2.88301,42.40124,La Jonquera - C.C. Gran Jonquera (direcció La Jonquera),P0536,P0536,0
+2.60329,42.01049,Amer (direcció Anglès),P0384,P0384,0
+2.95888,42.24382,Vilafant - Pavelló,P0183,P0183,0
+2.71461,41.82626,Riudarenes - C.A.P. (direcció Sils),P0402,P0402,0
+2.65514,41.89684,Brunyola cruïlla - Can Merla (direcció Anglès),P0401,P0401,0
+2.54007,42.05696,Les Planes d'Hostoles,P0385,P0385,0
+2.54006,42.05686,Les Planes d'Hostoles (direcció Anglès),P0386,P0386,0
+2.14627,41.37761,Barcelona - Carrer Tarragona 129,P0631,P0631,0
+2.17052,41.39089,Barcelona - Avinguda Gran Via 658,P0632,P0632,0
+2.9205,42.33671,Biure - E.S. Montroig (direcció Jonquera),P0547,P0547,0
+2.9197,42.33734,Biure - E.S. Montroig (direcció Figueres),P0548,P0548,0
+2.92113,42.31533,Pont de Molins (direcció Les Escaules),P0545,P0545,0
+2.92107,42.31527,Pont de Molins (direcció Figueres),P0546,P0546,0
+2.81613,42.24792,Lladó - Taller Asparó,P0399,P0399,0
+2.6548,41.8922,Brunyola cruïlla - Can Merla (direcció Santa Coloma),P0400,P0400,0
+2.88378,42.39025,Agullana - Dallas (direcció França),P0551,P0551,0
+2.88299,42.39302,Agullana - Dallas (direcció Girona),P0552,P0552,0
+2.819576,41.99375,Girona - Sant Ponç (direcció Sarrià),P0109,P0109,0
+2.80237,41.9744,Girona - c. del Turó (direcció Girona),P0104,P0104,0
+2.821274,41.9899,Girona - pg. de la Devesa (La Copa),P0108,P0108,0
+2.80924,41.9764,Girona - c. Riu Güell (direcció Girona),P0308,P0308,0
+2.478105,42.189656,Olot - Estadi Municipal d'Esports,120087,120087,0
+2.83002,41.9741,Girona - c. del Carme 72 (direcció Girona),P0134,P0134,0
+2.47354,42.18867,Olot - Av. President Lluís Companys,120090,120090,0
+2.507588,42.19037,Olot - Ctra. Les Tries,120019,120019,0
+2.473504,42.188714,Olot - Av. President Lluís Companys,120088,120088,0
+2.469128,42.187345,Olot - Hospital Nou,120089,120089,0
+2.500582,42.195065,Olot - C. d'Esteve Molas,120082,120082,0
+2.71467,41.76902,Maçanet de la Selva - Mas Altaba cruïlla (direcció Maçanet),P0626,P0626,0
+2.70076,41.77421,Maçanet de la Selva - Maçanet Residencial - Avinguda dels Arbres (direcció Hostalric),P0625,P0625,0
+2.56869,42.14624,Santa Pau (direcció Olot),P0397,P0397,0
+2.71484,41.76914,Maçanet de la Selva - Mas Altaba cruïlla (direcció Residencial),P0627,P0627,0
+2.84238,41.70126,Lloret de Mar - Estació d'autobusos,P0425,P0425,0
+2.3652,42.30973,Camprodon - Estació d'autobusos,P0426,P0426,0
+2.70104,41.77416,Maçanet de la Selva - Maçanet Residencial - Avinguda dels Arbres (direcció Maçanet),P0624,P0624,0
+2.65588,41.7472,Massanes cruïlla - Huijbregts (direcció Maçanet),P0623,P0623,0
+3.04861,41.79176,Platja d'Aro - S'Agaró - Rotonda Avinguda Vall d'Aro,P0421,P0421,0
+2.10313,41.50374,Cerdanyola del Vallès - Universitat Autònoma de Bellaterra - Terminal Sud,P0422,P0422,0
+2.77746,41.79135,Vidreres - Mercadona (direcció Sils),P0423,P0423,0
+2.77711,41.79142,Vidreres - Mercadona (direcció Lloret),P0424,P0424,0
+2.99444,41.81387,Santa Cristina d'Aro - Esclat (direcció Llagostera),P0420,P0420,0
+2.5688,42.14623,Santa Pau (direcció Banyoles),P0398,P0398,0
+2.78092,42.10729,Porqueres - Mata - CaixaBank (direcció Banyoles),P0351,P0351,0
+2.7802,42.10761,Porqueres - Mata - Estanc (direcció Girona),P0352,P0352,0
+2.81391,42.05788,Palol de Revardit - Riudellots de la Creu - Rotonda (direcció Girona),P0344,P0344,0
+2.81514,42.05828,Palol de Revardit - Riudellots de la Creu - Rotonda (direcció Banyoles),P0343,P0343,0
+2.7883,41.97194,Salt - pl. Sant Cugat (Mercat Municipal) (direcció Girona),P0024,P0024,0
+2.78832,41.9721,Salt - Mercat Municipal (direcció Salt),P0003,P0003,0
+2.495863,42.180293,Olot - C. Sant Cristòfor,120054,120054,0
+2.476634,42.169739,Olot - Parc de Pequín,120076,120076,0
+2.495974,42.180288,Olot - C. Sant Cristòfor,120055,120055,0
+2.491929,42.181353,Olot - Estació d'Autobusos,120512,120512,0
+2.491455,42.181379,Olot - Estació d'Autobusos,120511,120511,0
+2.491591,42.181051,Olot - Estació d'Autobusos,120513,120513,0
+2.485656,42.180838,Olot - Plaça Clarà,120095,120095,0
+2.491151,42.181,Olot - Estació d'Autobusos,120514,120514,0
+2.76285,42.12485,Banyoles - Vila Olímpica (direcció Girona),P0340,P0340,0
+2.76321,42.1244,Banyoles - Vila Olímpica (direcció Serinyà),P0339,P0339,0
+2.29822,42.34234,Vilallonga de Ter - Cruïlla de Tregurà (direcció Camprodon),P0213,P0213,0
+2.29841,42.34238,Vilallonga de Ter - Cruïlla de Tregurà (direcció Setcases),P0212,P0212,0
+2.31002,42.33155,Vilallonga de Ter - Zona esportiva (direcció Camprodon),P0211,P0211,0
+2.30999,42.33166,Vilallonga de Ter - Zona esportiva (direcció Setcases),P0210,P0210,0
+2.3433,42.32028,Llanars - Bar Mercè (direcció Camprodon),P0208,P0208,0
+2.34129,42.253502,Sant Pau de Segúries - Mas Repuntxó,P0207,P0207,0
+2.83793,42.283878,Cistella - Vilarig - Cruïlla GIP-5102,P0269,P0269,0
+3.12662,41.85422,Palamós - Estació d'autobusos,P0266,P0266,0
+3.13987,41.87611,Vall-llobrega - Polígon,P0267,P0267,0
+3.10024,41.84682,Calonge - Sant Antoni de Calonge - c. Vaixell (direcció Palamós),P0264,P0264,0
+3.09958,41.84681,Calonge - Sant Antoni de Calonge - c. Vaixell (direcció Platja d'Aro),P0265,P0265,0
+3.06809,41.81936,Platja d'Aro - c. Marina (direcció Palamós),P0262,P0262,0
+3.06821,41.81964,Platja d'Aro - c. Marina (direcció Girona),P0263,P0263,0
+2.48365,42.20888,La Vall de Bianya - Llocalou (direcció Ripoll),P0215,P0215,0
+2.3004,42.37304,Setcases - Rotonda entrada,P0214,P0214,0
+2.802599,41.97635,Girona - Plaça del Barco (direcció Salt),P0144,P0144,0
+2.819032,42.01765,Sarrià de Ter - Pla de Vinyers (direcció Sant Julià),P0324,P0324,0
+2.828499,41.97419,Girona - c. Julià de Chia (direcció Girona),P0160,P0160,0
+2.84234,41.96975,Girona - Vila-Roja - Escola Sagrada Família (direcció Quart),P0406,P0406,0
+2.8423,41.96984,Girona - Vila-Roja - Escola Sagrada Família (direcció Girona),P0407,P0407,0
+2.51387,41.87381,Sant Hilari Sacalm - Carretera d'Arbúcies (direcció Santa Coloma),P0648,P0648,0
+2.824645,41.99697,Girona - c. de Pedret / Centre Cívic (direcció Vila-roja),P0335,P0335,0
+2.76618,42.09707,Camós - La Bòbila (direcció Banyoles),P0503,P0503,0
+2.76611,42.09725,Camós - La Bòbila (direcció Palol),P0502,P0502,0
+2.66818,41.85621,Santa Coloma de Farners - I.E.S.,P0578,P0578,0
+2.7661,42.10233,Camós - Farmàcia Camós (direcció Palol),P0500,P0500,0
+2.77557,42.1066,Porqueres - Pavelló,P0507,P0507,0
+2.77689,42.10464,Porqueres - Marià Fortuny,P0506,P0506,0
+2.76745,42.10399,Porqueres - Carrer Colom,P0505,P0505,0
+2.76729,42.09418,Camós - Ajuntament,P0504,P0504,0
+2.48142,42.1921,Olot - Polígon Pla de Baix - Avinguda d'Europa (direcció Figueres),P0574,P0574,0
+2.48084,42.19202,Olot - Polígon Pla de Baix - Avinguda Europa (direcció Ripoll),P0575,P0575,0
+2.77042,42.11204,Banyoles - Plaça Sant Pere,P0509,P0509,0
+2.772,42.10993,Banyoles - Escola Pla Ametller,P0508,P0508,0
+2.81538,42.08651,Cornellà del Terri - Els Belluguets (direcció Banyoles),P0347,P0347,0
+2.81497,42.08646,Cornellà del Terri - Els Belluguets (direcció Girona),P0348,P0348,0
+2.49876,42.19951,Olot - Institut Escola Greda (direcció La Canya),P0576,P0576,0
+2.49868,42.19927,Olot - Institut Escola Greda (direcció Olot),P0577,P0577,0
+2.843852,41.97124,Girona - c. Planura,P0146,P0146,0
+2.816675,42.01328,Sarrià de Ter - c. Joan Fuster / c. Segarra (direcció Sant Julià),P0326,P0326,0
+2.490457,42.178101,Olot - Pont de Cal Russet,120058,120058,0
+2.9549,42.26458,Figueres - c. Empordà / c. Damas Calvet (direcció Les Forques),P0175,P0175,0
+2.487135,42.180632,Olot - Hospital de Sant Jaume,120050,120050,0
+2.95951,42.25274,Figueres - Olivar Gran (direcció hospital),P0185,P0185,0
+2.51409,41.87385,Sant Hilari Sacalm - Carretera d'Arbúcies (direcció Sant Hilari),P0647,P0647,0
+2.50847,41.87831,Sant Hilari Sacalm - Estació d'autobusos - Ajuntament,P0646,P0646,0
+2.76028,41.99052,Sant Gregori - Ajuntament (direcció Girona),P0643,P0643,0
+2.76028,41.9906,Sant Gregori - Ajuntament (direcció Llorà),P0642,P0642,0
+2.95604,42.26216,Figueres - Poble Nou (direcció hospital),P0189,P0189,0
+2.77457,41.99002,Sant Gregori - Ham Session (direcció Girona),P0645,P0645,0
+2.77456,41.99027,Sant Gregori - Club de pàdel (direcció Sant Gregori),P0644,P0644,0
+2.81638,42.0049,Sarrià de Ter - Polígon Pla d'en Xunclà - TUCO (direcció Sarrià),P0052,P0052,0
+2.78279989958,41.9711152015,Salt - Pavelló (direcció Bescanó),P0037,P0037,0
+2.824103,42.01491,Sarrià de Ter - Pont de l'Aigua (direcció Girona),P0057,P0057,0
+2.8163,41.97946,Girona - Estació d'autobusos (exterior),P0201,P0201,0
+2.478875,42.172381,Olot - Parc Nou,120071,120071,0
+2.93613,42.24709,Vilafant - c. Comerç (direcció Figueres),P0363,P0363,0
+2.477455,42.172397,Olot - Institut Bosc de la Coma,120070,120070,0
+2.480269,42.167477,Olot - Piscina Municipal,120083,120083,0
+2.479538,42.173333,Olot - Recinte Firal,120072,120072,0
+2.475229,42.169799,Olot - Av. del Puig Roig,120069,120069,0
+2.960824,42.266501,Figueres - Rambla (direcció Vilafant),P0878,P0878,0
+2.63922,41.74622,Hostalric - Plaça dels Bous (direcció Sant Celoni),P0661,P0661,0
+2.63928,41.74614,Hostalric - Plaça dels Bous (direcció Girona),P0660,P0660,0
+2.54897,41.72007,Riells - Plaça del mercat (direcció Sant Celoni),P0663,P0663,0
+2.54911,41.72007,Riells - Plaça del mercat (direcció Breda),P0662,P0662,0
+2.56688,41.7287,Breda - Cruïlla estació (direcció Breda),P0657,P0657,0
+2.56145,41.74893,Breda - C.A.P. (direcció Riells),P0656,P0656,0
+2.54673,41.71744,Sant Celoni - La Batllòria - Carrer Escoles,P0659,P0659,0
+2.56527,41.72758,Breda - Cruïlla Estació (direcció Sant Celoni),P0658,P0658,0
+2.480147,42.186025,Olot - Mas Bosser,120086,120086,0
+2.62615,41.74525,Hostalric - Rústic Gastrobar (direcció Girona),P0665,P0665,0
+2.62703,41.74572,Hostalric - Repsol (direcció Sant Celoni),P0664,P0664,0
+1.27392,41.673752,Cervera - Estació d'autobusos,P0227,P0227,0
+1.83342,41.731831,Manresa - Estació d'autobusos,P0228,P0228,0
+0.63191,41.62122,Lleida - Estació d'autobusos,P0225,P0225,0
+1.13805,41.65044,Tàrrega - Estació d'autobusos,P0226,P0226,0
+2.76966,42.1472,Fontcoberta - Melianta (direcció Banyoles),P0231,P0231,0
+2.79495,42.17727,Esponellà - Plaça 1 d'octubre (direcció Banyoles),P0232,P0232,0
+2.76569,41.896729,Vilobí d'Onyar - Aeroport Girona Costa Brava,P0229,P0229,0
+2.76979,42.14679,Fontcoberta - Melianta (direcció Figueres),P0230,P0230,0
+2.79502,42.1773,Esponellà - Plaça 1 d'octubre (direcció Figueres),P0233,P0233,0
+2.72006,41.89074,Vilobí d'Onyar - L'Esquirol (direcció Santa Coloma),P0086,P0086,0
+2.41736,42.19677,Riudaura - Cruïlla N260z (direcció Ripoll),P0053,P0053,0
+2.82178,41.986301,Girona - av. Ramon Folch (Rest. Argadà),P0118,P0118,0
+2.43824,42.19584,Riudaura - Bastons - ctra. N260z (direcció Olot),P0049,P0049,0
+2.43824,42.19593,Riudaura - Bastons - ctra. N260z (direcció Ripoll),P0048,P0048,0
+2.49153,42.180775,Olot - Estació d'autobusos,P0047,P0047,0
+2.4976,42.20602,La Vall de Bianya - La Canya - ctra. d'Olot (direcció Ripoll),P0046,P0046,0
+2.82198,41.986523,Girona - av. Ramon Folch (Jutjats),P0107,P0107,0
+2.80625,41.97505,Girona - Pavelló Santa Eugènia (direcció Girona),P0105,P0105,0
+2.80624,41.97525,Girona - Pavelló Santa Eugènia (direcció Salt),P0103,P0103,0
+2.81538,41.97761,Girona - Estació d'autobusos (interior),P0200,P0200,0
+2.471273,42.169009,Olot - Pl. de Pablo Ruiz Picasso,120073,120073,0
+2.78809,41.96871,Salt - Escoles/Comissaries (direcció Espai),P0300,P0300,0
+2.496206,42.186704,Olot - Sant Miquel,120035,120035,0
+2.461442,42.184461,Olot - Les Planotes,120021,120021,0
+2.55984,41.75151,Breda - Can Blanc,P0651,P0651,0
+2.458107,42.183881,Olot - Pisos Garrotxa,120020,120020,0
+2.95822,42.26594,Figueres - Plaça del Sol / av. Salvador Dalí (direcció hospital),P0191,P0191,0
+2.95479,42.25416,Vilafant - C.A.P. (direcció hospital),P0186,P0186,0
+2.76404,41.9697,Bescanó - Montfullà (direcció Girona),P0476,P0476,0
+2.7661,41.96944,Bescanó - Montfullà (direcció Olot),P0475,P0475,0
+2.41022,42.188999,Riudaura,P0474,P0474,0
+2.91912,42.24562,Avinyonet de Puigventós - Cruïlla (direcció Olot),P0362,P0362,0
+2.91927,42.24544,Avinyonet de Puigventós - Cruïlla (direcció Figueres),P0361,P0361,0
+2.81059,41.8967,Riudellots de la Selva - Estació tren (direcció Riudellots),P0473,P0473,0
+2.81082,41.89682,Riudellots de la Selva - Estació tren (direcció Cassà),P0472,P0472,0
+2.500099,42.193134,Olot - Av. Alba Rosa,120007,120007,0
+2.51143,42.16137,Olot - Can Blanc (direcció Olot),P0478,P0478,0
+2.51118,42.16149,Olot - Can Blanc (direcció Santa Pau),P0477,P0477,0
+2.825208,42.01007,Girona - Pisos Sindicals (direcció Sarrià),P0331,P0331,0
+2.824958,42.00675,Girona - pg. Sant Joan Bosco / Farmàcia (direcció Celrà),P0114,P0114,0
+2.8247,42.0034,Girona - Institut Narcís Xifra (direcció Sarrià),P0120,P0120,0
+2.824512,42.00072,Girona - c. Pedret / Museu d'Arqueologia (direcció Sarrià),P0330,P0330,0
+2.825614,42.019609,Sarrià de Ter - c. del Carrilet (direcció Sant Julià),P0051,P0051,0
+2.825045,42.01688,Sarrià de Ter - Ajuntament (direcció Sant Julià),P0050,P0050,0
+2.82469,42.01476,Sarrià de Ter - Pont de l'Aigua / c. Major (direcció Sant Julià),P0332,P0332,0
+2.825777,42.01259,Girona - Parròquia Pont Major (direcció Celrà),P0112,P0112,0
+2.502919,42.189626,Olot - Ctra. Les Tries,120016,120016,0
+2.475951,42.183925,Olot - Mas Baix,120029,120029,0
+2.44,42.22125,La Vall de Bianya - Can Pairó (direcció Olot),P0220,P0220,0
+2.74014,41.96613,Bescanó (direcció Girona),P0374,P0374,0
+2.76195,42.11485,Banyoles - Clínica Salus,P0511,P0511,0
+2.76531,42.11308,Banyoles - Passeig Mossèn Lluís Constants,P0510,P0510,0
+2.73858,41.96635,Bescanó (direcció Olot),P0373,P0373,0
+2.77436,42.10392,Porqueres - C. Martí i Pol,P0514,P0514,0
+2.78162,42.12079,Banyoles - Carrer Ramils (direcció Banyoles),P0515,P0515,0
+2.74343,41.80927,Sils - Ajuntament (direcció Riudarenes),P0405,P0405,0
+2.7719,42.14824,Fontcoberta - Carrer,P0513,P0513,0
+2.78147,42.12066,Banyoles - Carrer Ramils (direcció Puigpalter),P0516,P0516,0
+2.67417,41.9706,Bescanó - Vilanna (direcció Anglès),P0375,P0375,0
+2.80107,41.97364,Salt - c. Alfons Moré (direcció Salt),P0040,P0040,0
+2.77189,42.14721,Fontcoberta - Carrer Manel Alemany,P0512,P0512,0
+2.805533,41.97715,Girona - c. de la Sèquia Monar (direcció Salt),P0143,P0143,0
+2.90636,41.82936,Llagostera - Polígon Llagostera - Citroën (direcció Sant Feliu),P0607,P0607,0
+2.92875,42.31389,Pont de Molins - Centre Cívic,P0522,P0522,0
+2.60561,41.98405,La Cellera de Ter - El Pasteral (direcció Anglès),P0382,P0382,0
+2.6059,41.98399,La Cellera de Ter - El Pasteral (direcció Olot),P0381,P0381,0
+2.93762,42.28617,Figueres - C.P. Puig de les Basses,P0521,P0521,0
+2.85947,42.33245,Boadella (direcció Les Escaules),P0526,P0526,0
+2.85961,42.33244,Boadella (direcció Biure),P0525,P0525,0
+2.88322,42.32081,Boadella - Les Escaules,P0524,P0524,0
+2.92568,42.31489,Pont de Molins - Ajuntament,P0523,P0523,0
+2.89372,42.33724,Biure (direcció Pont de Molins),P0527,P0527,0
+2.81721,41.98138,Girona - Plaça Joan Brossa,P0100,P0100,0
+2.841502,41.97177,Girona - Pavelló de Vila-roja,P0127,P0127,0
+2.838939,41.97068,Girona - c. Mas Ramadà (direcció Font),P0126,P0126,0
+2.82954,41.9741,Girona - c. Carme 72 (direcció Vila-roja),P0125,P0125,0
+2.825878,41.97489,Girona - Pont Font del Rei (direcció Vila-roja),P0124,P0124,0
+2.822448,41.98119,Girona - pl. Pompeu Fabra / pl. Catalunya (direcció Vila-roja),P0147,P0147,0
+2.81992,41.98384,Girona - av. Jaume I / pl. 1 d'Octubre (direcció Vila-roja),P0121,P0121,0
+2.82462,41.991,Girona - c. Palafrugell / Pista esportiva (direcció Vila-roja),P0119,P0119,0
+2.8251,42.00982,Girona - Pisos Sindicals (direcció Vila-roja),P0113,P0113,0
+2.81793,41.99957,Girona - pl. de la Vila de Perpinyà (direcció Sarrià),P0111,P0111,0
+2.86824,41.89137,Cassà de la Selva - Entrada (direcció Girona),P0368,P0368,0
+2.86634,41.89227,Cassà de la Selva - Entrada (direcció Llagostera),P0367,P0367,0
+2.46859,42.183348,Olot - Institut Garrotxa,120025,120025,0
+2.46907,42.18736,Olot - Hospital Nou,P0611,P0611,0
+2.479988,42.180737,Olot - C. Gladiols,120043,120043,0
+2.28756,42.23424,Sant Joan de les Abadesses (direcció Camprodon),P0436,P0436,0
+2.479093,42.183035,Olot - Plaça de Montolivet,120039,120039,0
+2.82446,41.99979,Girona - c. Pedret 95 / Museu Arqueologia (direcció Vila-roja),P0334,P0334,0
+2.479295,42.183073,Olot - Plaça de Montolivet,120040,120040,0
+2.476437,42.182577,Olot - C. Geranis,120041,120041,0
+2.477748,42.181816,Olot - Església Sant Pere Màrtir,120042,120042,0
+2.477652,42.190421,Olot - Estadi Municipal d'Esports,120010,120010,0
+2.484816,42.190258,Olot - Institut Montsacopa,120094,120094,0
+2.484917,42.190335,Olot - Institut Montsacopa,120012,120012,0
+2.507052,42.193863,Olot - C. Eduard Toldrà,120009,120009,0
+2.478025,42.189604,Olot - Estadi Municipal d'Esports,120011,120011,0
+2.484557,42.188468,Olot - Escola Morrot,120085,120085,0
+2.74489,42.2213,Maià de Montcal - Plaça Teresa Bordanoba,P0617,P0617,0
+2.70719,42.23579,Beuda - Zona de bústies,P0618,P0618,0
+2.44306,42.1227,La Vall d'en Bas - Can Trona (direcció autovia),P0615,P0615,0
+2.73515,42.20543,Maià de Montcal - Urbanització El Molí d'en Llorenç,P0616,P0616,0
+2.24929,41.93273,Vic - Estació d'autobusos,P0396,P0396,0
+2.44289,42.12251,La Vall d'en Bas - Can Trona,P0614,P0614,0
+2.42522,42.12087,La Vall d'en Bas - Joanetes - Can Barris (direcció Sant Esteve),P0612,P0612,0
+2.42517,42.12087,La Vall d'en Bas - Joanetes - Can Barris (direcció Bracons),P0613,P0613,0
+2.35931,42.29488,Camprodon - Colònia Estabanell (direcció Camprodon),P0428,P0428,0
+2.35927,42.29472,Camprodon - Colònia Estabanell (direcció Sant Pau),P0427,P0427,0
+2.36822,42.28119,Sant Pau de Segúries - La Ral (direcció Camprodon),P0430,P0430,0
+2.3681,42.28125,Sant Pau de Segúries - La Ral (direcció Sant Pau),P0429,P0429,0
+2.3665,42.26283,Sant Pau de Segúries - Església (direcció Camprodon),P0432,P0432,0
+2.36622,42.2626,Sant Pau de Segúries - Església (direcció Ripoll),P0431,P0431,0
+2.44389,42.17617,La Vall d'en Bas - La Pinya - Can Gaburra,P0619,P0619,0
+2.45029,42.12968,La Vall d'en Bas - Polígon La Serra (direcció Vic),P0620,P0620,0
+2.10453,42.31843,Planoles - ctra. del Collet (direcció Ribes),P0243,P0243,0
+2.09815,42.32076,Planoles - Planes de Rigart (direcció La Molina),P0244,P0244,0
+2.471082,42.171611,Olot - C. de la Garrotxa,120064,120064,0
+2.474487,42.171829,Olot - Casal de Sant Roc,120066,120066,0
+2.471596,42.171878,Olot - C. de la Garrotxa,120065,120065,0
+2.474894,42.169806,Olot - Av. del Puig Roig,120068,120068,0
+2.474554,42.17198,Olot - Església de Sant Roc,120067,120067,0
+2.463838,42.182449,Olot - La Faja,120022,120022,0
+2.76386,41.93813,Aiguaviva - Supermercat (direcció Girona),P0079,P0079,0
+2.73245,41.91219,Vilobí d'Onyar - Sant Dalmai - Can Gros (direcció Santa Coloma),P0080,P0080,0
+2.80412,41.89442,Riudellots de la Selva - Centre (direcció Cassà),P0279,P0279,0
+2.8053,41.89474,Riudellots de la Selva - Farmàcia (direcció aeroport),P0278,P0278,0
+2.823287,42.019829,Sarrià de Ter - Hostal Jocana,P0083,P0083,0
+2.82208,42.01897,Sarrià de Ter - Biblioteca (direcció Girona),P0084,P0084,0
+2.24278,42.00357,Les Masies de Voltregà - La Gleva (direcció Vic),P0202,P0202,0
+2.24283,42.00327,Les Masies de Voltregà - La Gleva (direcció Ripoll),P0203,P0203,0
+2.16713,42.22223,Campdevànol - Hospital,P0204,P0204,0
+2.88837,42.25669,Vilanant - c. del Bosc (direcció Cistella),P0272,P0272,0
+2.84929,42.27011,Cistella - c. Sant Sebastià (direcció Vilarig),P0270,P0270,0
+2.77294,42.20548,Crespià - La Guixera (direcció Olot),P0092,P0092,0
+2.77394,42.20531,Crespià - La Guixera (direcció figueres),P0091,P0091,0
+2.78963,41.90351,Riudellots de la Selva - Polígon / Rodi (direcció Girona),P0275,P0275,0
+2.78978,41.90326,Riudellots de la Selva - Polígon / Rodi (direcció Cassà),P0274,P0274,0
+2.464109,42.18222,Olot - La Canal,120023,120023,0
+2.40588,42.35235,Molló Parc d'animals (direcció França),P0560,P0560,0
+2.83365,42.52576,El Voló (Le Boulou) - Place André Maratrat,P0559,P0559,0
+2.83355,42.52547,El Voló (Le Boulou) - Place de la République,P0558,P0558,0
+2.61182,42.38533,Sant Llorenç de Cerdans,P0557,P0557,0
+2.86708,42.42967,La Jonquera - Aduana (direcció Figueres),P0556,P0556,0
+2.8677,42.43016,La Jonquera - Aduana (direcció França),P0555,P0555,0
+2.87706,42.40907,La Jonquera - Cal Manyo - Grues Nadal (direcció Figueres),P0554,P0554,0
+2.87724,42.40934,La Jonquera - Cal Manyo - Grues Nadal (direcció França),P0553,P0553,0
+2.40432,42.36225,Molló - Espinavell cruïlla (direcció França),P0562,P0562,0
+2.40579,42.35236,Molló Parc d'animals (direcció Molló),P0561,P0561,0
+2.82569,42.01256,Girona - c. del Pont Major / Parròquia (direcció Vila-roja),P0333,P0333,0
+2.819833,41.98298,Girona - Gran Via de Jaume I (direcció Sarrià),P0327,P0327,0
+2.82434,41.98027,Girona - Pujada de les Pedreres,P0159,P0159,0
+2.824822,41.97558,Girona - c. de l'Olivera / Pont Font del Rei (direcció centre),P0164,P0164,0
+2.96752,42.26482,Figueres - Estació d'autobusos,P0099,P0099,0
+2.76704,42.1048,Porqueres - Carretera Camós - Miànigues,P0499,P0499,0
+2.84279,41.97081,Girona - c. de la Font (direcció Sarrià),P0165,P0165,0
+2.791295,41.97262,Salt - pg. Països Catalans / c. Ramon Sambola (direcció Salt),P0021,P0021,0
+2.77237,42.11139,Banyoles - Carrer Formiga (direcció Pedreres),P0495,P0495,0
+2.77245,42.11137,Banyoles - Carrer Formiga (direcció centre),P0496,P0496,0
+2.76974,42.10887,Banyoles - Parc Manel Saderra,P0497,P0497,0
+2.76738,42.11012,Banyoles - I.E.S. Estany,P0498,P0498,0
+2.7635,42.12042,Banyoles - Escola La Vila (direcció Serinyà),P0493,P0493,0
+2.76342,42.12037,Banyoles - Escola La Vila (direcció Girona),P0494,P0494,0
+2.77274,42.11274,Banyoles - Avinguda Països Catalans - Farmàcia (direcció Mata),P0359,P0359,0
+2.77288,42.11286,Banyoles - Avinguda Països Catalans - Farmàcia (direcció centre),P0360,P0360,0
+2.96054,42.24778,Vilafant - Les Forques,P0184,P0184,0
+2.81373,41.9795,Girona - c. Narcís Monturiol (direcció Girona),P0149,P0149,0
+2.954177,42.266893,Figueres - Ronda del Parc (direcció Les Forques),P0174,P0174,0
+2.95826,42.24701,Vilafant - c. Mare de Déu del Mont (direcció Les Forques),P0182,P0182,0
+2.9505,42.255415,Vilafant - c. Mossèn Cinto Verdaguer (direcció Les Forques),P0179,P0179,0
+2.95215,42.2592,Vilafant - av. Maria Torres (direcció Les Forques),P0177,P0177,0
+2.95773,42.26296,Figueres - c. Via Emporitana (direcció hospital),P0190,P0190,0
+2.813769,41.97789,Girona - c. Ramon Muntaner,P0150,P0150,0
+2.7661,42.1016,Camós - Farmàcia Camós (direcció Banyoles),P0501,P0501,0
+2.91079,41.82993,Llagostera Residencial - Urbanització Els Escuts,P0579,P0579,0
+2.81534,41.9758,Girona - ctra. Barcelona (direcció UdG),P0306,P0306,0
+2.8023,41.9745,Girona - c. del Turó (direcció Salt),P0153,P0153,0
+2.823578,41.97969,Girona - Mercat del Lleó (direcció Vila-roja),P0123,P0123,0
+2.813024,41.97994,Girona - pl. Rodona (direcció Salt),P0154,P0154,0
+2.472412,42.184153,Olot - Mas El Casés,120026,120026,0
+2.811941,41.97655,Girona - c. Cristòfol Colom (direcció UdG),P0161,P0161,0
+2.813813,41.97786,Girona - c. Ramon Muntaner (direcció Girona),P0162,P0162,0
+2.81385,41.97922,Girona - c. Narcís Monturiol (direcció Salt),P0163,P0163,0
+2.822519,41.98232,Girona - av. Sant Francesc,P0158,P0158,0
+2.48278,42.18216,Olot - Centre - Les Pedretes (direcció Riudaura),P0572,P0572,0
+2.48219,42.18223,Olot - Centre - Escola Cor de Maria (direcció estació),P0573,P0573,0
+2.81724,41.9921,Girona - Rambla Xavier Cugat (direcció centre),P0638,P0638,0
+2.59202,41.95055,Osor - Les Mines d'Osor - Pont (direcció Anglès),P0639,P0639,0
+2.79552,41.98984,Girona - Rotonda Nestlé (direcció Girona),P0636,P0636,0
+2.81767,41.99234,Girona - Rambla Xavier Cugat (direcció Sant Gregori),P0637,P0637,0
+2.59206,41.95036,Osor - Les Mines d'Osor - Pont (direcció Osor),P0640,P0640,0
+2.55608,41.94568,Osor - Bústies carrer Major,P0641,P0641,0
+2.799454,41.97387,Salt - pl. Catalunya (direcció Girona),P0026,P0026,0
+2.791282,41.97249,Salt - c. Sambola (direcció Girona),P0025,P0025,0
+2.37799,42.31707,Camprodon - Comissaria Policia (direcció Molló),P0628,P0628,0
+2.78503,41.97141,Salt - pg. Marquès Camps (direcció Girona),P0023,P0023,0
+2.78099,41.96741,Salt - Espai Gironès,P0015,P0015,0
+2.799388,41.97398,Salt - pg. Països Catalans / pl. Catalunya (direcció Salt),P0020,P0020,0
+2.781621,41.9705,Salt - c. Miquel Martí i Pol (Terminal Bus),P0019,P0019,0
+2.482848,42.182133,Olot - Maria Reina,120045,120045,0
+2.482162,42.182289,Olot - Maria Reina,120044,120044,0
+2.497962,42.182071,Olot - Escola Bisaroques,120052,120052,0
+2.497255,42.181466,Olot - Escola Bisaroques,120053,120053,0
+2.493284,42.177499,Olot - Casal de les Fonts,120060,120060,0
+2.825925,41.99422,Girona - c. de Pedret 110 (direcció Sarrià),P0117,P0117,0
+2.49072,41.6859,Sant Celoni - Estació de tren,P0670,P0670,0
+2.18287,41.38273,Barcelona - Plaça Pla de Palau 22,P0671,P0671,0
+2.84275,41.96328,Quart - La Creueta (direcció Quart),P0409,P0409,0
+2.84285,41.96314,Quart - La Creueta (direcció Girona),P0410,P0410,0
+2.5546,41.72352,Riells - Ajuntament /trencant piscines (direcció Sant Celoni),P0668,P0668,0
+2.55573,41.72382,Riells - Ajuntament /trencant piscines (direcció Breda),P0669,P0669,0
+2.48883,41.68958,Sant Celoni - Plaça Comptes del Montseny,P0666,P0666,0
+2.48807,41.68573,Sant Celoni - Carrer Dr. Trueta,P0667,P0667,0
+2.80128,41.97365,Salt - c. Alfons Moré (direcció Girona),P0042,P0042,0
+2.20803,42.10912,Montesquiu (direcció Sant Quirze),P0444,P0444,0
+2.82428,41.97747,Girona - c. Vista Alegre (direcció Vila-roja),P0155,P0155,0
+2.8259,41.96927,Girona - av. Montilivi (direcció Salt),P0122,P0122,0
+2.95485,42.26807,Figueres - Hospital,P0173,P0173,0
+2.83609,41.97211,Girona - Cementiri Vila-roja (direcció Vila-roja),P0156,P0156,0
+2.57461,41.72638,Sant Feliu de Buixalleu - Garden Ponç,P0672,P0672,0
+2.73155,41.77615,Maçanet de la Selva - Ajuntament,P0673,P0673,0
+2.88033,41.88509,Cassà de la Selva - Farmàcia (direcció Girona),P0365,P0365,0
+2.58094,42.22115,Montagut - Rotonda N260z,P0036,P0036,0
+2.54703,42.21922,Castellfollit de la Roca - ctra. d'Olot (direcció Olot),P0039,P0039,0
+2.54712,42.21913,Castellfollit de la Roca - ctra. d'Olot (direcció Banyoles),P0041,P0041,0
+2.51277,42.21251,Sant Joan les Fonts - ctra. d'Olot (direcció Olot),P0043,P0043,0
+2.64241,42.21593,Argelaguer - ctra. d'Olot (direcció Figueres),P0032,P0032,0
+2.64239,42.21604,Argelaguer - ctra. d'Olot (direcció Olot),P0033,P0033,0
+2.60727,42.21283,Sant Jaume de Llierca - c. Major (direcció Olot),P0034,P0034,0
+2.60738,42.21261,Sant Jaume de Llierca - c. Major (direcció Figueres),P0035,P0035,0
+2.16694,42.30599,Ribes de Freser - Carrer Major (direcció La Molina),P0240,P0240,0
+2.528725,42.271385,Montagut - Oix - Plaça Major,P0239,P0239,0
+2.52283,42.19214,Sant Joan les Fonts - Begudà - Capella Sant Cosme (direcció Olot),P0238,P0238,0
+2.52249,42.19196,Sant Joan les Fonts - Begudà - Capella Sant Cosme (direcció Girona),P0237,P0237,0
+2.51295,42.21239,Sant Joan les Fonts - ctra. d'Olot (direcció Figueres),P0044,P0044,0
+2.80091,42.18846,Crespià - Carrer Gènova (direcció Banyoles),P0235,P0235,0
+2.80086,42.18839,Crespià - Carrer Gènova (direcció Figueres),P0234,P0234,0
+2.72038,41.89057,Vilobí d'Onyar - L'Esquirol (direcció Girona),P0087,P0087,0
+2.94383,42.26473,Vilafant - Estació AVE,P0260,P0260,0
+2.480909,42.192044,Olot - Av. d'Europa,120004,120004,0
+2.952259,42.262747,Figueres - ctra. Olot / c. Balmes (direcció Vilafant),P0198,P0198,0
+2.947072,42.258312,Vilafant - ctra. Olot / c. Puig Grau (direcció Vilafant),P0199,P0199,0
+2.476001,42.193365,Olot - Hostal del Sol,120003,120003,0
+2.81488,41.97108,Girona - Plaça Salvador Dalí (direcció centre),P0462,P0462,0
+2.80187,41.90253,Riudellots de la Selva - Polígon Riudellots - Taller Panella (direcció Cassà),P0463,P0463,0
+2.48224,42.17666,Olot - Ambulatori (direcció Les Preses),P0588,P0588,0
+2.48229,42.17634,Olot - Ambulatori (direcció estació),P0587,P0587,0
+2.74572,41.93208,Bescanó - Estanyol cruïlla (direcció Aiguaviva),P0466,P0466,0
+2.69067,41.869011,Santa Coloma de Farners - Santa Coloma Residencial,P0467,P0467,0
+2.83933,41.96701,Girona - Parc Tecnològic UdG (direcció Quart),P0468,P0468,0
+2.83934,41.96707,Girona - Parc Tecnològic UdG (direcció Girona),P0469,P0469,0
+2.91295,42.25045,Avinyonet de Puigventós (direcció Vilafant),P0582,P0582,0
+2.91321,42.25052,Avinyonet de Puigventós (direcció Vilanant),P0581,P0581,0
+2.78012,42.12252,Banyoles - C.C. Pla de l'Estany - El Coiet,P0580,P0580,0
+2.47657,42.16982,Olot - Parc Pequín (direcció Les Preses),P0586,P0586,0
+2.47659,42.16973,Olot - Parc Pequín (direcció estació),P0585,P0585,0
+2.47221,42.16485,Olot - La Solfa (direcció Les Preses),P0584,P0584,0
+2.47209,42.16439,Les Preses - La Solfa (direcció estació),P0583,P0583,0
+2.82485,41.97172,Girona - av. Pericot (direcció Salt),P0303,P0303,0
+2.82443,41.98982,Girona - c. Pedret / c. del Bellaire (direcció Sarrià),P0328,P0328,0
+2.824586,41.99724,Girona - c. Pedret / Centre Cívic (direcció Sarrià),P0329,P0329,0
+2.82715,41.96496,Girona - Institut Montilivi (direcció Salt),P0301,P0301,0
+2.952381,42.262791,Figueres - ctra. Olot (direcció Figueres),P0193,P0193,0
+2.82698,41.9649,Girona - Institut Montilivi (direcció UdG),P0302,P0302,0
+2.82583,41.9693,Girona - av. Montilivi (direcció UdG),P0102,P0102,0
+2.78524,41.97154,Salt - pg. Països Catalans / pg. Marquès Camps (direcció Salt),P0010,P0010,0
+2.468272,42.183098,Olot - Institut Garrotxa,120024,120024,0
+2.82119,42.22083,Cabanelles - Can Vila (direcció Figueres),P0095,P0095,0
+2.77135,42.12376,Banyoles - Canaleta - Agraris,P0490,P0490,0
+2.77176,42.12442,Banyoles - Canaleta - Boi Jucafresa,P0489,P0489,0
+2.76678,42.1228,Banyoles - Mas Palau 2 - Cervantes,P0492,P0492,0
+2.76751,42.12443,Banyoles - Mas Palau 1 - Joan XXIII,P0491,P0491,0
+2.90419,42.35613,Campmany - Carretera de Capmany,P0535,P0535,0
+2.60323,42.01073,Amer (direcció Olot),P0383,P0383,0
+2.77363,42.12211,Banyoles - Can Puig (direcció Mata),P0488,P0488,0
+2.77362,42.12231,Banyoles - Can Puig (direcció Estany),P0487,P0487,0
+2.75336,42.38492,Maçanet de Cabrenys (direcció Darnius),P0531,P0531,0
+2.94389,42.29197,Llers - Hostalets de Llers (direcció Figueres),P0532,P0532,0
+2.94402,42.2919,Llers - Hostalets de Llers (direcció Pont de Molins),P0533,P0533,0
+2.95782,42.27188,Figueres - Avinguda de Perpinyà,P0534,P0534,0
+2.83674,42.36601,Darnius - Camp de futbol (direcció Maçanet),P0528,P0528,0
+2.83105,42.3663,Darnius (direcció Maçanet de Cabrenys),P0529,P0529,0
+2.74676,42.3857,Maçanet de Cabrenys (direcció Tapis),P0530,P0530,0
+2.80221,41.97663,Girona - Plaça del Barco (direcció Girona),P0137,P0137,0
+2.806543,41.97724,Girona - Carrer Sant Sebastià (direcció Girona),P0138,P0138,0
+2.841366,41.97308,Girona - Centre cívic de Font de la Pòlvora (direcció Font),P0130,P0130,0
+2.843038,41.97203,Girona - c. Barranc,P0131,P0131,0
+2.840225,41.97208,Girona - c. de l'Hortènsia (direcció Font),P0128,P0128,0
+2.84212,41.97459,Girona - Font de la Pòlvora,P0129,P0129,0
+2.83731,41.97133,Girona - Cementiri Vila-roja (direcció Girona),P0135,P0135,0
+2.82438,41.97782,Girona - c. Carme / c. Vista Alegre (direcció centre),P0136,P0136,0
+2.845073,41.97311,Girona - c. Pineda,P0132,P0132,0
+2.841812,41.97017,Girona - Pujada 1r de Maig - Bar Córdoba (direcció Sarrià),P0133,P0133,0
+2.481156,42.191897,Olot - Av. d'Europa,120091,120091,0
+2.30526,42.24108,Sant Joan de les Abadesses - Colònia Llaudet (direcció Santa Pau),P0434,P0434,0
+2.30514,42.24093,Sant Joan de les Abadesses - Colònia Llaudet (direcció Sant Joan),P0433,P0433,0
+2.48391,42.192492,Olot - Comissaria Mossos d'Esquadra,120092,120092,0
+2.485694,42.192352,Olot - C. de la Serra de Sant Valentí,120093,120093,0
+2.485737,42.192466,Olot - C. de la Serra de Sant Valentí,120006,120006,0
+2.44387,42.14759,La Vall d'en Bas - Les Olletes (direcció Sant Privat),P0519,P0519,0
+2.500193,42.193325,Olot - Av. Alba Rosa,120008,120008,0
+2.90573,41.82944,Llagostera - Polígon Llagostera - Citroën (direcció Llagostera),P0608,P0608,0
+2.20416,42.13189,Les Llosses - La Farga de Bebié - Pont de l'Entrada,P0443,P0443,0
+2.49743,42.20705,La Vall de Bianya - La Canya - Carrer Esperança (direcció Olot),P0606,P0606,0
+2.49547,42.18596,Olot - Sant Miquel - Consultori Olot Nord (direcció La Canya),P0609,P0609,0
+2.82351,42.02405,Sant Julià de Ramis - Pavelló (direcció Girona),P0342,P0342,0
+2.82378,42.02362,Sant Julià de Ramis - Pavelló (direcció Montagut),P0341,P0341,0
+2.26022,42.22776,Sant Joan de les Abadesses - Cal Gat (direcció Ripoll),P0437,P0437,0
+2.26029,42.2277,Sant Joan de les Abadesses - Cal Gat (direcció Sant Joan),P0438,P0438,0
+2.28779,42.23441,Sant Joan de les Abadesses (direcció Ripoll),P0435,P0435,0
+2.49621,42.18672,Olot - Sant Miquel - Consultori Olot Nord (direcció estació),P0610,P0610,0
+2.22887,42.21971,Ripoll - Rama (direcció Ripoll),P0441,P0441,0
+2.22959,42.21967,Ripoll - Rama (direcció Sant Joan),P0442,P0442,0
+2.23437,42.22112,Sant Joan de les Abadesses - Ribamala (direcció Ripoll),P0439,P0439,0
+2.23431,42.22081,Ripoll - Ribamala (direcció Sant Joan),P0440,P0440,0
+2.95468,42.25415,Vilafant - CAP,P0180,P0180,0
+2.95328,42.25691,Vilafant - Les Mèlies (direcció Les Forques),P0178,P0178,0
+2.76419,42.11743,Banyoles - Plaça del Dr. Rovira (direcció Girona),P0338,P0338,0
+2.4715,42.165332,Olot - La Solfa,120078,120078,0
+2.471364,42.168915,Olot - Pl. de Pablo Ruiz Picasso,120074,120074,0
+2.76433,42.11746,Banyoles - Plaça Dr. Rovira (direcció Serinyà),P0337,P0337,0
+2.469535,42.1707,Olot - C. de Sant Roc,120062,120062,0
+2.469316,42.170479,Olot - C. de Sant Roc,120063,120063,0
+2.10434,42.31866,Planoles - ctra. del Collet (direcció La Molina),P0242,P0242,0
+2.16686,42.30148,Ribes de Freser - Carrer Major (direcció Ripoll),P0241,P0241,0
+2.82405,41.97124,Girona - av. Pericot (direcció UdG),P0304,P0304,0
+2.80053,41.840801,Caldes de Malavella - Estació de tren,P0284,P0284,0
+2.79597,42.069778,Palol de Revardit - Castell,P0287,P0287,0
+2.83274,41.8963,Campllong - c. Sant Quirze (direcció Cassà),P0280,P0280,0
+2.83121,41.89673,Campllong - Can Barris (direcció Riudellots),P0281,P0281,0
+2.82833,41.85667,Sant Andreu Salou - Cruïlla GIV-6741 (direcció Caldes),P0282,P0282,0
+2.82863,41.85677,Sant Andreu Salou - Cruïlla GIV-6741 (direcció Cassà),P0283,P0283,0
+2.40473,42.346161,Molló - Hotel Calitxó,P0236,P0236,0
+2.8154,41.97597,Girona - ctra. Barcelona (direcció Salt),P0305,P0305,0
+2.80266,42.09418,Cornellà del Terri - Polígon Pont Xetmar / Mas Rufí (direcció Banyoles),P0288,P0288,0
+2.80298,42.09311,Cornellà del Terri - Polígon Pont Xetmar / Mas Rufí (direcció Girona),P0289,P0289,0
+2.4975,42.20608,La Vall de Bianya - La Canya - ctra. d'Olot (direcció Olot),P0045,P0045,0
+2.764,41.93827,Aiguaviva - Supermercat (direcció Santa Coloma),P0078,P0078,0
+2.79735,41.95439,Vilablareix - El Perelló (direcció Girona),P0077,P0077,0
+2.48225,42.17631,Olot - Passeig Sant Roc (direcció Olot),P0168,P0168,0
+2.46812,42.16002,Les Preses - Bosc de Tosca (direcció Les Preses),P0171,P0171,0
+2.79537,41.95278,Vilablareix - El Perelló (direcció Santa Coloma),P0076,P0076,0
+2.48225,42.17668,Olot - Passeig Sant Roc (direcció Les Preses),P0172,P0172,0
+2.19521,42.197109,Ripoll - Estació d'autobusos,P0074,P0074,0
+2.21056,42.19562,Ripoll - Font del Sofre (direcció Olot),P0073,P0073,0
+2.46811,42.15974,Les Preses - Bosc de Tosca (direcció Olot),P0167,P0167,0
+2.46843,42.15266,Les Preses - Àrea recepció visitants RUMBUS,P0166,P0166,0
+2.37798,42.31718,Camprodon - Comissaria Policia (direcció Sant Pau),P0629,P0629,0
+2.16534,41.39265,Barcelona - Carrer Aragó 271,P0630,P0630,0
+2.89616,42.36638,Campmany - Banys de la Mercè (direcció La Jonquera),P0549,P0549,0
+2.89582,42.36796,Campmany - Banys de la Mercè (direcció Figueres),P0550,P0550,0
+2.40417,42.36233,Molló - Espinavell cruïlla (direcció Molló),P0563,P0563,0
+2.45608,42.36698,Molló - Coll d'Ares - Mirador (direcció França),P0564,P0564,0
+2.45609,42.36709,Molló - Coll d'Ares - Mirador (direcció Molló),P0565,P0565,0
+2.4802,42.40392,Prats de Molló,P0566,P0566,0
+2.70177,42.38019,Maçanet de Cabrenys - Tapis - Supermercat El Celler (direcció Costoja),P0567,P0567,0
+2.70137,42.37988,Maçanet de Cabrenys - Tapis - Supermercat El Celler (direcció Maçanet),P0568,P0568,0
+2.50588,42.07809,Sant Feliu de Pallerols (direcció Olot),P0387,P0387,0
+2.50566,42.0781,Sant Feliu de Pallerols (direcció Girona),P0388,P0388,0
+2.64953,42.36716,Costoja (direcció Sant Llorenç),P0569,P0569,0
+2.64965,42.36707,Costoja (direcció Tapis),P0570,P0570,0
+2.81501,41.97171,Girona - Plaça Salvador Dalí (direcció Fornells),P0461,P0461,0
+2.80769,41.96467,Girona - Plaça de Salt - Skoda (direcció Girona),P0460,P0460,0
+2.486819,42.180719,Olot - Hospital de Sant Jaume,120049,120049,0
+3.04734,41.79378,Platja d'Aro - Avinguda Platja d'Aro (direcció Girona),P0458,P0458,0
+3.04766,41.79418,Platja d'Aro - Avinguda Platja d'Aro (direcció Platja d'Aro),P0457,P0457,0
+2.86071,42.22518,Navata - c. de la Creu (direcció Figueres),P0097,P0097,0
+3.06069,41.812618,Platja d'Aro - Estació d'autobusos,P0357,P0357,0
+2.78236,41.97096,Salt - Pavelló (direcció Girona),P0276,P0276,0
+2.86147,42.22776,Navata - c. de Cistella (direcció Olot),P0098,P0098,0
+2.817512,42.01583,Sarrià de Ter - c. Joan Fuster / CAP (direcció Sant Julià),P0323,P0323,0
+2.81099,41.968948,Girona - av. Sant Narcís - c. Bilbao,P0459,P0459,0
+2.89951,42.23971,Vilanant - Cruïlla ctra. Taravaus (direcció Figueres),P0196,P0196,0
+2.905882,42.241638,Avinyonet de Puigventós - Urbanització Mas Pau,P0290,P0290,0
+2.95659,42.26519,Figueres - Plaça del Sol (direcció Figueres),P0194,P0194,0
+2.956423,42.265205,Figueres - Plaça del Sol (direcció Vilafant),P0358,P0358,0
+2.80202,42.21269,Cabanelles - Cruïlla N260 (direcció Figueres),P0093,P0093,0
+2.80175,42.21261,Cabanelles - Cruïlla N260 (direcció Olot),P0094,P0094,0
+2.7731,41.96861,Salt - Sala La Mirona,P0016,P0016,0
+2.77528,41.96653,Salt - Polígon Torremirona - Bar Montfullà,P0018,P0018,0
+2.64005,41.95514,Anglès - Passeig Ramon Fuster (direcció Bescanó),P0633,P0633,0
+2.84743,42.39562,Agullana,P0539,P0539,0
+2.95778,42.26764,Figueres - Avinguda Salvador Dalí (direcció estació),P0542,P0542,0
+2.86425,42.45958,La Jonquera - Els Límits (direcció França),P0541,P0541,0
+2.74334,41.80921,Sils - Ajuntament (direcció Vidreres),P0404,P0404,0
+2.71468,41.82641,Riudarenes - C.A.P. (direcció Santa Coloma),P0403,P0403,0
+2.87478,42.41526,La Jonquera - Institut,P0538,P0538,0
+2.88257,42.40195,La Jonquera - C.C. Gran Jonquera (direcció Pont de Molins),P0537,P0537,0
+2.49858,42.189208,Olot - La Rodona,120013,120013,0
+2.93703,42.29918,Llers - Polígon Padrosa (direcció Figueres),P0544,P0544,0
+2.93692,42.29922,Llers - Polígon Padrosa (direcció presó),P0543,P0543,0
+2.79565,41.98986,Girona - Rotonda Nestlé (direcció Sant Gregori),P0635,P0635,0
+2.63965,41.95556,Anglès - Carrer Girona - Jardins de Can Cendra (direcció Santa Coloma),P0634,P0634,0
+2.44976,42.10172,La Vall d'en Bas - Hostalets d'en Bas - Plaça Major,P0395,P0395,0
+2.56188,42.14609,Santa Pau - Urbanització Puig de Mar (direcció Olot),P0486,P0486,0
+2.54411,42.14835,Santa Pau - Àrea Santa Margarida (direcció Olot),P0483,P0483,0
+2.54365,42.14847,Santa Pau - Àrea Santa Margarida (direcció Santa Pau),P0484,P0484,0
+2.81311,41.97989,Girona - Plaça Rodona (direcció Girona),P0140,P0140,0
+2.810113,41.97864,Girona - c. Rovira i Virgili (direcció Girona),P0139,P0139,0
+2.491278,42.178128,Olot - Pont de Cal Russet,120059,120059,0
+2.493389,42.177437,Olot - Casal de les Fonts,120061,120061,0
+2.810029,41.97871,Girona - c. Rovira i Virgili (direcció Salt),P0142,P0142,0
+2.95218,42.26282,Figueres - c. Empordà / c. Balmes (direcció Les Forques),P0176,P0176,0
+2.815752,41.98102,Girona - La Punxa (direcció Salt),P0141,P0141,0
+2.51098,41.81824,Arbúcies - La Farga (direcció Les Magnòlies),P0650,P0650,0
+2.5109,41.81818,Arbúcies - La Farga (direcció Ajuntament),P0649,P0649,0
+2.85047,41.92102,Llambilles - Farmàcia (direcció Cassà),P0413,P0413,0
+2.84159,41.93776,Quart - Centre (direcció Girona),P0412,P0412,0
+2.84177,41.93707,Quart - Centre (direcció Sant Feliu),P0411,P0411,0
+2.73207,41.77625,Maçanet de la Selva - Ajuntament (direcció Girona),P0674,P0674,0
+2.8958,41.82869,Llagostera - Pàrquing municipal (direcció Sant Feliu),P0417,P0417,0
+2.87313,41.88982,Cassà de la Selva - Caprabo (direcció Girona),P0416,P0416,0
+2.87686,41.88971,Cassà de la Selva - Centre (direcció Llagostera),P0415,P0415,0
+2.85064,41.92092,Llambilles - Farmàcia (direcció Quart),P0414,P0414,0
+2.95242,42.25914,Vilafant - av. Maria Torres (direcció hospital),P0188,P0188,0
+2.82756,41.96242,Girona - UdG Montilivi,P0408,P0408,0
+2.99675,41.81275,Santa Cristina d'Aro - Plaça del Mercat (direcció Sant Feliu),P0419,P0419,0
+2.89418,41.82922,Llagostera - Carrer de Cantallops (direcció Cassà),P0418,P0418,0
+2.503231,42.189505,Olot - Ctra. Les Tries,120017,120017,0
+0.89661,41.63218,Mollerussa - Estació d'autobusos,P0571,P0571,0
+2.823626,41.974158,Girona - c. Emili Grahit / Església St. Josep (direcció UdG),P0314,P0314,0
+2.817736,41.975425,Girona - c. Emili Grahit / c. Manel Quer,P0312,P0312,0
+2.82337,41.97431,Girona - UdG Centre (direcció Salt),P0311,P0311,0
+2.81925,41.97506,Girona - c. Emili Grahit 4 / Biblioteca Carles Rahola (direcció UdG),P0310,P0310,0
+2.51768,41.82144,Arbúcies - Rotonda Urbanització Pujals (direcció Hostalric),P0652,P0652,0
+2.45899,42.11923,La Vall d'en Bas - Sant Esteve d'en Bas (direcció Anglès),P0392,P0392,0
+2.827641,41.96241,Girona - UdG (Facultat de Ciències),P0309,P0309,0
+2.798807,41.97092,Salt - Hospital Santa Caterina (direcció Salt),P0001,P0001,0
+2.798662,41.970837,Salt - Hospital Santa Caterina (direcció Girona),P0152,P0152,0
+2.794848,41.97319,Salt - Estació Jove (direcció Salt),P0002,P0002,0
+2.794854,41.97307,Salt - Estació Jove (direcció Girona),P0038,P0038,0
+2.73637,42.18559,Sant Ferriol - Fares (direcció Olot),P0029,P0029,0
+2.73629,42.18486,Sant Ferriol - Fares (direcció Banyoles),P0028,P0028,0
+2.69502,42.20056,Besalú - c. Piscina (direcció Olot),P0031,P0031,0
+2.69497,42.20046,Besalú - c. Piscina (direcció Girona),P0030,P0030,0
+2.66752,41.861439,Santa Coloma de Farners - Estació d'autobusos,P0088,P0088,0
+2.06124,42.33055,Toses - Fornells de la Muntanya (direcció La Molina),P0246,P0246,0
+2.06134,42.33046,Toses - Fornells de la Muntanya (direcció Girona),P0247,P0247,0
+1.95594,42.34529,Alp - La Molina - Estació de tren (direcció Puigcerdà),P0248,P0248,0
+1.9556,42.34538,Alp - La Molina - Estació de tren (direcció Ribes),P0249,P0249,0
+2.476577,42.166258,Olot - C. del Noguer,120077,120077,0
+2.477187,42.164896,Olot - Pl. de la Rosella,120081,120081,0
+2.473983,42.16381,Les Preses - C. de l'Avet,120080,120080,0
+2.471653,42.165134,Olot - La Solfa,120079,120079,0
+2.475213,42.167405,Olot - C. del Roure,120075,120075,0
+2.507849,42.190527,Olot - Ctra. Les Tries,120018,120018,0
+2.94042,42.24974,Vilafant - Ajuntament,P0181,P0181,0
+2.88028,41.88492,Cassà de la Selva - Farmàcia (direcció Llagostera),P0366,P0366,0
+2.80175,41.90263,Riudellots de la Selva - Polígon Riudellots - Taller Panella (direcció Girona),P0464,P0464,0
+2.82579,42.02277,Sant Julià de Ramis - NIIa - Hostal Les Claus,P0318,P0318,0
+2.74546,41.93212,Bescanó - Estanyol cruïlla (direcció Santa Coloma),P0465,P0465,0
+2.47829,42.171909,Olot - Parc Nou (direcció Les Preses),P0261,P0261,0
+2.47885,42.172379,Olot - Parc Nou (direcció centre),P0259,P0259,0
+2.63506,42.23324,Tortellà - Cementiri (direcció Montagut),P0256,P0256,0
+2.63496,42.23325,Tortellà - Cementiri (direcció Argelaguer),P0255,P0255,0
+2.59596,42.23184,Montagut - Piscina municipal (direcció Olot),P0258,P0258,0
+2.59597,42.23177,Montagut - Piscina municipal (direcció Argelaguer),P0257,P0257,0
+1.924839,42.429611,Puigcerdà - Estació de tren,P0252,P0252,0
+2.82489,42.00681,Girona - pg. Joan Bosco / Farmàcia (direcció Vila-roja),P0116,P0116,0
+2.59517,42.220112,Sant Jaume de Llierca - Polígon Poliger nord,P0254,P0254,0
+1.97978,42.462921,Llívia - pg. Sant Guillem,P0277,P0277,0
+2.82456377689,42.0034425299,Girona - Institut Narcís Xifra (direcció Vila-roja),P0115,P0115,0
+2.813627,42.011,Sarrià de Ter - c. Xunclà (direcció Sant Julià),P0322,P0322,0
+2.95378,42.25705,Vilafant - Les Mèlies (direcció hospital),P0187,P0187,0
+3.05663,41.80686,Platja d'Aro - Cinemes (Platja d'Aro),P0470,P0470,0
+2.813003,41.97667,Girona - pg. Olot / av. Sant Narcís,P0151,P0151,0
+3.05655,41.80695,Platja d'Aro - Cinemes (direcció s'Agaró),P0471,P0471,0
+2.814516,42.00946,Sarrià de Ter - pg. Capellades / c. Flaçà (direcció Sant Julià),P0321,P0321,0
+2.472442,42.184065,Olot - Mas El Casés,120027,120027,0
+2.47597,42.183984,Olot - Mas Baix,120028,120028,0
+2.56167,42.14584,Santa Pau - Urbanització Puig de Mar (direcció Santa Pau),P0485,P0485,0
+2.45915,42.14548,Les Preses (direcció Girona),P0394,P0394,0
+2.56156,41.74894,Breda - C.A.P. (direcció Arbúcies),P0655,P0655,0
+2.51825,41.81471,Arbúcies - Plaça Can Reus - Estació d'autobusos,P0654,P0654,0
+2.53187,42.1483,Santa Pau - La Cot - Can Xel (direcció Santa Pau),P0481,P0481,0
+2.53184,42.14838,Santa Pau - La Cot - Can Xel (direcció Olot),P0482,P0482,0
+2.51573,42.1552,Olot - Àrea La Fageda d'en Jordà (direcció Olot),P0479,P0479,0
+2.51542,42.15521,Santa Pau - Àrea La Fageda d'en Jordà (direcció Santa Pau),P0480,P0480,0
+2.49552,42.09819,Sant Feliu de Pallerols - Sant Miquel de Pineda (direcció Girona),P0390,P0390,0
+2.49564,42.09793,Sant Feliu de Pallerols - Sant Miquel de Pineda (direcció Olot),P0389,P0389,0
+2.81485,42.07273,Palol de Revardit - La Banyeta (direcció Girona),P0346,P0346,0
+2.81621,42.0725,Palol de Revardit - La Banyeta (direcció Banyoles),P0345,P0345,0
+2.45882,42.11942,La Vall d'en Bas - Sant Esteve d'en Bas (direcció Olot),P0391,P0391,0
+2.51792,41.82178,Arbúcies - Rotonda Urbanització Pujals (direcció Sant Hilari),P0653,P0653,0
+2.45932,42.14553,Les Preses (direcció Olot),P0393,P0393,0
+2.9361,42.24719,Vilafant - c. Comerç (direcció Olot),P0364,P0364,0
+2.480074,42.186005,Olot - Mas Bosser,120030,120030,0
+3.15762,41.915821,Palafrugell - Estació d'autobusos,P0268,P0268,0
+2.80921,41.97655,Girona - c. Riu Güell (direcció Salt),P0307,P0307,0
+2.49907,42.18833,Olot - Sant Miquel rotonda (direcció estació),P0354,P0354,0
+2.49898,42.18854,Olot - Sant Miquel rotonda (direcció La Canya),P0355,P0355,0
+2.50323,42.18959,Olot - Carretera Les Tries (direcció Club Natació),P0593,P0593,0
+2.50286,42.18962,Olot - Carretera Les Tries (direcció estació),P0594,P0594,0
+2.48463,42.17919,Olot - Plaça Catalunya - Bar Legends (direcció estació),P0589,P0589,0
+2.48423,42.17904,Olot - Plaça Catalunya (direcció Les Preses),P0590,P0590,0
+2.48713,42.18066,Olot - Hospital Sant Jaume (direcció estació),P0591,P0591,0
+2.48686,42.18072,Olot - Hospital Sant Jaume (direcció Riudaura),P0592,P0592,0
+2.53435,42.20033,Sant Joan les Fonts - Polígon de Begudà,P0595,P0595,0
+2.59366,42.21478,Sant Jaume de Llierca - Polígon Poliger sud,P0596,P0596,0
+2.509402,42.189766,Olot - Càmping Les Tries,120098,120098,0
+2.504825,42.191829,Olot - C. Mestre Falla,120099,120099,0
+2.509887,42.189306,Olot - Club Natació,120097,120097,0
+2.462036,42.148012,Les Preses - Carrer Lilà,P0675,P0675,0
+2.373420,42.313694,Camprodon - Rotonda CAP,P0676,P0676,0
+2.186752,41.4197,Barcelona - La Sagrera (Av. Meridiana),P0677,P0677,0
+2.559619,41.746508,"Breda - Carretera d'Arbúcies, 17 (direcció Sant Celoni)",P0678,P0678,0
+2.873443,41.885128,Cassà de la Selva - Ajuntament,P0679,P0679,0
+2.819735,41.981485,Girona - Av. Álvarez de Castro,P0680,P0680,0
+0.631872,41.620633,Lleida - c. Príncep de Viana (exterior estació),P0681,P0681,0
+2.811992,41.963941,"Girona - Clínica Girona (c. Barcelona, 197)",P0682,P0682,0
+2.815486,42.016475,Sarrià de Ter - c. Mossèn Cinto Verdaguer (direcció Girona),P0317,P0317,0
+2.815057,42.00906,Sarrià de Ter - pg. Capellades - Pla dels Socs,P0064,P0064,0
+2.82448,42.00315,Girona - Rotonda Institut Narcís Xifra,P0336,P0336,0
+2.819953,41.98983,Girona - Devesa / c. Pont de la Barca,P0145,P0145,0
+2.819109,42.01775,Sarrià de Ter - Pla dels Vinyers,P0060,P0060,0
+2.81741380692,42.016133719,Sarrià de Ter - C.A.P.,P0061,P0061,0
+2.814827,42.01296,Sarrià de Ter - c. de Sant Ferriol,P0063,P0063,0
+2.81836,41.99254,Girona - Rotonda del pont de la Barca (direcció Girona),P0157,P0157,0
+2.82380118198,42.02343037,Sant Julià de Ramis - Pavelló (direcció Girona),P0320,P0320,0
+2.81624,42.00499,Sarrià de Ter - Polígon Pla d'en Xunclà - TUCO (direcció Girona),P0065,P0065,0
+2.82212142161,42.0284644095,Sant Julià de Ramis - rotonda Montagut,P0319,P0319,0
+2.813604,42.01114,Sarrià de Ter - c. Xunclà (Marquesina),P0075,P0075,0
+2.82327711582,42.0198640643,Sarrià de Ter - av. de França 242 / Biblioteca (direcció Sant Julià),P0325,P0325,0
+2.822548,42.020334,Sarrià de Ter - Pla de la Rasa,P0059,P0059,0
+2.416252,41.868653,Espinelves - Camp de futbol,P0683,P0683,0
+2.356857,41.891747,Sant Sadurní d'Osormort - La Fullaca (direcció Vic),P0684,P0684,0
+2.356373,41.890684,Sant Sadurní d'Osormort - La Fullaca (direcció Girona),P0685,P0685,0
+2.247199,41.933806,Vic - Universitat (direcció Estació),P0686,P0686,0
+2.247867,41.933980,Vic - Universitat (direcció Sant Hilari),P0687,P0687,0
+2.968684,42.226786,Vilamalla - C. Empordà / C. Girona,P0688,P0688,0
+2.969733,42.219018,Vilamalla - Poble,P0689,P0689,0
+2.992697,42.208994,Siurana,P0690,P0690,0
+2.977922,42.205731,Garrigàs - Tonyà,P0691,P0691,0
+2.952371,42.194023,Garrigàs,P0692,P0692,0
+2.956250,42.175871,Garrigàs - Santa Eulàlia i Palau de Santa Eulàlia,P0693,P0693,0
+2.954827,42.169757,Garrigàs - Arenys d'Empordà,P0694,P0694,0
+2.957844,42.164108,Garrigàs - Veïnat de Cases Noves,P0695,P0695,0
+2.955957,42.143913,Vilaür,P0696,P0696,0
+2.965102,42.122035,Camallera - Estació de Renfe,P0697,P0697,0
+2.925603,42.149401,Bàscara - Calabuig,P0698,P0698,0
+2.911156,42.157120,Bàscara,P0699,P0699,0
+2.927650,42.174245,Pontós - Vilajoan (cruïlla),P0700,P0700,0
+2.917466,42.185243,Pontós,P0701,P0701,0
+2.934750,42.211200,Borrassà - Creixell,P0702,P0702,0
+2.909487,42.219043,Ordis,P0703,P0703,0
+2.927717,42.219739,Borrassà,P0704,P0704,0
+2.951988,42.234591,Santa Llogaia d'Àlguema,P0705,P0705,0
+2.968198,42.258540,Figueres - Ronda Sud,P0706,P0706,0
+2.971688,42.248642,Figueres - Suca / St. Pau de Calçada,P0707,P0707,0
+2.970170,42.239534,Vilafant - Friolisa / Can Costa,P0708,P0708,0
+2.962113,42.232812,Vilamalla - Taller Mercedes,P0709,P0709,0
+2.959141,42.229205,Vilamalla - Taller Cuadrado,P0710,P0710,0
+2.962334,42.226660,Vilamalla - Esfabe Girona,P0711,P0711,0
+2.982150,42.228615,Vilamalla - Logística Dedo,P0712,P0712,0
+2.982598,42.226255,Vilamalla - Miquel Alimentació,P0713,P0713,0
+2.984710,42.226314,Vilamalla - Pacfren,P0714,P0714,0
+2.990388,42.227139,Vilamalla - Pa Fi - Mafesa,P0715,P0715,0
+2.998919,42.229030,Vilamalla - Fridasa,P0716,P0716,0
+2.991446,42.233957,El Far d'Empordà - Logis Empordà,P0717,P0717,0
+2.983984,42.266895,Figueres - Marca de l'Ham (direcció Logis Empordà),P0718,P0718,0
+2.983372,42.266990,Figueres - Marca de l'Ham (direcció Figueres),P0719,P0719,0
+3.171446,42.265039,Roses - Turisme (direcció Santa Margarida),P0720,P0720,0
+3.171696,42.264861,Roses - Turisme,P0721,P0721,0
+3.154164,42.269690,Roses - Querabs 1,P0722,P0722,0
+3.149748,42.270958,Roses - Querabs 2,P0723,P0723,0
+3.142673,42.267645,Roses - Port Joan,P0724,P0724,0
+3.146824,42.267454,Roses - Estel,P0725,P0725,0
+3.150633,42.263951,Roses - Bocana,P0726,P0726,0
+3.149613,42.260820,Roses - Estany 1,P0727,P0727,0
+3.152643,42.262595,Roses - Estany 2,P0728,P0728,0
+3.156138,42.263546,Roses - Estany 3,P0729,P0729,0
+3.158745,42.264477,Roses - Estany 4,P0730,P0730,0
+3.158530,42.265923,Roses - Bergantí,P0731,P0731,0
+3.155900,42.266381,Roses - Reig 1,P0732,P0732,0
+3.155692,42.268568,Roses - Reig 2,P0733,P0733,0
+3.176691,42.260954,Roses - Rhode,P0734,P0734,0
+3.181428,42.257239,Roses - Port,P0735,P0735,0
+3.185392,42.246575,Roses - Far (direcció Almadrava),P0736,P0736,0
+3.198168,42.246678,Roses - Canyelles (direcció Almadrava),P0737,P0737,0
+3.203140,42.242414,Roses - Almadrava 1 (direcció Almadrava 2),P0738,P0738,0
+3.207525,42.242743,Roses - Almadrava 2,P0739,P0739,0
+3.203787,42.242479,Roses - Almadrava 1 (direcció Roses),P0740,P0740,0
+3.197708,42.246992,Roses - Canyelles (direcció Roses),P0741,P0741,0
+3.185522,42.246576,Roses - Far (direcció Roses),P0742,P0742,0
+3.182000,42.255811,Roses - Moll,P0743,P0743,0
+3.185038,42.259217,Roses - Cuana,P0744,P0744,0
+3.180557,42.264487,Roses - Estació d'autobusos,P0745,P0745,0
+3.176893,42.266918,Roses - Cines,P0746,P0746,0
+3.074980,42.251390,Castelló d'Empúries - Castelló Nou,P0747,P0747,0
+3.074973,42.251405,Castelló d'Empúries - Zona Industrial,P0748,P0748,0
+3.070373,42.262402,Castelló d'Empúries - El Botxí,P0749,P0749,0
+3.076884,42.255919,Castelló d'Empúries - Hort d'en Negre (direcció Empuriabrava),P0750,P0750,0
+3.076135,42.255823,Castelló d'Empúries - Hort d'en Negre (direcció Castelló),P0751,P0751,0
+3.078315,42.258342,Castelló d'Empúries - Centres Escolars - CAP,P0752,P0752,0
+3.102384,42.251994,Castelló d'Empúries - Empuriabrava - Trabuc (direcció Empuriabrava),P0753,P0753,0
+3.103138,42.252076,Castelló d'Empúries - Empuriabrava - Trabuc (direcció Castelló),P0754,P0754,0
+3.102412,42.262496,Castelló d'Empúries - Empuriabrava - C-260 Policia Local,P0755,P0755,0
+3.104579,42.260564,Castelló d'Empúries - Empuriabrava - Ampuria Inn,P0756,P0756,0
+3.104640,42.257397,Castelló d'Empúries - Empuriabrava - Plaça de la Font,P0757,P0757,0
+3.106133,42.248345,Castelló d'Empúries - Empuriabrava - Comercial Alberes (direcció platja),P0758,P0758,0
+3.111604,42.245347,Castelló d'Empúries - Empuriabrava - Comercial Alberes (direcció Castelló),P0759,P0759,0
+3.111518,42.245297,Castelló d'Empúries - Empuriabrava - Montgrí (direcció platja),P0760,P0760,0
+3.115904,42.243356,Castelló d'Empúries - Empuriabrava - Montgrí (direcció Castelló),P0761,P0761,0
+3.121079,42.241273,Castelló d'Empúries - Empuriabrava - Els Arcs (direcció platja),P0762,P0762,0
+3.121082,42.241373,Castelló d'Empúries - Empuriabrava - Els Arcs (direcció Castelló),P0763,P0763,0
+3.124626,42.239868,Castelló d'Empúries - Empuriabrava - Xon's - Centre Cívic,P0764,P0764,0
+3.128881,42.243076,Castelló d'Empúries - Empuriabrava - Platja,P0765,P0765,0
+3.128864,42.243518,Castelló d'Empúries - Empuriabrava - Passarel·la Platja,P0766,P0766,0
+3.127288,42.244957,Castelló d'Empúries - Empuriabrava - Capitan - Port Salins (direcció platja),P0767,P0767,0
+3.126924,42.244752,Castelló d'Empúries - Empuriabrava - Capitan - Port Salins (direcció Castelló),P0768,P0768,0
+3.123085,42.247073,Castelló d'Empúries - Empuriabrava - Empúries A,P0769,P0769,0
+3.131135,42.252325,Castelló d'Empúries - Empuriabrava - Rubina Resort,P0770,P0770,0
+3.119359,42.247935,Castelló d'Empúries - Empuriabrava - Portofino (direcció Castelló),P0771,P0771,0
+3.119488,42.247574,Castelló d'Empúries - Empuriabrava - Portofino (direcció platja),P0772,P0772,0
+3.118093,42.248323,Castelló d'Empúries - Empuriabrava - Pení - Port Empordà,P0773,P0773,0
+3.112893,42.251336,Castelló d'Empúries - Empuriabrava - Pení - Port Banyuls (direcció Castelló),P0774,P0774,0
+3.112850,42.251274,Castelló d'Empúries - Empuriabrava - Pení - Port Banyuls (direcció platja),P0775,P0775,0
+3.107210,42.256712,Castelló d'Empúries - Empuriabrava - Interboat - Aeroclub (direcció Castelló),P0776,P0776,0
+3.107117,42.256733,Castelló d'Empúries - Empuriabrava - Interboat - Aeroclub (direcció platja),P0777,P0777,0
+3.134516,42.248600,Castelló d'Empúries - Empuriabrava - Platja Petita,P0778,P0778,0
+3.128325,42.247363,Castelló d'Empúries - Empuriabrava - Club Nàutic,P0779,P0779,0
+3.099055,42.260457,Castelló d'Empúries - Empuriabrava - Puigmal - Escola Bruel i INS,P0780,P0780,0
+2.754990,42.115313,Banyoles - Estany,P0781,P0781,0
+2.753637,42.113676,Banyoles - Urb. Font Pudosa,P0782,P0782,0
+2.741541,42.119044,Porqueres - Cal Germà,P0783,P0783,0
+2.683739,42.126240,Sant Miquel de Campmajor,P0784,P0784,0
+2.639730,42.127320,Mieres - Carretera,P0785,P0785,0
+2.639997,42.123274,Mieres - Centre,P0786,P0786,0
+2.818948,42.105237,Cornellà del Terri - Pujals dels Cavallers,P0787,P0787,0
+2.833728,42.106705,Cornellà del Terri - Pujals dels Pagesos,P0788,P0788,0
+2.852151,42.111548,Vilademuls - Vilamarí,P0789,P0789,0
+2.877779,42.114828,Vilademuls - Sant Esteve de Guialbes,P0790,P0790,0
+2.888934,42.118264,Vilademuls - Terradelles,P0791,P0791,0
+2.888692,42.138824,Vilademuls,P0792,P0792,0
+2.873856,42.148919,Vilademuls - Galliners (entrada poble),P0793,P0793,0
+2.820529,42.139293,Fontcoberta - Vilavenut,P0794,P0794,0
+2.792871,42.122769,Banyoles - Puigpalter de Dalt,P0795,P0795,0
+2.782927,42.121852,Banyoles - Can Puig 1 (c. Mestre Mateu / c. Catalunya),P0796,P0796,0
+2.779135,42.120663,"Banyoles - Can Puig 2 (c. Mestre Mateu, 2)",P0797,P0797,0
+2.776756,42.121662,Banyoles - Can Puig 3 (c. Bosc / c. Figueres),P0798,P0798,0
+2.774448,42.122171,Banyoles - Can Puig 4 (c. Figueres),P0799,P0799,0
+2.797350,42.134282,Fontcoberta - Veïnat de Fares,P0800,P0800,0
+2.811392,41.839493,Caldes de Malavella - Ajuntament,P0801,P0801,0
+2.825445,41.873267,Sant Andreu Salou - Poble,P0802,P0802,0
+2.437516,42.188914,Riudaura - Bústies,P0803,P0803,0
+2.408658,42.188876,Riudaura - C. d'Olot,P0804,P0804,0
+2.443570,42.176623,La Vall d'en Bas - La Pinya - Parc Infantil Can Gaburra,P0805,P0805,0
+2.436816,42.167829,La Vall d'en Bas - La Pinya - Veïnat de l'Avellana,P0806,P0806,0
+2.435733,42.153060,La Vall d'en Bas - El Mallol - Veïnat Nou,P0807,P0807,0
+2.446268,42.151716,La Vall d'en Bas - El Mallol - Veïnat Cirera,P0808,P0808,0
+2.455960,42.143732,Les Preses - Verntallat (c. Pau Casals),P0809,P0809,0
+2.444807,42.147827,La Vall d'en Bas - El Mallol - Les Olletes,P0810,P0810,0
+2.438264,42.147574,La Vall d'en Bas - El Mallol - Entrada al puig del Mallol,P0811,P0811,0
+2.424113,42.150131,La Vall d'en Bas - Sant Privat - CAP,P0812,P0812,0
+2.417756,42.149641,La Vall d'en Bas - Sant Privat - Ca la Carmelita,P0813,P0813,0
+2.413887,42.149710,La Vall d'en Bas - Sant Privat - Veïnat del Salt de Sallent,P0814,P0814,0
+2.419837,42.148923,La Vall d'en Bas - Sant Privat - Veïnat de Pocafarina,P0815,P0815,0
+2.436138,42.142052,La Vall d'en Bas - Puigpardines - Trencant,P0816,P0816,0
+2.441664,42.133519,La Vall d'en Bas - Puigpardines - Cooperativa,P0817,P0817,0
+2.439645,42.126564,La Vall d'en Bas - Joanetes - Can Trona (Centre de Cultura i Natura),P0818,P0818,0
+2.426181,42.121359,La Vall d'en Bas - Joanetes - Local social (Can Barris),P0819,P0819,0
+2.416771,42.120930,La Vall d'en Bas - Joanetes - L'Hostal de Dalt,P0820,P0820,0
+2.431690,42.119564,La Vall d'en Bas - Joanetes - La Coromina,P0821,P0821,0
+2.442212,42.121776,La Vall d'en Bas - Joanetes - Ctra. de Sant Esteve a Can Trona,P0822,P0822,0
+2.447968,42.103784,La Vall d'en Bas - Hostalets d'en Bas - Trencant del cementiri,P0823,P0823,0
+2.450336,42.101082,La Vall d'en Bas - Hostalets d'en Bas - Local social,P0824,P0824,0
+2.451579,42.102555,La Vall d'en Bas - Hostalets d'en Bas - Aparcament,P0825,P0825,0
+2.453992,42.116255,La Vall d'en Bas - Sant Esteve d'en Bas - CAP,P0826,P0826,0
+2.456011,42.117949,La Vall d'en Bas - Sant Esteve d'en Bas - C. Ample,P0827,P0827,0
+2.450763,42.121095,La Vall d'en Bas - Sant Esteve d'en Bas - Cruïlla Alberg,P0828,P0828,0
+2.587611,42.089976,Sant Aniol de Finestres - Centre,P0829,P0829,0
+2.614100,42.062800,Sant Aniol de Finestres - Sant Esteve de Llémena,P0830,P0830,0
+2.575822,42.066038,Les Planes d'Hostoles - Les Encies,P0831,P0831,0
+2.331016,42.322546,Vilallonga de Ter - La Roca,P0832,P0832,0
+2.315936,42.318357,Vilallonga de Ter - Abella,P0833,P0833,0
+2.281191,42.339454,Vilallonga de Ter - Tregurà de Baix,P0834,P0834,0
+2.287400,42.343460,Vilallonga de Ter - Tregurà de Dalt,P0835,P0835,0
+2.416093,42.321281,Camprodon - Fontrubí,P0836,P0836,0
+2.451124,42.338546,Camprodon - Rocabruna,P0837,P0837,0
+2.479218,42.321508,Camprodon - Beget,P0838,P0838,0
+2.244634,42.195597,Ripoll - Sant Bernabé - Cruïlla de Llaés,P0839,P0839,0
+2.268724,42.197074,Vallfogona de Ripollès - Mas Xixar,P0840,P0840,0
+2.278524,42.199151,Vallfogona de Ripollès - La Cooperativa,P0841,P0841,0
+2.304715,42.197285,Vallfogona de Ripollès - Centre,P0842,P0842,0
+2.196647,42.171434,Ripoll - Colònia Santa Maria,P0843,P0843,0
+2.276637,42.265995,Ogassa - Centre,P0844,P0844,0
+2.819790,42.015852,Sarrià de Ter - Pavelló (N-II),P0845,P0845,0
+2.823791,42.023064,Sant Julià de Ramis - Montagut / Pla de Baix,P0846,P0846,0
+2.821866,42.030041,Sant Julià de Ramis - Urb. Les Comes,P0847,P0847,0
+2.815295,42.029310,Sant Julià de Ramis - Golf (c. Bateria / Castell Montagut),P0848,P0848,0
+2.809051,42.035415,Sant Julià de Ramis - Golf (rotonda Castell Montagut),P0849,P0849,0
+2.804641,42.034597,"Sant Julià de Ramis - Golf (c. Can Casica, 6)",P0850,P0850,0
+2.805023,42.033607,"Sant Julià de Ramis - Golf (c. Can Casica, 30)",P0851,P0851,0
+2.838488,42.024852,Girona - Campdorà centre,P0852,P0852,0
+2.831473,42.022152,Girona - Campdorà disseminat,P0853,P0853,0
+2.808857,41.992904,Girona - Germans Sàbat - Centre Cívic,P0854,P0854,0
+2.788187,41.999032,Sant Gregori - Taialà,P0855,P0855,0
+2.774504,42.019042,Sant Gregori - Residència Els Avets,P0856,P0856,0
+2.773298,42.026272,Sant Gregori - Sant Medir,P0857,P0857,0
+2.768333,42.025721,Sant Gregori - Desviament de Cartellà,P0858,P0858,0
+2.759871,42.035886,Canet d'Adri - Montcal / Santa Cecília,P0859,P0859,0
+2.747173,42.046716,Canet d'Adri - Ctra. a Collsacarrera,P0860,P0860,0
+2.739173,42.051733,Canet d'Adri - La Vidella d'Adri,P0861,P0861,0
+2.728500,42.051173,Canet d'Adri - Can Colomé d'Adri,P0862,P0862,0
+2.734552,42.036492,Canet d'Adri - Camí de la Font,P0863,P0863,0
+2.737200,42.033450,Canet d'Adri - Ajuntament,P0864,P0864,0
+2.702690,42.023174,Sant Martí de Llémena - Llorà (marquesina),P0865,P0865,0
+2.682630,42.021526,Sant Martí de Llémena - Pla de Sant Joan,P0866,P0866,0
+2.647240,42.036890,Sant Martí de Llémena - Centre (Can Reixac),P0867,P0867,0
+2.643540,42.056680,Sant Martí de Llémena - Granollers de Rocacorba,P0868,P0868,0
+2.600343,42.073958,Sant Aniol de Finestres - Cruïlla de les Encies,P0869,P0869,0
+2.737650,41.992040,Sant Gregori - Veïnat de l'Església,P0870,P0870,0
+2.742014,42.000396,Sant Gregori - Escola Joan Riu,P0871,P0871,0
+2.733881,42.003229,Sant Gregori - Santa Afra,P0872,P0872,0
+2.757977,42.020983,Sant Gregori - La Vileta / Can Vila,P0873,P0873,0
+2.765963,42.023208,Sant Gregori - Cartellà (església),P0874,P0874,0
+2.821451,41.980376,Girona - Comissaria Mossos d'Esquadra,P0875,P0875,0
+3.02158,41.79012,Sant Feliu de Guíxols - Vilartagues (direcció estació),P0876,P0876,0
+3.02178,41.79024,Sant Feliu de Guíxols - Vilartagues (direcció Girona),P0877,P0877,0
