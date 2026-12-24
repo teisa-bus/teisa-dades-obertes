@@ -2,6 +2,15 @@
 
 Versions de GTFS Teisa i GTFS Flex Teisa, la més nova a dalt. Cada versió es pot descarregar des de les [releases](https://github.com/teisa-bus/teisa-dades-obertes/releases). La versió és el `feed_version` de `feed_info.txt`.
 
+## 2027_v6 (24/12/2026)
+
+- **Vigència**: de l'01/11/2026 al 31/12/2027.
+- **Codis de línia** (`route_id`): el `route_id` de les 89 línies passa a ser el codi propi de TEISA, el mateix que `route_short_name` (per exemple, `L011` en lloc de `1671`). Si feu servir els `route_id` d'una versió anterior, els heu d'actualitzar. Els `stop_id` no canvien. El feed d'avisos GTFS-Realtime fa servir els codis nous.
+- **L011 Girona - Sant Feliu de Guíxols - S'Agaró**: horari nou a partir del 04/01/2027, segons l'[avís 1507](https://www.teisa-bus.com/ca/actualitat/augmentserveisdirectesliniagironastfeliudeguixols/1/1507). Fins al 03/01/2027 es manté l'horari anterior.
+  - De dilluns a divendres feiners hi ha 16 serveis directes per sentit (abans, 3), amb parada a Girona, Quart, Santa Cristina d'Aro i Sant Feliu de Guíxols, i canvien les hores d'altres expedicions.
+  - Els dissabtes, diumenges i festius circulen les mateixes expedicions que abans.
+- **Parada nova «Sant Feliu de Guíxols - Vilartagues»** (`26678`, direcció estació, i `26679`, direcció Girona): hi paren la L011 i el Bicibus (L078) des del 04/01/2027, i la L038 al juliol i a l'agost.
+
 ## 2027_v5 (23/12/2026)
 
 - **Vigència**: de l'01/11/2026 al 31/12/2027.

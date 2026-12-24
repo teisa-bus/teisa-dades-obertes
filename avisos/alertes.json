@@ -9,8 +9,8 @@
    "causa": "MAINTENANCE",
    "efecte": "STOP_MOVED",
    "afecta": [
-    {"route_id": "420", "stop_id": "5751"},
-    {"route_id": "420", "stop_id": "5749"}
+    {"route_id": "L6", "stop_id": "5751"},
+    {"route_id": "L6", "stop_id": "5749"}
    ],
    "titol": "L6: parades de la Pujada de les Pedreres i l'av. Sant Francesc anul·lades",
    "text": "Les parades de la Pujada de les Pedreres i l'av. Sant Francesc (sentit Correus) estan anul·lades fins a nou avís. L'L6 fa parada davant de la comissaria dels Mossos d'Esquadra, a l'av. Jaume I."
@@ -23,9 +23,9 @@
    "causa": "CONSTRUCTION",
    "efecte": "SIGNIFICANT_DELAYS",
    "afecta": [
-    {"route_id": "1625"},
-    {"route_id": "1652"},
-    {"route_id": "1623"}
+    {"route_id": "L065"},
+    {"route_id": "L066"},
+    {"route_id": "L067"}
    ],
    "titol": "Retards a Sant Celoni per obres a la C-35",
    "text": "Des del 23 de novembre i durant 4 mesos hi ha obres a la C-35 entre les entrades de Ponent i de Llevant de Sant Celoni. Les línies que hi circulen poden tenir retards.",
@@ -54,10 +54,10 @@
    "causa": "HOLIDAY",
    "efecte": "REDUCED_SERVICE",
    "afecta": [
-    {"route_id": "1645"},
-    {"route_id": "1641"},
-    {"route_id": "1638"},
-    {"route_id": "1642"}
+    {"route_id": "L009"},
+    {"route_id": "L010"},
+    {"route_id": "L015"},
+    {"route_id": "L027"}
    ],
    "titol": "Serveis d'estudiants d'Olot per Nadal",
    "text": "Els serveis especials per a estudiants de les línies Olot - Barcelona i Olot - UAB no circulen durant les festes. Últims serveis: 20:30 Olot - Barcelona per Amer, diumenge 13 de desembre; 14:15 Bellaterra - Olot (per Amer i per Banyoles) i 20:30 Barcelona - Olot per Banyoles, divendres 18 de desembre. Es reprenen: 19:30 Olot - Bellaterra per Amer i 20:30 Olot - Barcelona per Amer, diumenge 10 de gener; 06:30 Olot - Bellaterra (per Amer i per Banyoles), dilluns 11 de gener; 20:30 Barcelona - Olot per Banyoles, divendres 15 de gener."

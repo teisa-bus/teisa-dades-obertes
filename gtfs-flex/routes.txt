@@ -1,90 +1,90 @@
 route_type,route_id,route_short_name,route_long_name,agency_id,route_color,route_text_color,route_url
-3,960,L5,Vilafant - Figueres,98,ffdd00,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf139.pdf
-3,532,LD,Sant Pere Màrtir - Estació - Hospital,98,152983,ffffff,https://www.teisa-bus.com/pdf/pdf_linies40.pdf
-3,424,AVE,Figueres - Estació AVE (Figueres - Vilafant),98,e30513,ffffff,https://www.teisa-bus.com/pdf/pdf_comarques_pdf42.pdf
-3,1630,L061,Olot - Sant Privat d'en Bas - Hostalets d'en Bas,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf117.pdf
-3,1631,L048,Girona - Caldes de Malavella,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf46.pdf
-3,1632,L046,Olot - Barcelona directe (per Bracons),98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf157.pdf
-3,1633,L063,Girona - Sant Gregori,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf101.pdf
-3,1634,L043,Vilarig - Figueres,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf44.pdf
-3,1635,L020,Camprodon - Barcelona,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf18.pdf
-3,1636,L073,Figueres - Sant Llorenç de Cerdans,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf126.pdf
-3,1637,L018,Olot - Lloret de Mar,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf35.pdf
-3,1638,L015,Olot - U.A.Bellaterra per Banyoles,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf39.pdf
-3,1639,L056,Brunyola - Vilobí (Escola Madrenys),98,ffffff,000000,
-3,1643,L080,Les Preses - Olot - Santa Pau (Rumbus),98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf141.pdf
-3,1658,L002,Girona - Olot - Ripoll per Vallfogona,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf24.pdf
-3,1659,L025,Camprodon - Molló - Prats de Molló,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf134.pdf
-3,1652,L066,Girona - Sant Celoni,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf103.pdf
-3,1653,L019,Olot - Riudaura,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf117.pdf
-3,1650,L074,Figueres - C.P.Puig de les Basses,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf128.pdf
-3,1651,L004,Olot - Figueres,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf30.pdf
-3,1656,L021,Setcases - Camprodon - Ripoll - Campdevànol,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf28.pdf
-3,1657,L023,Olot - Camprodon,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf27.pdf
-3,1654,L005,Girona - Olot per Amer,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf52.pdf
-3,1655,L003,Girona - Santa Coloma de Farners,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf103.pdf
-3,1725,L078,Bicibus,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_linies71.pdf
-3,1645,L009,Olot - Barcelona per Amer,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf33.pdf
-3,531,LC,Les Tries - Hospital - Hostal del Sol,98,ED8008,ffffff,https://www.teisa-bus.com/pdf/pdf_linies42.pdf
-3,1644,L042,Olot - Santa Pau,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf141.pdf
-3,530,LB,Sant Miquel - Hospital - Pla de Dalt,98,039038,ffffff,https://www.teisa-bus.com/pdf/pdf_linies43.pdf
-3,1647,L008,Lladó - Figueres,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf43.pdf
-3,421,L3,Girona - Salt (per carrer Major),98,009661,ffffff,https://www.teisa-bus.com/pdf/pdf_linies4.pdf
-3,420,L6,Sant Julià de Ramis - Sarrià de Ter - Girona - Vila-Roja,98,883283,ffffff,https://www.teisa-bus.com/pdf/pdf_linies7.pdf
-3,1664,L028,Girona - Lleida,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_linies28.pdf
-3,1641,L010,Olot - Barcelona per Banyoles,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf159.pdf
-3,423,L9,Salt (Espai Gironès) - Girona (UdG Montilivi),98,1162ab,ffffff,https://www.teisa-bus.com/pdf/pdf_linies92.pdf
-3,1640,L029,Banyoles - Figueres,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf41.pdf
-3,1623,L067,Sant Hilari Sacalm - Barcelona,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf103.pdf
-3,1622,L068,Maià de Montcal - Beuda - Besalú,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf39.pdf
-3,1621,L076,Figueres - La Jonquera - El Voló,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf127.pdf
-3,1646,L022,Girona - Olot - Ripoll per Sant Joan de les Abadesses,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf24.pdf
-3,1627,L062,Osor - Girona,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf52.pdf
-3,1626,L064,Girona - Breda,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf103.pdf
-3,1625,L065,Girona - Sant Hilari Sacalm,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf103.pdf
-3,1624,L104,Breda - Santa Coloma de Farners,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf125.pdf
-3,1670,L057,Olot - Vic per Bracons,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf155.pdf
-3,1629,L052,Bus Pla de l'Estany,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf77.pdf
-3,1628,L059,Girona - Banyoles - Olot - Camprodon - Vallter2000,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf118.pdf
-3,1649,L038,Girona - Aeroport C.B. - Platja d'Aro,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf68.pdf
-3,1648,L053,Bus Banyoles,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf78.pdf
-3,1671,L011,Girona - Sant Feliu de Guíxols - S'Agaró,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf68.pdf
-3,529,LA,Les Tries - Estació Autobus - Bonavista,98,e2001a,ffffff,https://www.teisa-bus.com/pdf/pdf_linies41.pdf
-3,422,L4,Girona - Salt (per hospital),98,02a3cf,ffffff,https://www.teisa-bus.com/pdf/pdf_linies91.pdf
-3,1672,L039,Amer - Santa Coloma de Farners - Sils,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf45.pdf
-3,1669,L069,Girona - Santa Coloma Farners - Sant Hilari - Arbúcies,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf103.pdf
-3,1668,L036,Olot - Polígon Poliger - Tortellà - Montagut,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf36.pdf
-3,1667,L001,Girona - Olot per Banyoles,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf53.pdf
-3,1665,L031,Olot - Oix,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf37.pdf
-3,1660,L032,Girona - Olot - Ripoll - Puigcerdà - Llívia,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf25.pdf
-3,1663,L041,Girona - Palamós - Palafrugell (Bus Nocturn),98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf70.pdf
-3,1662,L037,Bus Transversal de la Garrotxa,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf29.pdf
-3,1661,L026,Olot - Batet,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf35.pdf
-3,1642,L027,Olot - U.A.Bellaterra per Amer,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf40.pdf
-3,1166,L16,Sant Julià de Ramis - Sarrià de Ter - Girona,98,C6178D,ffffff,https://www.teisa-bus.com/pdf/pdf_linies7.pdf
-3,1726,L081,Hostalric - Sant Hilari Sacalm - Vic,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf153.pdf
-3,1727,L121,Figueres Circular (Garrigàs - Camallera - Creixell i Ordis),98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf162.pdf
-3,1728,L122,Figueres - Polígons,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf163.pdf
-3,1729,L123,Figueres - Logis Empordà,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf163.pdf
-3,1730,L1,Roses - Santa Margarida - Roses,98,2E3A87,FFFFFF,https://www.teisa-bus.com/pdf/pdf_linies85.pdf
-3,1731,L2,Roses - Almadrava - Roses,98,2E3A87,FFFFFF,https://www.teisa-bus.com/pdf/pdf_linies85.pdf
-3,1732,Vermella,Castelló d'Empúries - Empuriabrava,98,C00027,FFFFFF,https://www.teisa-bus.com/pdf/pdf_linies84.pdf
-3,1733,Verda,Castelló d'Empúries - Empuriabrava,98,009A3E,FFFFFF,https://www.teisa-bus.com/pdf/pdf_linies84.pdf
-3,1734,Groga,Castelló d'Empúries - Empuriabrava,98,FFD500,000000,https://www.teisa-bus.com/pdf/pdf_linies84.pdf
-3,1735,PE1,Banyoles - Sant Miquel de Campmajor - Mieres,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf42.pdf
-3,1736,PE2,Banyoles - Vilademuls - Vilavenut,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf42.pdf
-3,1737,PE3,Banyoles - Can Puig - Banyoles,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf42.pdf
-3,1738,PE4,Banyoles - Fontcoberta - Veïnat de Fares,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf28.pdf
-3,1739,SE1,Caldes de Malavella - Sant Andreu Salou,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf30.pdf
-3,1740,GX1,Olot - Riudaura - Les Preses - La Vall d'en Bas,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf45.pdf
-3,1741,GX2,Sant Aniol de Finestres - Sant Esteve de Llémena - Les Planes d'Hostoles,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf46.pdf
-3,1742,RP1,Camprodon - Setcases,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf49.pdf
-3,1743,RP2,Camprodon - Beget,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf49.pdf
-3,1744,RP3,Ripoll - Vallfogona de Ripollès,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf49.pdf
-3,1745,RP4,Ripoll - La Farga de Bebié,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf49.pdf
-3,1746,RP5,Ripoll - Sant Joan de les Abadesses - Ogassa,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf49.pdf
-3,1747,GI1,Girona - Sant Julià de Ramis (Golf Girona),98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf50.pdf
-3,1748,GI2,Girona - Sarrià de Ter - Campdorà,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf50.pdf
-3,1749,GI3,Girona - Taialà - Sant Medir - Canet d'Adri - Llorà,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf50.pdf
-3,1750,VL1,Sant Gregori - Llorà - Sant Martí de Llémena - Sant Esteve de Llémena - Sant Aniol de Finestres,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf51.pdf
-3,1751,VL2,Sant Gregori - Santa Afra - Cartellà - Adri - Canet d'Adri,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf51.pdf
+3,L5,L5,Vilafant - Figueres,98,ffdd00,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf139.pdf
+3,LD,LD,Sant Pere Màrtir - Estació - Hospital,98,152983,ffffff,https://www.teisa-bus.com/pdf/pdf_linies40.pdf
+3,AVE,AVE,Figueres - Estació AVE (Figueres - Vilafant),98,e30513,ffffff,https://www.teisa-bus.com/pdf/pdf_comarques_pdf42.pdf
+3,L061,L061,Olot - Sant Privat d'en Bas - Hostalets d'en Bas,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf117.pdf
+3,L048,L048,Girona - Caldes de Malavella,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf46.pdf
+3,L046,L046,Olot - Barcelona directe (per Bracons),98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf157.pdf
+3,L063,L063,Girona - Sant Gregori,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf101.pdf
+3,L043,L043,Vilarig - Figueres,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf44.pdf
+3,L020,L020,Camprodon - Barcelona,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf18.pdf
+3,L073,L073,Figueres - Sant Llorenç de Cerdans,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf126.pdf
+3,L018,L018,Olot - Lloret de Mar,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf35.pdf
+3,L015,L015,Olot - U.A.Bellaterra per Banyoles,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf39.pdf
+3,L056,L056,Brunyola - Vilobí (Escola Madrenys),98,ffffff,000000,
+3,L080,L080,Les Preses - Olot - Santa Pau (Rumbus),98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf141.pdf
+3,L002,L002,Girona - Olot - Ripoll per Vallfogona,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf24.pdf
+3,L025,L025,Camprodon - Molló - Prats de Molló,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf134.pdf
+3,L066,L066,Girona - Sant Celoni,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf103.pdf
+3,L019,L019,Olot - Riudaura,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf117.pdf
+3,L074,L074,Figueres - C.P.Puig de les Basses,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf128.pdf
+3,L004,L004,Olot - Figueres,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf30.pdf
+3,L021,L021,Setcases - Camprodon - Ripoll - Campdevànol,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf28.pdf
+3,L023,L023,Olot - Camprodon,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf27.pdf
+3,L005,L005,Girona - Olot per Amer,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf52.pdf
+3,L003,L003,Girona - Santa Coloma de Farners,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf103.pdf
+3,L078,L078,Bicibus,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_linies71.pdf
+3,L009,L009,Olot - Barcelona per Amer,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf33.pdf
+3,LC,LC,Les Tries - Hospital - Hostal del Sol,98,ED8008,ffffff,https://www.teisa-bus.com/pdf/pdf_linies42.pdf
+3,L042,L042,Olot - Santa Pau,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf141.pdf
+3,LB,LB,Sant Miquel - Hospital - Pla de Dalt,98,039038,ffffff,https://www.teisa-bus.com/pdf/pdf_linies43.pdf
+3,L008,L008,Lladó - Figueres,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf43.pdf
+3,L3,L3,Girona - Salt (per carrer Major),98,009661,ffffff,https://www.teisa-bus.com/pdf/pdf_linies4.pdf
+3,L6,L6,Sant Julià de Ramis - Sarrià de Ter - Girona - Vila-Roja,98,883283,ffffff,https://www.teisa-bus.com/pdf/pdf_linies7.pdf
+3,L028,L028,Girona - Lleida,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_linies28.pdf
+3,L010,L010,Olot - Barcelona per Banyoles,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf159.pdf
+3,L9,L9,Salt (Espai Gironès) - Girona (UdG Montilivi),98,1162ab,ffffff,https://www.teisa-bus.com/pdf/pdf_linies92.pdf
+3,L029,L029,Banyoles - Figueres,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf41.pdf
+3,L067,L067,Sant Hilari Sacalm - Barcelona,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf103.pdf
+3,L068,L068,Maià de Montcal - Beuda - Besalú,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf39.pdf
+3,L076,L076,Figueres - La Jonquera - El Voló,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf127.pdf
+3,L022,L022,Girona - Olot - Ripoll per Sant Joan de les Abadesses,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf24.pdf
+3,L062,L062,Osor - Girona,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf52.pdf
+3,L064,L064,Girona - Breda,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf103.pdf
+3,L065,L065,Girona - Sant Hilari Sacalm,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf103.pdf
+3,L104,L104,Breda - Santa Coloma de Farners,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf125.pdf
+3,L057,L057,Olot - Vic per Bracons,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf155.pdf
+3,L052,L052,Bus Pla de l'Estany,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf77.pdf
+3,L059,L059,Girona - Banyoles - Olot - Camprodon - Vallter2000,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf118.pdf
+3,L038,L038,Girona - Aeroport C.B. - Platja d'Aro,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf68.pdf
+3,L053,L053,Bus Banyoles,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf78.pdf
+3,L011,L011,Girona - Sant Feliu de Guíxols - S'Agaró,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf68.pdf
+3,LA,LA,Les Tries - Estació Autobus - Bonavista,98,e2001a,ffffff,https://www.teisa-bus.com/pdf/pdf_linies41.pdf
+3,L4,L4,Girona - Salt (per hospital),98,02a3cf,ffffff,https://www.teisa-bus.com/pdf/pdf_linies91.pdf
+3,L039,L039,Amer - Santa Coloma de Farners - Sils,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf45.pdf
+3,L069,L069,Girona - Santa Coloma Farners - Sant Hilari - Arbúcies,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf103.pdf
+3,L036,L036,Olot - Polígon Poliger - Tortellà - Montagut,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf36.pdf
+3,L001,L001,Girona - Olot per Banyoles,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf53.pdf
+3,L031,L031,Olot - Oix,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf37.pdf
+3,L032,L032,Girona - Olot - Ripoll - Puigcerdà - Llívia,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf25.pdf
+3,L041,L041,Girona - Palamós - Palafrugell (Bus Nocturn),98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf70.pdf
+3,L037,L037,Bus Transversal de la Garrotxa,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf29.pdf
+3,L026,L026,Olot - Batet,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf35.pdf
+3,L027,L027,Olot - U.A.Bellaterra per Amer,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf40.pdf
+3,L16,L16,Sant Julià de Ramis - Sarrià de Ter - Girona,98,C6178D,ffffff,https://www.teisa-bus.com/pdf/pdf_linies7.pdf
+3,L081,L081,Hostalric - Sant Hilari Sacalm - Vic,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf153.pdf
+3,L121,L121,Figueres Circular (Garrigàs - Camallera - Creixell i Ordis),98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf162.pdf
+3,L122,L122,Figueres - Polígons,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf163.pdf
+3,L123,L123,Figueres - Logis Empordà,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf163.pdf
+3,L1,L1,Roses - Santa Margarida - Roses,98,2E3A87,FFFFFF,https://www.teisa-bus.com/pdf/pdf_linies85.pdf
+3,L2,L2,Roses - Almadrava - Roses,98,2E3A87,FFFFFF,https://www.teisa-bus.com/pdf/pdf_linies85.pdf
+3,Vermella,Vermella,Castelló d'Empúries - Empuriabrava,98,C00027,FFFFFF,https://www.teisa-bus.com/pdf/pdf_linies84.pdf
+3,Verda,Verda,Castelló d'Empúries - Empuriabrava,98,009A3E,FFFFFF,https://www.teisa-bus.com/pdf/pdf_linies84.pdf
+3,Groga,Groga,Castelló d'Empúries - Empuriabrava,98,FFD500,000000,https://www.teisa-bus.com/pdf/pdf_linies84.pdf
+3,PE1,PE1,Banyoles - Sant Miquel de Campmajor - Mieres,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf42.pdf
+3,PE2,PE2,Banyoles - Vilademuls - Vilavenut,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf42.pdf
+3,PE3,PE3,Banyoles - Can Puig - Banyoles,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf42.pdf
+3,PE4,PE4,Banyoles - Fontcoberta - Veïnat de Fares,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf28.pdf
+3,SE1,SE1,Caldes de Malavella - Sant Andreu Salou,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf30.pdf
+3,GX1,GX1,Olot - Riudaura - Les Preses - La Vall d'en Bas,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf45.pdf
+3,GX2,GX2,Sant Aniol de Finestres - Sant Esteve de Llémena - Les Planes d'Hostoles,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf46.pdf
+3,RP1,RP1,Camprodon - Setcases,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf49.pdf
+3,RP2,RP2,Camprodon - Beget,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf49.pdf
+3,RP3,RP3,Ripoll - Vallfogona de Ripollès,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf49.pdf
+3,RP4,RP4,Ripoll - La Farga de Bebié,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf49.pdf
+3,RP5,RP5,Ripoll - Sant Joan de les Abadesses - Ogassa,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf49.pdf
+3,GI1,GI1,Girona - Sant Julià de Ramis (Golf Girona),98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf50.pdf
+3,GI2,GI2,Girona - Sarrià de Ter - Campdorà,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf50.pdf
+3,GI3,GI3,Girona - Taialà - Sant Medir - Canet d'Adri - Llorà,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf50.pdf
+3,VL1,VL1,Sant Gregori - Llorà - Sant Martí de Llémena - Sant Esteve de Llémena - Sant Aniol de Finestres,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf51.pdf
+3,VL2,VL2,Sant Gregori - Santa Afra - Cartellà - Adri - Canet d'Adri,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_transport_demanda_pdf51.pdf
