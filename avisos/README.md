@@ -10,7 +10,7 @@ Avisos vigents publicats a l'apartat [Actualitat](https://www.teisa-bus.com/ca/a
 
 ## Avisos estructurats i feed GTFS-Realtime
 
-[alertes.json](alertes.json) recull en format estructurat els avisos vigents que afecten el servei: línies, parades o horaris. No hi van els de tarifes ni d'oficines. A partir d'aquest fitxer, cada 12 hores es genera el feed GTFS-Realtime (*Service Alerts*) <https://teisa-bus.github.io/teisa-dades-obertes/alertes.pb>, del qual els avisos caducats surten sols.
+[alertes.json](alertes.json) recull en format estructurat els avisos vigents que afecten el servei: línies, parades o horaris. No hi van els de tarifes ni d'oficines. A partir d'aquest fitxer, tres vegades al dia (a les 10:07, a les 14:07 i a les 18:07, hora de Madrid) es genera el feed GTFS-Realtime (*Service Alerts*) <https://teisa-bus.github.io/teisa-dades-obertes/alertes.pb>, del qual els avisos caducats surten sols.
 
 | Camp | Contingut |
 | --- | --- |
