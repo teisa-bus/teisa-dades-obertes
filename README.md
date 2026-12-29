@@ -24,7 +24,7 @@ Els avisos vigents que afecten el servei (parades anul·lades o traslladades, de
 
 <https://teisa-bus.github.io/teisa-dades-obertes/alertes.pb>
 
-- El feed es regenera cada 12 hores a partir de [avisos/alertes.json](avisos/alertes.json). Els avisos caducats en surten sols.
+- El feed es regenera tres vegades al dia (a les 10:07, a les 14:07 i a les 18:07, hora de Madrid) a partir de [avisos/alertes.json](avisos/alertes.json). Els avisos caducats en surten sols.
 - Els identificadors de línia (`route_id`) i parada (`stop_id`) són els del GTFS publicat.
 - Els textos són en català i cada avís enllaça a la seva pàgina del web de TEISA.
 
