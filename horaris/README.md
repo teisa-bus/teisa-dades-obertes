@@ -9,7 +9,7 @@ Versió actual de l'horari de cada línia, tal com es publica a l'apartat [Horar
   - La columna «Línies al GTFS» dona l'equivalència de cada horari amb el `route_short_name` del GTFS.
   - Algunes línies regulars tenen un tram o una parada a demanda: L005/L062 (tram Osor - Anglès), L025, L042/L080 (tram Santa Pau - Mieres), L053 i L081. Ho indica el PDF de cada línia.
 - **Data**: data de modificació que porta el mateix PDF.
-- **Comprovació**: el 23/12/2026 tots els fitxers es van contrastar amb els del web, sense diferències.
+- **Comprovació**: el 29/12/2026 tots els fitxers es van contrastar amb els del web, sense diferències.
 
 | Fitxer | Línies al GTFS | Data |
 | --- | --- | --- |
@@ -40,7 +40,7 @@ Versió actual de l'horari de cada línia, tal com es publica a l'apartat [Horar
 | [L023 - Olot - Camprodon](<L023 - Olot - Camprodon.pdf>) | L023 | 2026-10-23 |
 | [L025 - Camprodon - Prats de Molló](<L025 - Camprodon - Prats de Molló.pdf>) | L025 | 2026-10-21 |
 | [L027 - Olot - UAB Bellaterra](<L027 - Olot - UAB Bellaterra.pdf>) | L027 | 2022-09-16 |
-| [L028 - Girona - Lleida](<L028 - Girona - Lleida.pdf>) | L028 | 2026-07-06 |
+| [L028 - Girona - Lleida](<L028 - Girona - Lleida.pdf>) | L028 | 2026-12-29 |
 | [L029 - Banyoles - Figueres](<L029 - Banyoles - Figueres.pdf>) | L029 | 2022-02-23 |
 | [L032 - Girona - Llívia](<L032 - Girona - Llívia.pdf>) | L032 | 2025-01-30 |
 | [L036 - Olot - Montagut](<L036 - Olot - Montagut.pdf>) | L036 | sense data |
