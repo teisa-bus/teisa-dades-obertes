@@ -2,6 +2,14 @@
 
 Versions de GTFS Teisa i GTFS Flex Teisa, la més nova a dalt. Cada versió es pot descarregar des de les [releases](https://github.com/teisa-bus/teisa-dades-obertes/releases). La versió és el `feed_version` de `feed_info.txt`.
 
+## 2027_v8 (29/12/2026)
+
+- **Vigència**: de l'01/11/2026 al 31/12/2027.
+- **L011 Girona - Sant Feliu de Guíxols - S'Agaró**: des del 04/01/2027, quatre expedicions de dilluns a divendres feiners tornen a parar a «Girona - UdG Montilivi» (`P0408`), segons l'[horari publicat](https://www.teisa-bus.com/pdf/pdf_linies18.pdf) el 29/12/2026. Són les de les 14:45 i les 19:45 des de Girona (hi passen a les 14:50 i a les 19:50), la de les 08:00 des de Llagostera (a les 08:30) i la de les 13:55 des de Llagostera Residencial (a les 14:30).
+  - En aquestes quatre expedicions també canvien algunes hores de pas entre Girona i Llambilles.
+  - La parada només es fa de l'1 de setembre al 30 de juny. Al juliol i a l'agost, les mateixes expedicions circulen sense parar-hi.
+  - Els `trip_id` acabats en `8274` d'aquestes expedicions se substitueixen per dos: un d'acabat en `8288` (setembre - juny) i un d'acabat en `8289` (juliol i agost).
+
 ## 2027_v7 (24/12/2026)
 
 - **Vigència**: de l'01/11/2026 al 31/12/2027.

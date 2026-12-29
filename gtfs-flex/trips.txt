@@ -2927,7 +2927,8 @@ L011,0,Llagostera Residencial - Urbanització Els Escuts,11554,8274,9005288274
 L011,0,Sant Feliu de Guíxols - Estació d'autobusos,11557,8274,9005298274
 L011,0,Sant Feliu de Guíxols - Estació d'autobusos,11421,8274,9005308274
 L011,0,Llagostera - Pàrquing municipal (direcció Sant Feliu),15109,8275,9005318275
-L011,0,Llagostera - Pàrquing municipal (direcció Sant Feliu),15109,8274,9005328274
+L011,0,Llagostera - Pàrquing municipal (direcció Sant Feliu),15120,8288,9005328288
+L011,0,Llagostera - Pàrquing municipal (direcció Sant Feliu),15109,8289,9005328289
 L011,0,Sant Feliu de Guíxols - Estació d'autobusos,11557,8274,9005338274
 L011,0,Sant Feliu de Guíxols - Estació d'autobusos,15114,8274,9005348274
 L011,0,Llagostera - Pàrquing municipal (direcció Sant Feliu),15109,8274,9005358274
@@ -2947,7 +2948,8 @@ L011,0,Llagostera - Pàrquing municipal (direcció Sant Feliu),15109,8274,900548
 L011,0,Sant Feliu de Guíxols - Estació d'autobusos,11557,8274,9005498274
 L011,0,Sant Feliu de Guíxols - Estació d'autobusos,15114,8274,9005508274
 L011,0,Llagostera - Pàrquing municipal (direcció Sant Feliu),15109,8274,9005518274
-L011,0,Llagostera Residencial - Urbanització Els Escuts,11554,8274,9005528274
+L011,0,Llagostera Residencial - Urbanització Els Escuts,11293,8288,9005528288
+L011,0,Llagostera Residencial - Urbanització Els Escuts,11554,8289,9005528289
 L011,0,Sant Feliu de Guíxols - Estació d'autobusos,11557,8274,9005538274
 L011,0,Sant Feliu de Guíxols - Estació d'autobusos,11421,8274,9005548274
 L011,0,Llagostera - Pàrquing municipal (direcció Sant Feliu),15109,8274,9005558274
@@ -2964,7 +2966,8 @@ L011,1,Girona - Estació d'autobusos (interior),11456,8274,9005658274
 L011,1,Girona - Estació d'autobusos (interior),15108,8274,9005668274
 L011,1,Girona - Estació d'autobusos (interior),15107,8274,9005678274
 L011,1,Girona - Estació d'autobusos (interior),15108,8275,9005688275
-L011,1,Girona - Estació d'autobusos (interior),15108,8274,9005698274
+L011,1,Girona - Estació d'autobusos (interior),15163,8288,9005698288
+L011,1,Girona - Estació d'autobusos (interior),15108,8289,9005698289
 L011,1,Girona - Estació d'autobusos (interior),11456,8274,9005708274
 L011,1,Girona - Estació d'autobusos (interior),15108,8274,9005718274
 L011,1,Salt - Hospital Santa Caterina (direcció Salt),11455,8274,9005728274
@@ -2985,7 +2988,8 @@ L011,1,Girona - Estació d'autobusos (interior),15108,8274,9005868274
 L011,1,Girona - Estació d'autobusos (interior),11456,8274,9005878274
 L011,1,Girona - Estació d'autobusos (interior),15107,8274,9005888274
 L011,1,Girona - Estació d'autobusos (interior),15108,8274,9005898274
-L011,1,Girona - Estació d'autobusos (interior),11342,8274,9005908274
+L011,1,Girona - Estació d'autobusos (interior),11343,8288,9005908288
+L011,1,Girona - Estació d'autobusos (interior),11342,8289,9005908289
 L011,1,Girona - Estació d'autobusos (interior),11456,8274,9005918274
 L011,1,Girona - Estació d'autobusos (interior),15107,8274,9005928274
 L011,1,Girona - Estació d'autobusos (interior),15108,8274,9005938274
