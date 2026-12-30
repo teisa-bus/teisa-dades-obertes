@@ -2,6 +2,12 @@
 
 Versions de GTFS Teisa i GTFS Flex Teisa, la més nova a dalt. Cada versió es pot descarregar des de les [releases](https://github.com/teisa-bus/teisa-dades-obertes/releases). La versió és el `feed_version` de `feed_info.txt`.
 
+## 2027_v10 (30/12/2026)
+
+- **Vigència**: de l'01/11/2026 al 31/12/2027.
+- Preus del bitllet senzill de 2027 a 77 de les 88 línies (`fare_attributes.txt`, `fare_rules.txt` i el camp `zone_id` de `stops.txt`). Encara no hi ha preus a les línies L1, L2, L5, LA, LB, LC, LD, Groga, Verda, Vermella i SE1.
+- L015 i L027 (Bellaterra): només s'hi pot viatjar amb origen o destinació a la U.A.B. Ja no hi consten trajectes entre la resta de parades.
+
 ## 2027_v9 (30/12/2026)
 
 - **Vigència**: de l'01/11/2026 al 31/12/2027.
