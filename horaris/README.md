@@ -8,6 +8,7 @@ Versió actual de l'horari de cada línia, tal com es publica a l'apartat [Horar
   - Els altres horaris de transport a la demanda comencen per `Demanda`.
   - La columna «Línies al GTFS» dona l'equivalència de cada horari amb el `route_short_name` del GTFS.
   - Algunes línies regulars tenen un tram o una parada a demanda: L005/L062 (tram Osor - Anglès), L025, L042/L080 (tram Santa Pau - Mieres), L053 i L081. Ho indica el PDF de cada línia.
+- **Adreça fixa per línia**: els PDF amb codi al GTFS també es publiquen a `https://teisa-bus.github.io/teisa-dades-obertes/horaris/<codi>.pdf`, amb els codis de la columna «Línies al GTFS» (per exemple, [L011.pdf](https://teisa-bus.github.io/teisa-dades-obertes/horaris/L011.pdf)). Feu servir aquesta adreça per enllaçar un horari: els noms dels fitxers d'aquesta carpeta poden canviar.
 - **Data**: data de modificació que porta el mateix PDF.
 - **Comprovació**: el 29/12/2026 tots els fitxers es van contrastar amb els del web, sense diferències.
 

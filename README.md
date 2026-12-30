@@ -28,6 +28,16 @@ Els avisos vigents que afecten el servei (parades anul·lades o traslladades, de
 - Els identificadors de línia (`route_id`) i parada (`stop_id`) són els del GTFS publicat.
 - Els textos són en català i cada avís enllaça a la seva pàgina del web de TEISA.
 
+## Horari de cada línia (PDF)
+
+L'horari vigent de cada línia té una adreça fixa, amb el codi de la línia (`route_short_name` del GTFS):
+
+`https://teisa-bus.github.io/teisa-dades-obertes/horaris/<codi>.pdf` (per exemple, <https://teisa-bus.github.io/teisa-dades-obertes/horaris/L001.pdf>)
+
+- És l'enllaç que porta el camp `route_url` del GTFS. Quan canvia un horari, l'adreça és la mateixa i el PDF és el nou.
+- Si un PDF inclou diverses línies, és a l'adreça de cada una.
+- Excepció: L019 i L061 no tenen PDF en aquesta adreça. El seu `route_url` enllaça el web de TEISA.
+
 ## Contingut del repositori
 
 | Carpeta o fitxer | Contingut |
