@@ -72,7 +72,6 @@ L076,1,Figueres - Estació d'autobusos,11511,6086,7080946086
 L037,1,Les Planes d'Hostoles (direcció Anglès),11501,6097,7077006097
 L3,0,Girona - Plaça Joan Brossa,10717,2865,6808982865
 L011,0,Llagostera - Pàrquing municipal (direcció Sant Feliu),15109,8280,7590446097
-L056,1,Brunyola - Plaça de Brunyola,11464,8237,7078861003
 L4,1,Espai Gironès,12477,2861,8139642861
 L9,1,Espai Gironès,1660,2865,8136832865
 L009,1,Olot - Estació d'autobusos,11380,6099,7072926099
@@ -915,7 +914,6 @@ L3,1,Salt - c. Miquel Martí i Pol (Terminal Bus),1654,2862,6812392862
 L4,1,Salt - Espai Gironès,1658,2865,7369852865
 L9,1,Espai Gironès,1660,2865,8136982865
 L3,1,Salt - Espai Gironès,12479,2868,7522382868
-L056,1,Brunyola - Plaça de Brunyola,11464,8237,7078851003
 L4,1,Espai Gironès,12477,8238,8139742862
 L4,1,Espai Gironès,12477,2861,8139742861
 L3,0,Girona - Plaça Joan Brossa,10717,2868,7042612868
@@ -2115,7 +2113,6 @@ L063,1,Girona,11431,6094,8332266094
 L039,0,Sils - Ajuntament (direcció Vidreres),11402,6097,7077276097
 L3,1,Salt - c. Miquel Martí i Pol (Terminal Bus),1654,2862,6811942862
 L003,1,Girona - Estació d'autobusos (interior),11449,6097,7071946097
-L056,0,Vilobí d'Onyar - Escola Madrenys (direcció Santa Coloma),11482,8237,7078841003
 L9,0,Girona - UdG (Facultat de Ciències),1659,2865,6940972865
 L9,0,Girona - UdG (Facultat de Ciències),1659,2861,6940972861
 L066,0,Girona - Estació d'autobusos (interior),11485,6071,7079806071

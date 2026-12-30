@@ -2,6 +2,14 @@
 
 Versions de GTFS Teisa i GTFS Flex Teisa, la més nova a dalt. Cada versió es pot descarregar des de les [releases](https://github.com/teisa-bus/teisa-dades-obertes/releases). La versió és el `feed_version` de `feed_info.txt`.
 
+## 2027_v9 (30/12/2026)
+
+- **Vigència**: de l'01/11/2026 al 31/12/2027.
+- **L056 Brunyola - Vilobí (Escola Madrenys)**: deixa de formar part del GTFS. Se'n treuen la línia (`route_id` `L056`), els viatges i les dues parades que només feia servir aquesta línia: «Brunyola - Plaça de Brunyola» (`P0297`) i «Vilobí d'Onyar - Escola Madrenys (direcció Santa Coloma)» (`P0298`).
+- **Enllaços als horaris** (`route_url`): 86 línies passen a enllaçar una adreça fixa per línia, `https://teisa-bus.github.io/teisa-dades-obertes/horaris/<codi>.pdf`, on el codi és el `route_short_name` (per exemple, [L001.pdf](https://teisa-bus.github.io/teisa-dades-obertes/horaris/L001.pdf)). Quan canviï un horari, l'adreça serà la mateixa i el PDF serà el nou.
+  - L019 Olot - Riudaura i L061 Olot - Sant Privat d'en Bas - Hostalets d'en Bas continuen enllaçant el web de TEISA.
+- Els horaris, els calendaris i els identificadors de la resta de línies no canvien.
+
 ## 2027_v8 (29/12/2026)
 
 - **Vigència**: de l'01/11/2026 al 31/12/2027.
