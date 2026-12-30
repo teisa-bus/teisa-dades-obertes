@@ -72,7 +72,6 @@ stop_lon,stop_lat,stop_name,stop_code,stop_id,location_type
 2.79298,41.96876,Salt - Escola Universitària de la Salut i l'Esport (EUSES 2),P0011,P0011,0
 2.75046,42.20618,Maià de Montcal - Cruïlla N260 (direcció Figueres),P0089,P0089,0
 3.07983,41.858139,Calonge - Supermercat Pijoan,P0452,P0452,0
-2.74274,41.88659,Vilobí d'Onyar - Escola Madrenys (direcció Santa Coloma),P0298,P0298,0
 2.946959,42.258181,Vilafant - Rotonda ctra. Olot (direcció Figueres),P0192,P0192,0
 2.79605,41.93369,Fornells de la Selva - Polígon Riudellots de la Selva (direcció Riudellots),P0455,P0455,0
 2.79676,41.93377,Fornells de la Selva - Polígon Fornells de la Selva (direcció Girona),P0456,P0456,0
@@ -80,7 +79,6 @@ stop_lon,stop_lat,stop_name,stop_code,stop_id,location_type
 2.76905,41.89893,Vilobí d'Onyar - CIM Selva (direcció Riudellots),P0454,P0454,0
 2.9241,42.41963,Cantallops,P0540,P0540,0
 2.82075,42.2209,Cabanelles - Can Vila (direcció Olot),P0096,P0096,0
-2.68405,41.904171,Brunyola - Plaça de Brunyola,P0297,P0297,0
 2.79074,42.10119,Cornellà del Terri - Borgonyà - Xocolates Torres (direcció Girona),P0350,P0350,0
 2.95215,42.25925,Vilafant - av. Maria Torres (direcció Figueres),P0292,P0292,0
 2.94023,42.25089,Vilafant - Ajuntament / Obres Públiques (direcció Figueres),P0293,P0293,0
