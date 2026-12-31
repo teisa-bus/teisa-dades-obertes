@@ -1,6 +1,6 @@
 # Targeta T-€IXBUS de l'Eix Bus
 
-Targeta pròpia de l'Eix Bus, la línia L028 de Girona a Lleida per Vic i Manresa. La font oficial és el web de TEISA: si hi ha cap diferència, preval el web.
+Targeta pròpia de l'Eix Bus, la línia L028 de Girona a Lleida per Vic i Manresa.
 
 Revisió: 31/12/2026
 
