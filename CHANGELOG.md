@@ -2,6 +2,16 @@
 
 Versions de GTFS Teisa i GTFS Flex Teisa, la més nova a dalt. Cada versió es pot descarregar des de les [releases](https://github.com/teisa-bus/teisa-dades-obertes/releases). La versió és el `feed_version` de `feed_info.txt`.
 
+## 2027_v11 (31/12/2026)
+
+- **Vigència**: de l'01/11/2026 al 31/12/2027.
+- **Tarifes en dues versions**: cada GTFS es publica ara amb Fares V1 i amb Fares V2. Els horaris, les línies i les parades són iguals a totes dues.
+  - **Fares V1** (`gtfs-teisa.zip` i `gtfs-flex-teisa.zip`, amb els mateixos enllaços de sempre): el preu del bitllet senzill, a `fare_attributes.txt` i `fare_rules.txt`.
+  - **Fares V2** (`gtfs-teisa-fares-v2.zip` i `gtfs-flex-teisa-fares-v2.zip`, nous): el bitllet senzill, les targetes de TEISA, les del bus urbà d'Olot (TPO) i de Girona, i els títols de l'ATM de l'àrea de Girona. Els fitxers són a la carpeta `fares-v2/`.
+- **Títols de l'ATM a les línies integrades només en part**: a Fares V2 només tenen preu els trajectes amb l'origen i la destinació dins de l'àmbit de l'ATM de l'àrea de Girona.
+- **Preu dels títols de diversos viatges** (T-10, T-50/30, T-10/120…): és el del títol sencer, no el de cada viatge. El nom del títol diu quants viatges o quants dies inclou.
+- **Bus urbà d'Olot** (LA, LB, LC i LD): preu del bitllet senzill de 2027, 1,40 €. Encara no hi ha preus a les línies L1, L2, L5, Groga, Verda, Vermella i SE1.
+
 ## 2027_v10 (30/12/2026)
 
 - **Vigència**: de l'01/11/2026 al 31/12/2027.

@@ -1,0 +1,706 @@
+fare_product_id,fare_product_name,rider_category_id,fare_media_id,amount,currency
+ATM_T1030_1Z,"T-10/30 de l'ATM (10 viatges en 30 dies), 1 zona",,TARGETA_ATM,5.55,EUR
+ATM_T1030_2Z,"T-10/30 de l'ATM (10 viatges en 30 dies), 2 zones",,TARGETA_ATM,10.00,EUR
+ATM_T1030_3Z,"T-10/30 de l'ATM (10 viatges en 30 dies), 3 zones",,TARGETA_ATM,13.30,EUR
+ATM_T1030_4Z,"T-10/30 de l'ATM (10 viatges en 30 dies), 4 zones",,TARGETA_ATM,17.85,EUR
+ATM_T10_1Z,"T-10 de l'ATM (10 viatges), 1 zona",,TARGETA_ATM,6.70,EUR
+ATM_T10_2Z,"T-10 de l'ATM (10 viatges), 2 zones",,TARGETA_ATM,12.80,EUR
+ATM_T10_3Z,"T-10 de l'ATM (10 viatges), 3 zones",,TARGETA_ATM,17.80,EUR
+ATM_T10_4Z,"T-10 de l'ATM (10 viatges), 4 zones",,TARGETA_ATM,21.60,EUR
+ATM_T16_1Z,"T-16 de l'ATM, de 4 a 16 anys (només a la zona de residència)",ATM_T16,TARGETA_ATM,0.00,EUR
+ATM_T5030_1Z,"T-50/30 de l'ATM (50 viatges en 30 dies), 1 zona",,TARGETA_ATM,19.45,EUR
+ATM_T5030_2Z,"T-50/30 de l'ATM (50 viatges en 30 dies), 2 zones",,TARGETA_ATM,30.55,EUR
+ATM_T5030_3Z,"T-50/30 de l'ATM (50 viatges en 30 dies), 3 zones",,TARGETA_ATM,42.80,EUR
+ATM_T5030_4Z,"T-50/30 de l'ATM (50 viatges en 30 dies), 4 zones",,TARGETA_ATM,57.15,EUR
+ATM_T7090FE_1Z,"T-70/90 de l'ATM, família nombrosa o monoparental especial (70 viatges en 90 dies), 1 zona",ATM_FAMILIA_ESPECIAL,TARGETA_ATM,23.35,EUR
+ATM_T7090FE_2Z,"T-70/90 de l'ATM, família nombrosa o monoparental especial (70 viatges en 90 dies), 2 zones",ATM_FAMILIA_ESPECIAL,TARGETA_ATM,44.70,EUR
+ATM_T7090FE_3Z,"T-70/90 de l'ATM, família nombrosa o monoparental especial (70 viatges en 90 dies), 3 zones",ATM_FAMILIA_ESPECIAL,TARGETA_ATM,62.20,EUR
+ATM_T7090FE_4Z,"T-70/90 de l'ATM, família nombrosa o monoparental especial (70 viatges en 90 dies), 4 zones",ATM_FAMILIA_ESPECIAL,TARGETA_ATM,75.50,EUR
+ATM_T7090FG_1Z,"T-70/90 de l'ATM, família nombrosa o monoparental general (70 viatges en 90 dies), 1 zona",ATM_FAMILIA_GENERAL,TARGETA_ATM,37.35,EUR
+ATM_T7090FG_2Z,"T-70/90 de l'ATM, família nombrosa o monoparental general (70 viatges en 90 dies), 2 zones",ATM_FAMILIA_GENERAL,TARGETA_ATM,71.50,EUR
+ATM_T7090FG_3Z,"T-70/90 de l'ATM, família nombrosa o monoparental general (70 viatges en 90 dies), 3 zones",ATM_FAMILIA_GENERAL,TARGETA_ATM,99.50,EUR
+ATM_T7090FG_4Z,"T-70/90 de l'ATM, família nombrosa o monoparental general (70 viatges en 90 dies), 4 zones",ATM_FAMILIA_GENERAL,TARGETA_ATM,120.80,EUR
+ATM_TJOVEFE_TOTES,"T-JOVE de l'ATM, família nombrosa o monoparental especial (90 dies, totes les zones)",ATM_JOVE_FAMILIA_ESPECIAL,TARGETA_ATM,27.25,EUR
+ATM_TJOVEFG_TOTES,"T-JOVE de l'ATM, família nombrosa o monoparental general (90 dies, totes les zones)",ATM_JOVE_FAMILIA_GENERAL,TARGETA_ATM,43.55,EUR
+ATM_TJOVE_TOTES,"T-JOVE de l'ATM (90 dies, totes les zones)",ATM_JOVE,TARGETA_ATM,54.45,EUR
+ATM_TMESAT_TOTES,T-MES de l'ATM per a persones a l'atur (30 dies),ATM_ATUR,TARGETA_ATM,6.70,EUR
+ATM_TMESFE_1Z,"T-MES de l'ATM, família nombrosa o monoparental especial (30 dies), 1 zona",ATM_FAMILIA_ESPECIAL,TARGETA_ATM,13.90,EUR
+ATM_TMESFE_2Z,"T-MES de l'ATM, família nombrosa o monoparental especial (30 dies), 2 zones",ATM_FAMILIA_ESPECIAL,TARGETA_ATM,20.85,EUR
+ATM_TMESFE_3Z,"T-MES de l'ATM, família nombrosa o monoparental especial (30 dies), 3 zones",ATM_FAMILIA_ESPECIAL,TARGETA_ATM,27.80,EUR
+ATM_TMESFE_4Z,"T-MES de l'ATM, família nombrosa o monoparental especial (30 dies), 4 zones",ATM_FAMILIA_ESPECIAL,TARGETA_ATM,36.95,EUR
+ATM_TMESFG_1Z,"T-MES de l'ATM, família nombrosa o monoparental general (30 dies), 1 zona",ATM_FAMILIA_GENERAL,TARGETA_ATM,22.25,EUR
+ATM_TMESFG_2Z,"T-MES de l'ATM, família nombrosa o monoparental general (30 dies), 2 zones",ATM_FAMILIA_GENERAL,TARGETA_ATM,33.35,EUR
+ATM_TMESFG_3Z,"T-MES de l'ATM, família nombrosa o monoparental general (30 dies), 3 zones",ATM_FAMILIA_GENERAL,TARGETA_ATM,44.45,EUR
+ATM_TMESFG_4Z,"T-MES de l'ATM, família nombrosa o monoparental general (30 dies), 4 zones",ATM_FAMILIA_GENERAL,TARGETA_ATM,59.10,EUR
+ATM_TMES_1Z,"T-MES de l'ATM (30 dies), 1 zona",,TARGETA_ATM,27.80,EUR
+ATM_TMES_2Z,"T-MES de l'ATM (30 dies), 2 zones",,TARGETA_ATM,41.70,EUR
+ATM_TMES_3Z,"T-MES de l'ATM (30 dies), 3 zones",,TARGETA_ATM,55.55,EUR
+ATM_TMES_4Z,"T-MES de l'ATM (30 dies), 4 zones",,TARGETA_ATM,73.90,EUR
+BUS18_120_1075,"BUS 18, de 17 a 18 anys (120 viatges)",BUS18,TARGETA_BUS_GIRONA,10.75,EUR
+BUS18_30_0325,"BUS 18, de 17 a 18 anys (30 viatges)",BUS18,TARGETA_BUS_GIRONA,3.25,EUR
+BUS25_120_2275,"BUS 25, de 19 a 25 anys (120 viatges)",BUS25,TARGETA_BUS_GIRONA,22.75,EUR
+BUS25_30_0625,"BUS 25, de 19 a 25 anys (30 viatges)",BUS25,TARGETA_BUS_GIRONA,6.25,EUR
+BUS65_0000,"BUS 65, de 65 a 69 anys amb requisits (40 viatges gratuïts al mes)",BUS65,TARGETA_BUS_GIRONA,0.00,EUR
+BUS70_0000,"BUS 70, a partir de 70 anys (40 viatges gratuïts al mes)",BUS70,TARGETA_BUS_GIRONA,0.00,EUR
+BUSSOCIAL_0000,"BUS SOCIAL, amb requisits (40 viatges gratuïts al mes)",BUSSOCIAL,TARGETA_BUS_GIRONA,0.00,EUR
+DAURADA_0100,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,1.00,EUR
+DAURADA_0140,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,1.40,EUR
+DAURADA_0160,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,1.60,EUR
+DAURADA_0175,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,1.75,EUR
+DAURADA_0185,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,1.85,EUR
+DAURADA_0190,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,1.90,EUR
+DAURADA_0200,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,2.00,EUR
+DAURADA_0205,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,2.05,EUR
+DAURADA_0210,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,2.10,EUR
+DAURADA_0215,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,2.15,EUR
+DAURADA_0220,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,2.20,EUR
+DAURADA_0225,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,2.25,EUR
+DAURADA_0230,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,2.30,EUR
+DAURADA_0235,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,2.35,EUR
+DAURADA_0240,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,2.40,EUR
+DAURADA_0245,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,2.45,EUR
+DAURADA_0250,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,2.50,EUR
+DAURADA_0255,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,2.55,EUR
+DAURADA_0260,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,2.60,EUR
+DAURADA_0265,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,2.65,EUR
+DAURADA_0270,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,2.70,EUR
+DAURADA_0275,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,2.75,EUR
+DAURADA_0280,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,2.80,EUR
+DAURADA_0285,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,2.85,EUR
+DAURADA_0290,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,2.90,EUR
+DAURADA_0295,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,2.95,EUR
+DAURADA_0300,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,3.00,EUR
+DAURADA_0305,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,3.05,EUR
+DAURADA_0310,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,3.10,EUR
+DAURADA_0315,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,3.15,EUR
+DAURADA_0320,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,3.20,EUR
+DAURADA_0325,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,3.25,EUR
+DAURADA_0330,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,3.30,EUR
+DAURADA_0335,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,3.35,EUR
+DAURADA_0340,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,3.40,EUR
+DAURADA_0345,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,3.45,EUR
+DAURADA_0350,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,3.50,EUR
+DAURADA_0355,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,3.55,EUR
+DAURADA_0360,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,3.60,EUR
+DAURADA_0365,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,3.65,EUR
+DAURADA_0370,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,3.70,EUR
+DAURADA_0375,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,3.75,EUR
+DAURADA_0380,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,3.80,EUR
+DAURADA_0385,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,3.85,EUR
+DAURADA_0390,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,3.90,EUR
+DAURADA_0395,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,3.95,EUR
+DAURADA_0400,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,4.00,EUR
+DAURADA_0405,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,4.05,EUR
+DAURADA_0410,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,4.10,EUR
+DAURADA_0415,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,4.15,EUR
+DAURADA_0420,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,4.20,EUR
+DAURADA_0425,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,4.25,EUR
+DAURADA_0430,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,4.30,EUR
+DAURADA_0435,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,4.35,EUR
+DAURADA_0440,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,4.40,EUR
+DAURADA_0445,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,4.45,EUR
+DAURADA_0450,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,4.50,EUR
+DAURADA_0455,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,4.55,EUR
+DAURADA_0460,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,4.60,EUR
+DAURADA_0465,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,4.65,EUR
+DAURADA_0470,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,4.70,EUR
+DAURADA_0475,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,4.75,EUR
+DAURADA_0480,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,4.80,EUR
+DAURADA_0485,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,4.85,EUR
+DAURADA_0490,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,4.90,EUR
+DAURADA_0495,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,4.95,EUR
+DAURADA_0500,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,5.00,EUR
+DAURADA_0505,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,5.05,EUR
+DAURADA_0510,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,5.10,EUR
+DAURADA_0515,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,5.15,EUR
+DAURADA_0520,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,5.20,EUR
+DAURADA_0525,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,5.25,EUR
+DAURADA_0530,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,5.30,EUR
+DAURADA_0535,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,5.35,EUR
+DAURADA_0540,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,5.40,EUR
+DAURADA_0545,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,5.45,EUR
+DAURADA_0550,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,5.50,EUR
+DAURADA_0555,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,5.55,EUR
+DAURADA_0560,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,5.60,EUR
+DAURADA_0565,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,5.65,EUR
+DAURADA_0570,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,5.70,EUR
+DAURADA_0575,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,5.75,EUR
+DAURADA_0580,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,5.80,EUR
+DAURADA_0585,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,5.85,EUR
+DAURADA_0590,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,5.90,EUR
+DAURADA_0595,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,5.95,EUR
+DAURADA_0600,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,6.00,EUR
+DAURADA_0605,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,6.05,EUR
+DAURADA_0620,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,6.20,EUR
+DAURADA_0625,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,6.25,EUR
+DAURADA_0630,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,6.30,EUR
+DAURADA_0635,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,6.35,EUR
+DAURADA_0640,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,6.40,EUR
+DAURADA_0645,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,6.45,EUR
+DAURADA_0650,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,6.50,EUR
+DAURADA_0655,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,6.55,EUR
+DAURADA_0665,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,6.65,EUR
+DAURADA_0670,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,6.70,EUR
+DAURADA_0675,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,6.75,EUR
+DAURADA_0685,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,6.85,EUR
+DAURADA_0700,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,7.00,EUR
+DAURADA_0705,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,7.05,EUR
+DAURADA_0715,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,7.15,EUR
+DAURADA_0720,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,7.20,EUR
+DAURADA_0725,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,7.25,EUR
+DAURADA_0730,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,7.30,EUR
+DAURADA_0735,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,7.35,EUR
+DAURADA_0745,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,7.45,EUR
+DAURADA_0750,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,7.50,EUR
+DAURADA_0755,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,7.55,EUR
+DAURADA_0760,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,7.60,EUR
+DAURADA_0765,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,7.65,EUR
+DAURADA_0770,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,7.70,EUR
+DAURADA_0790,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,7.90,EUR
+DAURADA_0795,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,7.95,EUR
+DAURADA_0800,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,8.00,EUR
+DAURADA_0815,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,8.15,EUR
+DAURADA_0840,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,8.40,EUR
+DAURADA_0850,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,8.50,EUR
+DAURADA_0855,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,8.55,EUR
+DAURADA_0900,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,9.00,EUR
+DAURADA_0910,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,9.10,EUR
+DAURADA_0920,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,9.20,EUR
+DAURADA_0930,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,9.30,EUR
+DAURADA_0945,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,9.45,EUR
+DAURADA_0955,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,9.55,EUR
+DAURADA_0970,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,9.70,EUR
+DAURADA_0985,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,9.85,EUR
+DAURADA_1000,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,10.00,EUR
+DAURADA_1015,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,10.15,EUR
+DAURADA_1025,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,10.25,EUR
+DAURADA_1040,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,10.40,EUR
+DAURADA_1045,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,10.45,EUR
+DAURADA_1050,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,10.50,EUR
+DAURADA_1055,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,10.55,EUR
+DAURADA_1070,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,10.70,EUR
+DAURADA_1090,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,10.90,EUR
+DAURADA_1095,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,10.95,EUR
+DAURADA_1125,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,11.25,EUR
+DAURADA_1140,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,11.40,EUR
+DAURADA_1190,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,11.90,EUR
+DAURADA_1215,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,12.15,EUR
+DAURADA_1235,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,12.35,EUR
+DAURADA_1245,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,12.45,EUR
+DAURADA_1255,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,12.55,EUR
+DAURADA_1260,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,12.60,EUR
+DAURADA_1275,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,12.75,EUR
+DAURADA_1285,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,12.85,EUR
+DAURADA_1300,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,13.00,EUR
+DAURADA_1310,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,13.10,EUR
+DAURADA_1315,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,13.15,EUR
+DAURADA_1340,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,13.40,EUR
+DAURADA_1350,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,13.50,EUR
+DAURADA_1385,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,13.85,EUR
+DAURADA_1395,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,13.95,EUR
+DAURADA_1410,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,14.10,EUR
+DAURADA_1430,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,14.30,EUR
+DAURADA_1435,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,14.35,EUR
+DAURADA_1460,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,14.60,EUR
+DAURADA_1470,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,14.70,EUR
+DAURADA_1480,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,14.80,EUR
+DAURADA_1495,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,14.95,EUR
+DAURADA_1500,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,15.00,EUR
+DAURADA_1505,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,15.05,EUR
+DAURADA_1560,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,15.60,EUR
+DAURADA_1570,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,15.70,EUR
+DAURADA_1575,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,15.75,EUR
+DAURADA_1605,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,16.05,EUR
+DAURADA_1615,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,16.15,EUR
+DAURADA_1625,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,16.25,EUR
+DAURADA_1670,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,16.70,EUR
+DAURADA_1690,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,16.90,EUR
+DAURADA_1725,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,17.25,EUR
+DAURADA_1755,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,17.55,EUR
+DAURADA_1900,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,19.00,EUR
+DAURADA_2210,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,22.10,EUR
+DAURADA_2280,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,22.80,EUR
+SENZILL_0140,Bitllet senzill,,BITLLET,1.40,EUR
+SENZILL_0190,Bitllet senzill,,BITLLET,1.90,EUR
+SENZILL_0200,Bitllet senzill,,BITLLET,2.00,EUR
+SENZILL_0205,Bitllet senzill,,BITLLET,2.05,EUR
+SENZILL_0210,Bitllet senzill,,BITLLET,2.10,EUR
+SENZILL_0215,Bitllet senzill,,BITLLET,2.15,EUR
+SENZILL_0220,Bitllet senzill,,BITLLET,2.20,EUR
+SENZILL_0225,Bitllet senzill,,BITLLET,2.25,EUR
+SENZILL_0230,Bitllet senzill,,BITLLET,2.30,EUR
+SENZILL_0235,Bitllet senzill,,BITLLET,2.35,EUR
+SENZILL_0240,Bitllet senzill,,BITLLET,2.40,EUR
+SENZILL_0245,Bitllet senzill,,BITLLET,2.45,EUR
+SENZILL_0250,Bitllet senzill,,BITLLET,2.50,EUR
+SENZILL_0255,Bitllet senzill,,BITLLET,2.55,EUR
+SENZILL_0260,Bitllet senzill,,BITLLET,2.60,EUR
+SENZILL_0265,Bitllet senzill,,BITLLET,2.65,EUR
+SENZILL_0270,Bitllet senzill,,BITLLET,2.70,EUR
+SENZILL_0275,Bitllet senzill,,BITLLET,2.75,EUR
+SENZILL_0280,Bitllet senzill,,BITLLET,2.80,EUR
+SENZILL_0285,Bitllet senzill,,BITLLET,2.85,EUR
+SENZILL_0290,Bitllet senzill,,BITLLET,2.90,EUR
+SENZILL_0295,Bitllet senzill,,BITLLET,2.95,EUR
+SENZILL_0300,Bitllet senzill,,BITLLET,3.00,EUR
+SENZILL_0305,Bitllet senzill,,BITLLET,3.05,EUR
+SENZILL_0310,Bitllet senzill,,BITLLET,3.10,EUR
+SENZILL_0315,Bitllet senzill,,BITLLET,3.15,EUR
+SENZILL_0320,Bitllet senzill,,BITLLET,3.20,EUR
+SENZILL_0325,Bitllet senzill,,BITLLET,3.25,EUR
+SENZILL_0330,Bitllet senzill,,BITLLET,3.30,EUR
+SENZILL_0335,Bitllet senzill,,BITLLET,3.35,EUR
+SENZILL_0340,Bitllet senzill,,BITLLET,3.40,EUR
+SENZILL_0345,Bitllet senzill,,BITLLET,3.45,EUR
+SENZILL_0350,Bitllet senzill,,BITLLET,3.50,EUR
+SENZILL_0355,Bitllet senzill,,BITLLET,3.55,EUR
+SENZILL_0360,Bitllet senzill,,BITLLET,3.60,EUR
+SENZILL_0365,Bitllet senzill,,BITLLET,3.65,EUR
+SENZILL_0370,Bitllet senzill,,BITLLET,3.70,EUR
+SENZILL_0375,Bitllet senzill,,BITLLET,3.75,EUR
+SENZILL_0380,Bitllet senzill,,BITLLET,3.80,EUR
+SENZILL_0385,Bitllet senzill,,BITLLET,3.85,EUR
+SENZILL_0390,Bitllet senzill,,BITLLET,3.90,EUR
+SENZILL_0395,Bitllet senzill,,BITLLET,3.95,EUR
+SENZILL_0400,Bitllet senzill,,BITLLET,4.00,EUR
+SENZILL_0405,Bitllet senzill,,BITLLET,4.05,EUR
+SENZILL_0410,Bitllet senzill,,BITLLET,4.10,EUR
+SENZILL_0415,Bitllet senzill,,BITLLET,4.15,EUR
+SENZILL_0420,Bitllet senzill,,BITLLET,4.20,EUR
+SENZILL_0425,Bitllet senzill,,BITLLET,4.25,EUR
+SENZILL_0430,Bitllet senzill,,BITLLET,4.30,EUR
+SENZILL_0435,Bitllet senzill,,BITLLET,4.35,EUR
+SENZILL_0440,Bitllet senzill,,BITLLET,4.40,EUR
+SENZILL_0445,Bitllet senzill,,BITLLET,4.45,EUR
+SENZILL_0450,Bitllet senzill,,BITLLET,4.50,EUR
+SENZILL_0455,Bitllet senzill,,BITLLET,4.55,EUR
+SENZILL_0460,Bitllet senzill,,BITLLET,4.60,EUR
+SENZILL_0465,Bitllet senzill,,BITLLET,4.65,EUR
+SENZILL_0470,Bitllet senzill,,BITLLET,4.70,EUR
+SENZILL_0475,Bitllet senzill,,BITLLET,4.75,EUR
+SENZILL_0480,Bitllet senzill,,BITLLET,4.80,EUR
+SENZILL_0485,Bitllet senzill,,BITLLET,4.85,EUR
+SENZILL_0490,Bitllet senzill,,BITLLET,4.90,EUR
+SENZILL_0495,Bitllet senzill,,BITLLET,4.95,EUR
+SENZILL_0500,Bitllet senzill,,BITLLET,5.00,EUR
+SENZILL_0505,Bitllet senzill,,BITLLET,5.05,EUR
+SENZILL_0510,Bitllet senzill,,BITLLET,5.10,EUR
+SENZILL_0515,Bitllet senzill,,BITLLET,5.15,EUR
+SENZILL_0520,Bitllet senzill,,BITLLET,5.20,EUR
+SENZILL_0525,Bitllet senzill,,BITLLET,5.25,EUR
+SENZILL_0530,Bitllet senzill,,BITLLET,5.30,EUR
+SENZILL_0535,Bitllet senzill,,BITLLET,5.35,EUR
+SENZILL_0540,Bitllet senzill,,BITLLET,5.40,EUR
+SENZILL_0545,Bitllet senzill,,BITLLET,5.45,EUR
+SENZILL_0550,Bitllet senzill,,BITLLET,5.50,EUR
+SENZILL_0555,Bitllet senzill,,BITLLET,5.55,EUR
+SENZILL_0560,Bitllet senzill,,BITLLET,5.60,EUR
+SENZILL_0565,Bitllet senzill,,BITLLET,5.65,EUR
+SENZILL_0570,Bitllet senzill,,BITLLET,5.70,EUR
+SENZILL_0575,Bitllet senzill,,BITLLET,5.75,EUR
+SENZILL_0580,Bitllet senzill,,BITLLET,5.80,EUR
+SENZILL_0585,Bitllet senzill,,BITLLET,5.85,EUR
+SENZILL_0590,Bitllet senzill,,BITLLET,5.90,EUR
+SENZILL_0595,Bitllet senzill,,BITLLET,5.95,EUR
+SENZILL_0600,Bitllet senzill,,BITLLET,6.00,EUR
+SENZILL_0605,Bitllet senzill,,BITLLET,6.05,EUR
+SENZILL_0610,Bitllet senzill,,BITLLET,6.10,EUR
+SENZILL_0615,Bitllet senzill,,BITLLET,6.15,EUR
+SENZILL_0620,Bitllet senzill,,BITLLET,6.20,EUR
+SENZILL_0625,Bitllet senzill,,BITLLET,6.25,EUR
+SENZILL_0630,Bitllet senzill,,BITLLET,6.30,EUR
+SENZILL_0635,Bitllet senzill,,BITLLET,6.35,EUR
+SENZILL_0640,Bitllet senzill,,BITLLET,6.40,EUR
+SENZILL_0645,Bitllet senzill,,BITLLET,6.45,EUR
+SENZILL_0650,Bitllet senzill,,BITLLET,6.50,EUR
+SENZILL_0655,Bitllet senzill,,BITLLET,6.55,EUR
+SENZILL_0660,Bitllet senzill,,BITLLET,6.60,EUR
+SENZILL_0665,Bitllet senzill,,BITLLET,6.65,EUR
+SENZILL_0670,Bitllet senzill,,BITLLET,6.70,EUR
+SENZILL_0675,Bitllet senzill,,BITLLET,6.75,EUR
+SENZILL_0680,Bitllet senzill,,BITLLET,6.80,EUR
+SENZILL_0685,Bitllet senzill,,BITLLET,6.85,EUR
+SENZILL_0690,Bitllet senzill,,BITLLET,6.90,EUR
+SENZILL_0695,Bitllet senzill,,BITLLET,6.95,EUR
+SENZILL_0700,Bitllet senzill,,BITLLET,7.00,EUR
+SENZILL_0705,Bitllet senzill,,BITLLET,7.05,EUR
+SENZILL_0710,Bitllet senzill,,BITLLET,7.10,EUR
+SENZILL_0715,Bitllet senzill,,BITLLET,7.15,EUR
+SENZILL_0720,Bitllet senzill,,BITLLET,7.20,EUR
+SENZILL_0725,Bitllet senzill,,BITLLET,7.25,EUR
+SENZILL_0730,Bitllet senzill,,BITLLET,7.30,EUR
+SENZILL_0735,Bitllet senzill,,BITLLET,7.35,EUR
+SENZILL_0740,Bitllet senzill,,BITLLET,7.40,EUR
+SENZILL_0745,Bitllet senzill,,BITLLET,7.45,EUR
+SENZILL_0750,Bitllet senzill,,BITLLET,7.50,EUR
+SENZILL_0755,Bitllet senzill,,BITLLET,7.55,EUR
+SENZILL_0760,Bitllet senzill,,BITLLET,7.60,EUR
+SENZILL_0765,Bitllet senzill,,BITLLET,7.65,EUR
+SENZILL_0770,Bitllet senzill,,BITLLET,7.70,EUR
+SENZILL_0775,Bitllet senzill,,BITLLET,7.75,EUR
+SENZILL_0780,Bitllet senzill,,BITLLET,7.80,EUR
+SENZILL_0785,Bitllet senzill,,BITLLET,7.85,EUR
+SENZILL_0790,Bitllet senzill,,BITLLET,7.90,EUR
+SENZILL_0795,Bitllet senzill,,BITLLET,7.95,EUR
+SENZILL_0800,Bitllet senzill,,BITLLET,8.00,EUR
+SENZILL_0805,Bitllet senzill,,BITLLET,8.05,EUR
+SENZILL_0815,Bitllet senzill,,BITLLET,8.15,EUR
+SENZILL_0820,Bitllet senzill,,BITLLET,8.20,EUR
+SENZILL_0825,Bitllet senzill,,BITLLET,8.25,EUR
+SENZILL_0830,Bitllet senzill,,BITLLET,8.30,EUR
+SENZILL_0835,Bitllet senzill,,BITLLET,8.35,EUR
+SENZILL_0840,Bitllet senzill,,BITLLET,8.40,EUR
+SENZILL_0845,Bitllet senzill,,BITLLET,8.45,EUR
+SENZILL_0850,Bitllet senzill,,BITLLET,8.50,EUR
+SENZILL_0855,Bitllet senzill,,BITLLET,8.55,EUR
+SENZILL_0860,Bitllet senzill,,BITLLET,8.60,EUR
+SENZILL_0865,Bitllet senzill,,BITLLET,8.65,EUR
+SENZILL_0870,Bitllet senzill,,BITLLET,8.70,EUR
+SENZILL_0875,Bitllet senzill,,BITLLET,8.75,EUR
+SENZILL_0885,Bitllet senzill,,BITLLET,8.85,EUR
+SENZILL_0890,Bitllet senzill,,BITLLET,8.90,EUR
+SENZILL_0895,Bitllet senzill,,BITLLET,8.95,EUR
+SENZILL_0900,Bitllet senzill,,BITLLET,9.00,EUR
+SENZILL_0910,Bitllet senzill,,BITLLET,9.10,EUR
+SENZILL_0915,Bitllet senzill,,BITLLET,9.15,EUR
+SENZILL_0930,Bitllet senzill,,BITLLET,9.30,EUR
+SENZILL_0940,Bitllet senzill,,BITLLET,9.40,EUR
+SENZILL_0945,Bitllet senzill,,BITLLET,9.45,EUR
+SENZILL_0950,Bitllet senzill,,BITLLET,9.50,EUR
+SENZILL_0960,Bitllet senzill,,BITLLET,9.60,EUR
+SENZILL_0965,Bitllet senzill,,BITLLET,9.65,EUR
+SENZILL_0970,Bitllet senzill,,BITLLET,9.70,EUR
+SENZILL_0975,Bitllet senzill,,BITLLET,9.75,EUR
+SENZILL_0980,Bitllet senzill,,BITLLET,9.80,EUR
+SENZILL_0990,Bitllet senzill,,BITLLET,9.90,EUR
+SENZILL_1000,Bitllet senzill,,BITLLET,10.00,EUR
+SENZILL_1005,Bitllet senzill,,BITLLET,10.05,EUR
+SENZILL_1015,Bitllet senzill,,BITLLET,10.15,EUR
+SENZILL_1020,Bitllet senzill,,BITLLET,10.20,EUR
+SENZILL_1025,Bitllet senzill,,BITLLET,10.25,EUR
+SENZILL_1045,Bitllet senzill,,BITLLET,10.45,EUR
+SENZILL_1050,Bitllet senzill,,BITLLET,10.50,EUR
+SENZILL_1055,Bitllet senzill,,BITLLET,10.55,EUR
+SENZILL_1060,Bitllet senzill,,BITLLET,10.60,EUR
+SENZILL_1065,Bitllet senzill,,BITLLET,10.65,EUR
+SENZILL_1075,Bitllet senzill,,BITLLET,10.75,EUR
+SENZILL_1085,Bitllet senzill,,BITLLET,10.85,EUR
+SENZILL_1105,Bitllet senzill,,BITLLET,11.05,EUR
+SENZILL_1115,Bitllet senzill,,BITLLET,11.15,EUR
+SENZILL_1120,Bitllet senzill,,BITLLET,11.20,EUR
+SENZILL_1130,Bitllet senzill,,BITLLET,11.30,EUR
+SENZILL_1140,Bitllet senzill,,BITLLET,11.40,EUR
+SENZILL_1160,Bitllet senzill,,BITLLET,11.60,EUR
+SENZILL_1170,Bitllet senzill,,BITLLET,11.70,EUR
+SENZILL_1180,Bitllet senzill,,BITLLET,11.80,EUR
+SENZILL_1185,Bitllet senzill,,BITLLET,11.85,EUR
+SENZILL_1200,Bitllet senzill,,BITLLET,12.00,EUR
+SENZILL_1215,Bitllet senzill,,BITLLET,12.15,EUR
+SENZILL_1220,Bitllet senzill,,BITLLET,12.20,EUR
+SENZILL_1225,Bitllet senzill,,BITLLET,12.25,EUR
+SENZILL_1245,Bitllet senzill,,BITLLET,12.45,EUR
+SENZILL_1255,Bitllet senzill,,BITLLET,12.55,EUR
+SENZILL_1260,Bitllet senzill,,BITLLET,12.60,EUR
+SENZILL_1290,Bitllet senzill,,BITLLET,12.90,EUR
+SENZILL_1310,Bitllet senzill,,BITLLET,13.10,EUR
+SENZILL_1320,Bitllet senzill,,BITLLET,13.20,EUR
+SENZILL_1330,Bitllet senzill,,BITLLET,13.30,EUR
+SENZILL_1335,Bitllet senzill,,BITLLET,13.35,EUR
+SENZILL_1340,Bitllet senzill,,BITLLET,13.40,EUR
+SENZILL_1350,Bitllet senzill,,BITLLET,13.50,EUR
+SENZILL_1355,Bitllet senzill,,BITLLET,13.55,EUR
+SENZILL_1365,Bitllet senzill,,BITLLET,13.65,EUR
+SENZILL_1380,Bitllet senzill,,BITLLET,13.80,EUR
+SENZILL_1395,Bitllet senzill,,BITLLET,13.95,EUR
+SENZILL_1400,Bitllet senzill,,BITLLET,14.00,EUR
+SENZILL_1405,Bitllet senzill,,BITLLET,14.05,EUR
+SENZILL_1420,Bitllet senzill,,BITLLET,14.20,EUR
+SENZILL_1425,Bitllet senzill,,BITLLET,14.25,EUR
+SENZILL_1435,Bitllet senzill,,BITLLET,14.35,EUR
+SENZILL_1445,Bitllet senzill,,BITLLET,14.45,EUR
+SENZILL_1460,Bitllet senzill,,BITLLET,14.60,EUR
+SENZILL_1470,Bitllet senzill,,BITLLET,14.70,EUR
+SENZILL_1480,Bitllet senzill,,BITLLET,14.80,EUR
+SENZILL_1485,Bitllet senzill,,BITLLET,14.85,EUR
+SENZILL_1500,Bitllet senzill,,BITLLET,15.00,EUR
+SENZILL_1520,Bitllet senzill,,BITLLET,15.20,EUR
+SENZILL_1545,Bitllet senzill,,BITLLET,15.45,EUR
+SENZILL_1550,Bitllet senzill,,BITLLET,15.50,EUR
+SENZILL_1565,Bitllet senzill,,BITLLET,15.65,EUR
+SENZILL_1585,Bitllet senzill,,BITLLET,15.85,EUR
+SENZILL_1590,Bitllet senzill,,BITLLET,15.90,EUR
+SENZILL_1600,Bitllet senzill,,BITLLET,16.00,EUR
+SENZILL_1610,Bitllet senzill,,BITLLET,16.10,EUR
+SENZILL_1615,Bitllet senzill,,BITLLET,16.15,EUR
+SENZILL_1630,Bitllet senzill,,BITLLET,16.30,EUR
+SENZILL_1640,Bitllet senzill,,BITLLET,16.40,EUR
+SENZILL_1655,Bitllet senzill,,BITLLET,16.55,EUR
+SENZILL_1660,Bitllet senzill,,BITLLET,16.60,EUR
+SENZILL_1670,Bitllet senzill,,BITLLET,16.70,EUR
+SENZILL_1685,Bitllet senzill,,BITLLET,16.85,EUR
+SENZILL_1690,Bitllet senzill,,BITLLET,16.90,EUR
+SENZILL_1700,Bitllet senzill,,BITLLET,17.00,EUR
+SENZILL_1705,Bitllet senzill,,BITLLET,17.05,EUR
+SENZILL_1740,Bitllet senzill,,BITLLET,17.40,EUR
+SENZILL_1770,Bitllet senzill,,BITLLET,17.70,EUR
+SENZILL_1785,Bitllet senzill,,BITLLET,17.85,EUR
+SENZILL_1795,Bitllet senzill,,BITLLET,17.95,EUR
+SENZILL_1800,Bitllet senzill,,BITLLET,18.00,EUR
+SENZILL_1825,Bitllet senzill,,BITLLET,18.25,EUR
+SENZILL_1845,Bitllet senzill,,BITLLET,18.45,EUR
+SENZILL_1880,Bitllet senzill,,BITLLET,18.80,EUR
+SENZILL_1900,Bitllet senzill,,BITLLET,19.00,EUR
+SENZILL_1905,Bitllet senzill,,BITLLET,19.05,EUR
+SENZILL_1910,Bitllet senzill,,BITLLET,19.10,EUR
+SENZILL_1915,Bitllet senzill,,BITLLET,19.15,EUR
+SENZILL_1940,Bitllet senzill,,BITLLET,19.40,EUR
+SENZILL_1970,Bitllet senzill,,BITLLET,19.70,EUR
+SENZILL_1975,Bitllet senzill,,BITLLET,19.75,EUR
+SENZILL_1990,Bitllet senzill,,BITLLET,19.90,EUR
+SENZILL_2000,Bitllet senzill,,BITLLET,20.00,EUR
+SENZILL_2005,Bitllet senzill,,BITLLET,20.05,EUR
+SENZILL_2020,Bitllet senzill,,BITLLET,20.20,EUR
+SENZILL_2025,Bitllet senzill,,BITLLET,20.25,EUR
+SENZILL_2030,Bitllet senzill,,BITLLET,20.30,EUR
+SENZILL_2100,Bitllet senzill,,BITLLET,21.00,EUR
+SENZILL_2120,Bitllet senzill,,BITLLET,21.20,EUR
+SENZILL_2145,Bitllet senzill,,BITLLET,21.45,EUR
+SENZILL_2160,Bitllet senzill,,BITLLET,21.60,EUR
+SENZILL_2185,Bitllet senzill,,BITLLET,21.85,EUR
+SENZILL_2200,Bitllet senzill,,BITLLET,22.00,EUR
+SENZILL_2260,Bitllet senzill,,BITLLET,22.60,EUR
+SENZILL_2265,Bitllet senzill,,BITLLET,22.65,EUR
+SENZILL_2300,Bitllet senzill,,BITLLET,23.00,EUR
+SENZILL_2330,Bitllet senzill,,BITLLET,23.30,EUR
+SENZILL_2400,Bitllet senzill,,BITLLET,24.00,EUR
+SENZILL_2440,Bitllet senzill,,BITLLET,24.40,EUR
+SENZILL_2470,Bitllet senzill,,BITLLET,24.70,EUR
+SENZILL_2500,Bitllet senzill,,BITLLET,25.00,EUR
+SENZILL_2530,Bitllet senzill,,BITLLET,25.30,EUR
+SENZILL_2565,Bitllet senzill,,BITLLET,25.65,EUR
+SENZILL_2600,Bitllet senzill,,BITLLET,26.00,EUR
+SENZILL_2670,Bitllet senzill,,BITLLET,26.70,EUR
+SENZILL_2700,Bitllet senzill,,BITLLET,27.00,EUR
+SENZILL_2805,Bitllet senzill,,BITLLET,28.05,EUR
+SENZILL_2945,Bitllet senzill,,BITLLET,29.45,EUR
+SENZILL_3040,Bitllet senzill,,BITLLET,30.40,EUR
+T10120_7000,T-10/120 de TEISA (10 viatges en 120 dies),,T10_120,70.00,EUR
+T10120_8000,T-10/120 de TEISA (10 viatges en 120 dies),,T10_120,80.00,EUR
+TPO_ANUALBONIFICAT_3800,Abonament Anual Bonificat del TPO (1 any),TPO_BONIFICADA,TARGETA_TPO,38.00,EUR
+TPO_ANUAL_23500,Abonament Anual del TPO (1 any),,TARGETA_TPO,235.00,EUR
+TPO_BONIFICADA_0023,Targeta Bonificada del TPO (preu per viatge),TPO_BONIFICADA,TARGETA_TPO,0.23,EUR
+TPO_JOVE_0058,"Targeta Jove del TPO, de 8 a 25 anys (preu per viatge)",TPO_JOVE,TARGETA_TPO,0.58,EUR
+TPO_MULTIVIATGE_0094,Targeta Multiviatge del TPO (preu per viatge),,TARGETA_TPO,0.94,EUR
+TVALORUNI_0160,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,1.60,EUR
+TVALORUNI_0175,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,1.75,EUR
+TVALORUNI_0180,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,1.80,EUR
+TVALORUNI_0190,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,1.90,EUR
+TVALORUNI_0205,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,2.05,EUR
+TVALORUNI_0215,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,2.15,EUR
+TVALORUNI_0225,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,2.25,EUR
+TVALORUNI_0230,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,2.30,EUR
+TVALORUNI_0235,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,2.35,EUR
+TVALORUNI_0240,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,2.40,EUR
+TVALORUNI_0250,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,2.50,EUR
+TVALORUNI_0255,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,2.55,EUR
+TVALORUNI_0265,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,2.65,EUR
+TVALORUNI_0270,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,2.70,EUR
+TVALORUNI_0275,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,2.75,EUR
+TVALORUNI_0280,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,2.80,EUR
+TVALORUNI_0290,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,2.90,EUR
+TVALORUNI_0300,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,3.00,EUR
+TVALORUNI_0310,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,3.10,EUR
+TVALORUNI_0325,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,3.25,EUR
+TVALORUNI_0340,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,3.40,EUR
+TVALORUNI_0355,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,3.55,EUR
+TVALORUNI_0365,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,3.65,EUR
+TVALORUNI_0375,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,3.75,EUR
+TVALORUNI_0385,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,3.85,EUR
+TVALORUNI_0400,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,4.00,EUR
+TVALORUNI_0415,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,4.15,EUR
+TVALORUNI_0420,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,4.20,EUR
+TVALORUNI_0425,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,4.25,EUR
+TVALORUNI_0435,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,4.35,EUR
+TVALORUNI_0445,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,4.45,EUR
+TVALORUNI_0450,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,4.50,EUR
+TVALORUNI_0455,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,4.55,EUR
+TVALORUNI_0460,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,4.60,EUR
+TVALORUNI_0465,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,4.65,EUR
+TVALORUNI_0475,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,4.75,EUR
+TVALORUNI_0485,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,4.85,EUR
+TVALORUNI_0505,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,5.05,EUR
+TVALORUNI_0510,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,5.10,EUR
+TVALORUNI_0515,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,5.15,EUR
+TVALORUNI_0520,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,5.20,EUR
+TVALORUNI_0530,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,5.30,EUR
+TVALORUNI_0535,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,5.35,EUR
+TVALORUNI_0540,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,5.40,EUR
+TVALORUNI_0555,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,5.55,EUR
+TVALORUNI_0580,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,5.80,EUR
+TVALORUNI_0595,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,5.95,EUR
+TVALORUNI_0605,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,6.05,EUR
+TVALORUNI_0620,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,6.20,EUR
+TVALORUNI_0630,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,6.30,EUR
+TVALORUNI_0635,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,6.35,EUR
+TVALORUNI_0640,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,6.40,EUR
+TVALORUNI_0650,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,6.50,EUR
+TVALORUNI_0670,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,6.70,EUR
+TVALORUNI_0685,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,6.85,EUR
+TVALORUNI_0690,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,6.90,EUR
+TVALORUNI_0720,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,7.20,EUR
+TVALORUNI_0730,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,7.30,EUR
+TVALORUNI_0740,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,7.40,EUR
+TVALORUNI_0790,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,7.90,EUR
+TVALORUNI_0805,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,8.05,EUR
+TVALORUNI_0845,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,8.45,EUR
+TVALORUNI_0860,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,8.60,EUR
+TVALORUNI_0930,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,9.30,EUR
+TVALORUNI_0935,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,9.35,EUR
+TVALORUNI_0940,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,9.40,EUR
+TVALORUNI_0945,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,9.45,EUR
+TVALORUNI_0960,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,9.60,EUR
+TVALORUNI_0970,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,9.70,EUR
+TVALORUNI_0980,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,9.80,EUR
+TVALORUNI_0990,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,9.90,EUR
+TVALORUNI_0995,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,9.95,EUR
+TVALORUNI_1005,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,10.05,EUR
+TVALORUNI_1015,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,10.15,EUR
+TVALORUNI_1020,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,10.20,EUR
+TVALORUNI_1030,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,10.30,EUR
+TVALORUNI_1050,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,10.50,EUR
+TVALORUNI_1065,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,10.65,EUR
+TVALORUNI_1075,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,10.75,EUR
+TVALORUNI_1095,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,10.95,EUR
+TVALORUNI_1115,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,11.15,EUR
+TVALORUNI_1120,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,11.20,EUR
+TVALORUNI_1125,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,11.25,EUR
+TVALORUNI_1130,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,11.30,EUR
+TVALORUNI_1135,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,11.35,EUR
+TVALORUNI_1150,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,11.50,EUR
+TVALORUNI_1155,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,11.55,EUR
+TVALORUNI_1170,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,11.70,EUR
+TVALORUNI_1220,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,12.20,EUR
+TVALORUNI_1225,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,12.25,EUR
+TVALORUNI_1255,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,12.55,EUR
+TVALORUNI_1260,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,12.60,EUR
+TVALORUNI_1275,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,12.75,EUR
+TVALORUNI_1290,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,12.90,EUR
+TVALORUNI_1300,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,13.00,EUR
+TVALORUNI_1325,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,13.25,EUR
+TVALORUNI_1335,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,13.35,EUR
+TVALORUNI_1350,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,13.50,EUR
+TVALORUNI_1375,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,13.75,EUR
+TVALORUNI_1390,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,13.90,EUR
+TVALORUNI_1400,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,14.00,EUR
+TVALORUNI_1460,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,14.60,EUR
+TVALORUNI_1485,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,14.85,EUR
+TVALORUNI_1500,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,15.00,EUR
+TVALORUNI_1530,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,15.30,EUR
+TVALORUNI_1600,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,16.00,EUR
+TVALORUNI_1615,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,16.15,EUR
+TVALOR_0160,Targeta Valor (preu per viatge),,TARGETA_VALOR,1.60,EUR
+TVALOR_0175,Targeta Valor (preu per viatge),,TARGETA_VALOR,1.75,EUR
+TVALOR_0180,Targeta Valor (preu per viatge),,TARGETA_VALOR,1.80,EUR
+TVALOR_0190,Targeta Valor (preu per viatge),,TARGETA_VALOR,1.90,EUR
+TVALOR_0205,Targeta Valor (preu per viatge),,TARGETA_VALOR,2.05,EUR
+TVALOR_0215,Targeta Valor (preu per viatge),,TARGETA_VALOR,2.15,EUR
+TVALOR_0225,Targeta Valor (preu per viatge),,TARGETA_VALOR,2.25,EUR
+TVALOR_0230,Targeta Valor (preu per viatge),,TARGETA_VALOR,2.30,EUR
+TVALOR_0235,Targeta Valor (preu per viatge),,TARGETA_VALOR,2.35,EUR
+TVALOR_0240,Targeta Valor (preu per viatge),,TARGETA_VALOR,2.40,EUR
+TVALOR_0250,Targeta Valor (preu per viatge),,TARGETA_VALOR,2.50,EUR
+TVALOR_0255,Targeta Valor (preu per viatge),,TARGETA_VALOR,2.55,EUR
+TVALOR_0265,Targeta Valor (preu per viatge),,TARGETA_VALOR,2.65,EUR
+TVALOR_0270,Targeta Valor (preu per viatge),,TARGETA_VALOR,2.70,EUR
+TVALOR_0275,Targeta Valor (preu per viatge),,TARGETA_VALOR,2.75,EUR
+TVALOR_0280,Targeta Valor (preu per viatge),,TARGETA_VALOR,2.80,EUR
+TVALOR_0290,Targeta Valor (preu per viatge),,TARGETA_VALOR,2.90,EUR
+TVALOR_0300,Targeta Valor (preu per viatge),,TARGETA_VALOR,3.00,EUR
+TVALOR_0310,Targeta Valor (preu per viatge),,TARGETA_VALOR,3.10,EUR
+TVALOR_0325,Targeta Valor (preu per viatge),,TARGETA_VALOR,3.25,EUR
+TVALOR_0340,Targeta Valor (preu per viatge),,TARGETA_VALOR,3.40,EUR
+TVALOR_0355,Targeta Valor (preu per viatge),,TARGETA_VALOR,3.55,EUR
+TVALOR_0365,Targeta Valor (preu per viatge),,TARGETA_VALOR,3.65,EUR
+TVALOR_0375,Targeta Valor (preu per viatge),,TARGETA_VALOR,3.75,EUR
+TVALOR_0385,Targeta Valor (preu per viatge),,TARGETA_VALOR,3.85,EUR
+TVALOR_0400,Targeta Valor (preu per viatge),,TARGETA_VALOR,4.00,EUR
+TVALOR_0415,Targeta Valor (preu per viatge),,TARGETA_VALOR,4.15,EUR
+TVALOR_0420,Targeta Valor (preu per viatge),,TARGETA_VALOR,4.20,EUR
+TVALOR_0425,Targeta Valor (preu per viatge),,TARGETA_VALOR,4.25,EUR
+TVALOR_0435,Targeta Valor (preu per viatge),,TARGETA_VALOR,4.35,EUR
+TVALOR_0445,Targeta Valor (preu per viatge),,TARGETA_VALOR,4.45,EUR
+TVALOR_0450,Targeta Valor (preu per viatge),,TARGETA_VALOR,4.50,EUR
+TVALOR_0455,Targeta Valor (preu per viatge),,TARGETA_VALOR,4.55,EUR
+TVALOR_0460,Targeta Valor (preu per viatge),,TARGETA_VALOR,4.60,EUR
+TVALOR_0465,Targeta Valor (preu per viatge),,TARGETA_VALOR,4.65,EUR
+TVALOR_0475,Targeta Valor (preu per viatge),,TARGETA_VALOR,4.75,EUR
+TVALOR_0485,Targeta Valor (preu per viatge),,TARGETA_VALOR,4.85,EUR
+TVALOR_0505,Targeta Valor (preu per viatge),,TARGETA_VALOR,5.05,EUR
+TVALOR_0510,Targeta Valor (preu per viatge),,TARGETA_VALOR,5.10,EUR
+TVALOR_0515,Targeta Valor (preu per viatge),,TARGETA_VALOR,5.15,EUR
+TVALOR_0520,Targeta Valor (preu per viatge),,TARGETA_VALOR,5.20,EUR
+TVALOR_0530,Targeta Valor (preu per viatge),,TARGETA_VALOR,5.30,EUR
+TVALOR_0540,Targeta Valor (preu per viatge),,TARGETA_VALOR,5.40,EUR
+TVALOR_0555,Targeta Valor (preu per viatge),,TARGETA_VALOR,5.55,EUR
+TVALOR_0565,Targeta Valor (preu per viatge),,TARGETA_VALOR,5.65,EUR
+TVALOR_0580,Targeta Valor (preu per viatge),,TARGETA_VALOR,5.80,EUR
+TVALOR_0595,Targeta Valor (preu per viatge),,TARGETA_VALOR,5.95,EUR
+TVALOR_0605,Targeta Valor (preu per viatge),,TARGETA_VALOR,6.05,EUR
+TVALOR_0620,Targeta Valor (preu per viatge),,TARGETA_VALOR,6.20,EUR
+TVALOR_0630,Targeta Valor (preu per viatge),,TARGETA_VALOR,6.30,EUR
+TVALOR_0635,Targeta Valor (preu per viatge),,TARGETA_VALOR,6.35,EUR
+TVALOR_0640,Targeta Valor (preu per viatge),,TARGETA_VALOR,6.40,EUR
+TVALOR_0650,Targeta Valor (preu per viatge),,TARGETA_VALOR,6.50,EUR
+TVALOR_0670,Targeta Valor (preu per viatge),,TARGETA_VALOR,6.70,EUR
+TVALOR_0685,Targeta Valor (preu per viatge),,TARGETA_VALOR,6.85,EUR
+TVALOR_0690,Targeta Valor (preu per viatge),,TARGETA_VALOR,6.90,EUR
+TVALOR_0720,Targeta Valor (preu per viatge),,TARGETA_VALOR,7.20,EUR
+TVALOR_0730,Targeta Valor (preu per viatge),,TARGETA_VALOR,7.30,EUR
+TVALOR_0790,Targeta Valor (preu per viatge),,TARGETA_VALOR,7.90,EUR
+TVALOR_0815,Targeta Valor (preu per viatge),,TARGETA_VALOR,8.15,EUR
+TVALOR_0835,Targeta Valor (preu per viatge),,TARGETA_VALOR,8.35,EUR
+TVALOR_0860,Targeta Valor (preu per viatge),,TARGETA_VALOR,8.60,EUR
+TVALOR_0910,Targeta Valor (preu per viatge),,TARGETA_VALOR,9.10,EUR
+TVALOR_0930,Targeta Valor (preu per viatge),,TARGETA_VALOR,9.30,EUR
+TVALOR_0935,Targeta Valor (preu per viatge),,TARGETA_VALOR,9.35,EUR
+TVALOR_0945,Targeta Valor (preu per viatge),,TARGETA_VALOR,9.45,EUR
+TVALOR_0955,Targeta Valor (preu per viatge),,TARGETA_VALOR,9.55,EUR
+TVALOR_0995,Targeta Valor (preu per viatge),,TARGETA_VALOR,9.95,EUR
+TVALOR_1005,Targeta Valor (preu per viatge),,TARGETA_VALOR,10.05,EUR
+TVALOR_1050,Targeta Valor (preu per viatge),,TARGETA_VALOR,10.50,EUR
+TVALOR_1065,Targeta Valor (preu per viatge),,TARGETA_VALOR,10.65,EUR
+TVALOR_1085,Targeta Valor (preu per viatge),,TARGETA_VALOR,10.85,EUR
+TVALOR_1105,Targeta Valor (preu per viatge),,TARGETA_VALOR,11.05,EUR
+TVALOR_1115,Targeta Valor (preu per viatge),,TARGETA_VALOR,11.15,EUR
+TVALOR_1125,Targeta Valor (preu per viatge),,TARGETA_VALOR,11.25,EUR
+TVALOR_1135,Targeta Valor (preu per viatge),,TARGETA_VALOR,11.35,EUR
+TVALOR_1150,Targeta Valor (preu per viatge),,TARGETA_VALOR,11.50,EUR
+TVALOR_1170,Targeta Valor (preu per viatge),,TARGETA_VALOR,11.70,EUR
+TVALOR_1235,Targeta Valor (preu per viatge),,TARGETA_VALOR,12.35,EUR
+TVALOR_1240,Targeta Valor (preu per viatge),,TARGETA_VALOR,12.40,EUR
+TVALOR_1260,Targeta Valor (preu per viatge),,TARGETA_VALOR,12.60,EUR
+TVALOR_1280,Targeta Valor (preu per viatge),,TARGETA_VALOR,12.80,EUR
+TVALOR_1290,Targeta Valor (preu per viatge),,TARGETA_VALOR,12.90,EUR
+TVALOR_1295,Targeta Valor (preu per viatge),,TARGETA_VALOR,12.95,EUR
+TVALOR_1300,Targeta Valor (preu per viatge),,TARGETA_VALOR,13.00,EUR
+TVALOR_1315,Targeta Valor (preu per viatge),,TARGETA_VALOR,13.15,EUR
+TVALOR_1330,Targeta Valor (preu per viatge),,TARGETA_VALOR,13.30,EUR
+TVALOR_1335,Targeta Valor (preu per viatge),,TARGETA_VALOR,13.35,EUR
+TVALOR_1350,Targeta Valor (preu per viatge),,TARGETA_VALOR,13.50,EUR
+TVALOR_1375,Targeta Valor (preu per viatge),,TARGETA_VALOR,13.75,EUR
+TVALOR_1390,Targeta Valor (preu per viatge),,TARGETA_VALOR,13.90,EUR
+TVALOR_1400,Targeta Valor (preu per viatge),,TARGETA_VALOR,14.00,EUR
+TVALOR_1420,Targeta Valor (preu per viatge),,TARGETA_VALOR,14.20,EUR
+TVALOR_1425,Targeta Valor (preu per viatge),,TARGETA_VALOR,14.25,EUR
+TVALOR_1460,Targeta Valor (preu per viatge),,TARGETA_VALOR,14.60,EUR
+TVALOR_1465,Targeta Valor (preu per viatge),,TARGETA_VALOR,14.65,EUR
+TVALOR_1470,Targeta Valor (preu per viatge),,TARGETA_VALOR,14.70,EUR
+TVALOR_1485,Targeta Valor (preu per viatge),,TARGETA_VALOR,14.85,EUR
+TVALOR_1500,Targeta Valor (preu per viatge),,TARGETA_VALOR,15.00,EUR
+TVALOR_1530,Targeta Valor (preu per viatge),,TARGETA_VALOR,15.30,EUR
+TVALOR_1555,Targeta Valor (preu per viatge),,TARGETA_VALOR,15.55,EUR
+TVALOR_1600,Targeta Valor (preu per viatge),,TARGETA_VALOR,16.00,EUR
+TVALOR_1615,Targeta Valor (preu per viatge),,TARGETA_VALOR,16.15,EUR
+TVALOR_1620,Targeta Valor (preu per viatge),,TARGETA_VALOR,16.20,EUR
+TVALOR_1685,Targeta Valor (preu per viatge),,TARGETA_VALOR,16.85,EUR
+TVALOR_1750,Targeta Valor (preu per viatge),,TARGETA_VALOR,17.50,EUR

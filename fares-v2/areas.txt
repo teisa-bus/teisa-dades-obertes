@@ -1,0 +1,410 @@
+area_id,area_name
+ATM_Z01,ATM zona 1 (Gironès)
+ATM_Z01_BESCANO,ATM zona 1 (Gironès): Bescanó
+ATM_Z01_BESCANO_ESTANYOL,ATM zona 1 (Gironès): Bescanó - Estanyol
+ATM_Z01_FORNELLS_DE_LA_SELVA,ATM zona 1 (Gironès): Fornells de la Selva
+ATM_Z01_LLAMBILLES,ATM zona 1 (Gironès): Llambilles
+ATM_Z01_SANT_JULIA_DE_RAMIS,ATM zona 1 (Gironès): Sant Julià de Ramis
+ATM_Z02,ATM zona 2 (Selva Interior)
+ATM_Z02_AMER,ATM zona 2 (Selva Interior): Amer
+ATM_Z02_ANGLES,ATM zona 2 (Selva Interior): Anglès
+ATM_Z02_CASSA_DE_LA_SELVA,ATM zona 2 (Selva Interior): Cassà de la Selva
+ATM_Z02_LLAGOSTERA,ATM zona 2 (Selva Interior): Llagostera
+ATM_Z02_MACANET_DE_LA_SELVA,ATM zona 2 (Selva Interior): Maçanet de la Selva
+ATM_Z02_RIUDELLOTS_DE_LA_SELVA,ATM zona 2 (Selva Interior): Riudellots de la Selva
+ATM_Z02_SANTA_COLOMA_DE_FARNERS,ATM zona 2 (Selva Interior): Santa Coloma de Farners
+ATM_Z02_VIDRERES,ATM zona 2 (Selva Interior): Vidreres
+ATM_Z02_VILOBI_D_ONYAR,ATM zona 2 (Selva Interior): Vilobí d'Onyar
+ATM_Z03,ATM zona 3 (Pla de l'Estany)
+ATM_Z03_CRESPIA,ATM zona 3 (Pla de l'Estany): Crespià
+ATM_Z03_MIERES,ATM zona 3 (Pla de l'Estany): Mieres
+ATM_Z03_PALOL_DE_REVARDIT,ATM zona 3 (Pla de l'Estany): Palol de Revardit
+ATM_Z03_VILADEMULS,ATM zona 3 (Pla de l'Estany): Vilademuls
+ATM_Z04,ATM zona 4 (Garrotxa)
+ATM_Z04_LA_VALL_DE_BIANYA,ATM zona 4 (Garrotxa): La Vall de Bianya
+ATM_Z04_LES_PLANES_D_HOSTOLES,ATM zona 4 (Garrotxa): Les Planes d'Hostoles
+ATM_Z04_RIUDAURA,ATM zona 4 (Garrotxa): Riudaura
+ATM_Z04_SANTA_PAU,ATM zona 4 (Garrotxa): Santa Pau
+ATM_Z06,ATM zona 6 (Costa Brava Centre)
+ATM_Z06_PALAFRUGELL,ATM zona 6 (Costa Brava Centre): Palafrugell
+ATM_Z06_SANTA_CRISTINA_D_ARO,ATM zona 6 (Costa Brava Centre): Santa Cristina d'Aro
+ATM_Z07,ATM zona 7 (Montseny-Guilleries)
+ATM_Z07_ARBUCIES,ATM zona 7 (Montseny-Guilleries): Arbúcies
+ATM_Z07_MASSANES,ATM zona 7 (Montseny-Guilleries): Massanes
+ATM_Z07_SANT_HILARI_SACALM,ATM zona 7 (Montseny-Guilleries): Sant Hilari Sacalm
+ATM_Z08_LLORET_DE_MAR,ATM zona 8 (Selva Marítima): Lloret de Mar
+ATM_Z10,ATM zona 10 (Alt Empordà Interior)
+ATM_Z10_BASCARA,ATM zona 10 (Alt Empordà Interior): Bàscara
+ATM_Z10_CABANELLES,ATM zona 10 (Alt Empordà Interior): Cabanelles
+ATM_Z11,ATM zona 11 (Ripollès)
+ATM_Z11_SANT_JOAN_DE_LES_ABADESSES,ATM zona 11 (Ripollès): Sant Joan de les Abadesses
+ATM_Z11_VALLFOGONA_DE_RIPOLLES,ATM zona 11 (Ripollès): Vallfogona de Ripollès
+TEISA_Z001,Zona de tarifes Z001 de TEISA
+TEISA_Z002,Zona de tarifes Z002 de TEISA
+TEISA_Z003,Zona de tarifes Z003 de TEISA
+TEISA_Z004,Zona de tarifes Z004 de TEISA
+TEISA_Z005,Zona de tarifes Z005 de TEISA
+TEISA_Z006,Zona de tarifes Z006 de TEISA
+TEISA_Z007,Zona de tarifes Z007 de TEISA
+TEISA_Z008,Zona de tarifes Z008 de TEISA
+TEISA_Z009,Zona de tarifes Z009 de TEISA
+TEISA_Z010,Zona de tarifes Z010 de TEISA
+TEISA_Z011,Zona de tarifes Z011 de TEISA
+TEISA_Z012,Zona de tarifes Z012 de TEISA
+TEISA_Z013,Zona de tarifes Z013 de TEISA
+TEISA_Z014,Zona de tarifes Z014 de TEISA
+TEISA_Z015,Zona de tarifes Z015 de TEISA
+TEISA_Z016,Zona de tarifes Z016 de TEISA
+TEISA_Z017,Zona de tarifes Z017 de TEISA
+TEISA_Z018,Zona de tarifes Z018 de TEISA
+TEISA_Z019,Zona de tarifes Z019 de TEISA
+TEISA_Z020,Zona de tarifes Z020 de TEISA
+TEISA_Z021,Zona de tarifes Z021 de TEISA
+TEISA_Z022,Zona de tarifes Z022 de TEISA
+TEISA_Z023,Zona de tarifes Z023 de TEISA
+TEISA_Z024,Zona de tarifes Z024 de TEISA
+TEISA_Z025,Zona de tarifes Z025 de TEISA
+TEISA_Z026,Zona de tarifes Z026 de TEISA
+TEISA_Z027,Zona de tarifes Z027 de TEISA
+TEISA_Z028,Zona de tarifes Z028 de TEISA
+TEISA_Z029,Zona de tarifes Z029 de TEISA
+TEISA_Z030,Zona de tarifes Z030 de TEISA
+TEISA_Z031,Zona de tarifes Z031 de TEISA
+TEISA_Z032,Zona de tarifes Z032 de TEISA
+TEISA_Z033,Zona de tarifes Z033 de TEISA
+TEISA_Z034,Zona de tarifes Z034 de TEISA
+TEISA_Z035,Zona de tarifes Z035 de TEISA
+TEISA_Z036,Zona de tarifes Z036 de TEISA
+TEISA_Z037,Zona de tarifes Z037 de TEISA
+TEISA_Z038,Zona de tarifes Z038 de TEISA
+TEISA_Z039,Zona de tarifes Z039 de TEISA
+TEISA_Z040,Zona de tarifes Z040 de TEISA
+TEISA_Z041,Zona de tarifes Z041 de TEISA
+TEISA_Z042,Zona de tarifes Z042 de TEISA
+TEISA_Z043,Zona de tarifes Z043 de TEISA
+TEISA_Z044,Zona de tarifes Z044 de TEISA
+TEISA_Z045,Zona de tarifes Z045 de TEISA
+TEISA_Z046,Zona de tarifes Z046 de TEISA
+TEISA_Z047,Zona de tarifes Z047 de TEISA
+TEISA_Z048,Zona de tarifes Z048 de TEISA
+TEISA_Z049,Zona de tarifes Z049 de TEISA
+TEISA_Z050,Zona de tarifes Z050 de TEISA
+TEISA_Z051,Zona de tarifes Z051 de TEISA
+TEISA_Z052,Zona de tarifes Z052 de TEISA
+TEISA_Z053,Zona de tarifes Z053 de TEISA
+TEISA_Z054,Zona de tarifes Z054 de TEISA
+TEISA_Z055,Zona de tarifes Z055 de TEISA
+TEISA_Z056,Zona de tarifes Z056 de TEISA
+TEISA_Z057,Zona de tarifes Z057 de TEISA
+TEISA_Z058,Zona de tarifes Z058 de TEISA
+TEISA_Z059,Zona de tarifes Z059 de TEISA
+TEISA_Z060,Zona de tarifes Z060 de TEISA
+TEISA_Z061,Zona de tarifes Z061 de TEISA
+TEISA_Z062,Zona de tarifes Z062 de TEISA
+TEISA_Z063,Zona de tarifes Z063 de TEISA
+TEISA_Z064,Zona de tarifes Z064 de TEISA
+TEISA_Z065,Zona de tarifes Z065 de TEISA
+TEISA_Z066,Zona de tarifes Z066 de TEISA
+TEISA_Z067,Zona de tarifes Z067 de TEISA
+TEISA_Z068,Zona de tarifes Z068 de TEISA
+TEISA_Z069,Zona de tarifes Z069 de TEISA
+TEISA_Z070,Zona de tarifes Z070 de TEISA
+TEISA_Z071,Zona de tarifes Z071 de TEISA
+TEISA_Z072,Zona de tarifes Z072 de TEISA
+TEISA_Z073,Zona de tarifes Z073 de TEISA
+TEISA_Z074,Zona de tarifes Z074 de TEISA
+TEISA_Z075,Zona de tarifes Z075 de TEISA
+TEISA_Z076,Zona de tarifes Z076 de TEISA
+TEISA_Z077,Zona de tarifes Z077 de TEISA
+TEISA_Z078,Zona de tarifes Z078 de TEISA
+TEISA_Z079,Zona de tarifes Z079 de TEISA
+TEISA_Z080,Zona de tarifes Z080 de TEISA
+TEISA_Z081,Zona de tarifes Z081 de TEISA
+TEISA_Z082,Zona de tarifes Z082 de TEISA
+TEISA_Z083,Zona de tarifes Z083 de TEISA
+TEISA_Z084,Zona de tarifes Z084 de TEISA
+TEISA_Z085,Zona de tarifes Z085 de TEISA
+TEISA_Z086,Zona de tarifes Z086 de TEISA
+TEISA_Z087,Zona de tarifes Z087 de TEISA
+TEISA_Z088,Zona de tarifes Z088 de TEISA
+TEISA_Z089,Zona de tarifes Z089 de TEISA
+TEISA_Z090,Zona de tarifes Z090 de TEISA
+TEISA_Z091,Zona de tarifes Z091 de TEISA
+TEISA_Z092,Zona de tarifes Z092 de TEISA
+TEISA_Z093,Zona de tarifes Z093 de TEISA
+TEISA_Z094,Zona de tarifes Z094 de TEISA
+TEISA_Z095,Zona de tarifes Z095 de TEISA
+TEISA_Z096,Zona de tarifes Z096 de TEISA
+TEISA_Z097,Zona de tarifes Z097 de TEISA
+TEISA_Z098,Zona de tarifes Z098 de TEISA
+TEISA_Z099,Zona de tarifes Z099 de TEISA
+TEISA_Z100,Zona de tarifes Z100 de TEISA
+TEISA_Z101,Zona de tarifes Z101 de TEISA
+TEISA_Z102,Zona de tarifes Z102 de TEISA
+TEISA_Z103,Zona de tarifes Z103 de TEISA
+TEISA_Z104,Zona de tarifes Z104 de TEISA
+TEISA_Z105,Zona de tarifes Z105 de TEISA
+TEISA_Z106,Zona de tarifes Z106 de TEISA
+TEISA_Z107,Zona de tarifes Z107 de TEISA
+TEISA_Z108,Zona de tarifes Z108 de TEISA
+TEISA_Z109,Zona de tarifes Z109 de TEISA
+TEISA_Z110,Zona de tarifes Z110 de TEISA
+TEISA_Z111,Zona de tarifes Z111 de TEISA
+TEISA_Z112,Zona de tarifes Z112 de TEISA
+TEISA_Z113,Zona de tarifes Z113 de TEISA
+TEISA_Z114,Zona de tarifes Z114 de TEISA
+TEISA_Z115,Zona de tarifes Z115 de TEISA
+TEISA_Z116,Zona de tarifes Z116 de TEISA
+TEISA_Z117,Zona de tarifes Z117 de TEISA
+TEISA_Z118,Zona de tarifes Z118 de TEISA
+TEISA_Z119,Zona de tarifes Z119 de TEISA
+TEISA_Z120,Zona de tarifes Z120 de TEISA
+TEISA_Z121,Zona de tarifes Z121 de TEISA
+TEISA_Z122,Zona de tarifes Z122 de TEISA
+TEISA_Z123,Zona de tarifes Z123 de TEISA
+TEISA_Z124,Zona de tarifes Z124 de TEISA
+TEISA_Z125,Zona de tarifes Z125 de TEISA
+TEISA_Z126,Zona de tarifes Z126 de TEISA
+TEISA_Z127,Zona de tarifes Z127 de TEISA
+TEISA_Z128,Zona de tarifes Z128 de TEISA
+TEISA_Z129,Zona de tarifes Z129 de TEISA
+TEISA_Z130,Zona de tarifes Z130 de TEISA
+TEISA_Z131,Zona de tarifes Z131 de TEISA
+TEISA_Z132,Zona de tarifes Z132 de TEISA
+TEISA_Z133,Zona de tarifes Z133 de TEISA
+TEISA_Z134,Zona de tarifes Z134 de TEISA
+TEISA_Z135,Zona de tarifes Z135 de TEISA
+TEISA_Z136,Zona de tarifes Z136 de TEISA
+TEISA_Z137,Zona de tarifes Z137 de TEISA
+TEISA_Z138,Zona de tarifes Z138 de TEISA
+TEISA_Z139,Zona de tarifes Z139 de TEISA
+TEISA_Z140,Zona de tarifes Z140 de TEISA
+TEISA_Z141,Zona de tarifes Z141 de TEISA
+TEISA_Z142,Zona de tarifes Z142 de TEISA
+TEISA_Z143,Zona de tarifes Z143 de TEISA
+TEISA_Z144,Zona de tarifes Z144 de TEISA
+TEISA_Z145,Zona de tarifes Z145 de TEISA
+TEISA_Z146,Zona de tarifes Z146 de TEISA
+TEISA_Z147,Zona de tarifes Z147 de TEISA
+TEISA_Z148,Zona de tarifes Z148 de TEISA
+TEISA_Z149,Zona de tarifes Z149 de TEISA
+TEISA_Z150,Zona de tarifes Z150 de TEISA
+TEISA_Z151,Zona de tarifes Z151 de TEISA
+TEISA_Z152,Zona de tarifes Z152 de TEISA
+TEISA_Z153,Zona de tarifes Z153 de TEISA
+TEISA_Z154,Zona de tarifes Z154 de TEISA
+TEISA_Z155,Zona de tarifes Z155 de TEISA
+TEISA_Z156,Zona de tarifes Z156 de TEISA
+TEISA_Z157,Zona de tarifes Z157 de TEISA
+TEISA_Z158,Zona de tarifes Z158 de TEISA
+TEISA_Z159,Zona de tarifes Z159 de TEISA
+TEISA_Z160,Zona de tarifes Z160 de TEISA
+TEISA_Z161,Zona de tarifes Z161 de TEISA
+TEISA_Z162,Zona de tarifes Z162 de TEISA
+TEISA_Z163,Zona de tarifes Z163 de TEISA
+TEISA_Z164,Zona de tarifes Z164 de TEISA
+TEISA_Z165,Zona de tarifes Z165 de TEISA
+TEISA_Z166,Zona de tarifes Z166 de TEISA
+TEISA_Z167,Zona de tarifes Z167 de TEISA
+TEISA_Z168,Zona de tarifes Z168 de TEISA
+TEISA_Z169,Zona de tarifes Z169 de TEISA
+TEISA_Z170,Zona de tarifes Z170 de TEISA
+TEISA_Z171,Zona de tarifes Z171 de TEISA
+TEISA_Z172,Zona de tarifes Z172 de TEISA
+TEISA_Z173,Zona de tarifes Z173 de TEISA
+TEISA_Z174,Zona de tarifes Z174 de TEISA
+TEISA_Z175,Zona de tarifes Z175 de TEISA
+TEISA_Z176,Zona de tarifes Z176 de TEISA
+TEISA_Z177,Zona de tarifes Z177 de TEISA
+TEISA_Z178,Zona de tarifes Z178 de TEISA
+TEISA_Z179,Zona de tarifes Z179 de TEISA
+TEISA_Z180,Zona de tarifes Z180 de TEISA
+TEISA_Z181,Zona de tarifes Z181 de TEISA
+TEISA_Z182,Zona de tarifes Z182 de TEISA
+TEISA_Z183,Zona de tarifes Z183 de TEISA
+TEISA_Z184,Zona de tarifes Z184 de TEISA
+TEISA_Z185,Zona de tarifes Z185 de TEISA
+TEISA_Z186,Zona de tarifes Z186 de TEISA
+TEISA_Z187,Zona de tarifes Z187 de TEISA
+TEISA_Z188,Zona de tarifes Z188 de TEISA
+TEISA_Z189,Zona de tarifes Z189 de TEISA
+TEISA_Z190,Zona de tarifes Z190 de TEISA
+TEISA_Z191,Zona de tarifes Z191 de TEISA
+TEISA_Z192,Zona de tarifes Z192 de TEISA
+TEISA_Z193,Zona de tarifes Z193 de TEISA
+TEISA_Z194,Zona de tarifes Z194 de TEISA
+TEISA_Z195,Zona de tarifes Z195 de TEISA
+TEISA_Z196,Zona de tarifes Z196 de TEISA
+TEISA_Z197,Zona de tarifes Z197 de TEISA
+TEISA_Z198,Zona de tarifes Z198 de TEISA
+TEISA_Z199,Zona de tarifes Z199 de TEISA
+TEISA_Z200,Zona de tarifes Z200 de TEISA
+TEISA_Z201,Zona de tarifes Z201 de TEISA
+TEISA_Z202,Zona de tarifes Z202 de TEISA
+TEISA_Z203,Zona de tarifes Z203 de TEISA
+TEISA_Z204,Zona de tarifes Z204 de TEISA
+TEISA_Z205,Zona de tarifes Z205 de TEISA
+TEISA_Z206,Zona de tarifes Z206 de TEISA
+TEISA_Z207,Zona de tarifes Z207 de TEISA
+TEISA_Z208,Zona de tarifes Z208 de TEISA
+TEISA_Z209,Zona de tarifes Z209 de TEISA
+TEISA_Z210,Zona de tarifes Z210 de TEISA
+TEISA_Z211,Zona de tarifes Z211 de TEISA
+TEISA_Z212,Zona de tarifes Z212 de TEISA
+TEISA_Z213,Zona de tarifes Z213 de TEISA
+TEISA_Z214,Zona de tarifes Z214 de TEISA
+TEISA_Z215,Zona de tarifes Z215 de TEISA
+TEISA_Z216,Zona de tarifes Z216 de TEISA
+TEISA_Z217,Zona de tarifes Z217 de TEISA
+TEISA_Z218,Zona de tarifes Z218 de TEISA
+TEISA_Z219,Zona de tarifes Z219 de TEISA
+TEISA_Z220,Zona de tarifes Z220 de TEISA
+TEISA_Z221,Zona de tarifes Z221 de TEISA
+TEISA_Z222,Zona de tarifes Z222 de TEISA
+TEISA_Z223,Zona de tarifes Z223 de TEISA
+TEISA_Z224,Zona de tarifes Z224 de TEISA
+TEISA_Z225,Zona de tarifes Z225 de TEISA
+TEISA_Z226,Zona de tarifes Z226 de TEISA
+TEISA_Z227,Zona de tarifes Z227 de TEISA
+TEISA_Z228,Zona de tarifes Z228 de TEISA
+TEISA_Z229,Zona de tarifes Z229 de TEISA
+TEISA_Z230,Zona de tarifes Z230 de TEISA
+TEISA_Z231,Zona de tarifes Z231 de TEISA
+TEISA_Z232,Zona de tarifes Z232 de TEISA
+TEISA_Z233,Zona de tarifes Z233 de TEISA
+TEISA_Z234,Zona de tarifes Z234 de TEISA
+TEISA_Z235,Zona de tarifes Z235 de TEISA
+TEISA_Z236,Zona de tarifes Z236 de TEISA
+TEISA_Z237,Zona de tarifes Z237 de TEISA
+TEISA_Z238,Zona de tarifes Z238 de TEISA
+TEISA_Z239,Zona de tarifes Z239 de TEISA
+TEISA_Z240,Zona de tarifes Z240 de TEISA
+TEISA_Z241,Zona de tarifes Z241 de TEISA
+TEISA_Z242,Zona de tarifes Z242 de TEISA
+TEISA_Z243,Zona de tarifes Z243 de TEISA
+TEISA_Z244,Zona de tarifes Z244 de TEISA
+TEISA_Z245,Zona de tarifes Z245 de TEISA
+TEISA_Z246,Zona de tarifes Z246 de TEISA
+TEISA_Z247,Zona de tarifes Z247 de TEISA
+TEISA_Z248,Zona de tarifes Z248 de TEISA
+TEISA_Z249,Zona de tarifes Z249 de TEISA
+TEISA_Z250,Zona de tarifes Z250 de TEISA
+TEISA_Z251,Zona de tarifes Z251 de TEISA
+TEISA_Z252,Zona de tarifes Z252 de TEISA
+TEISA_Z253,Zona de tarifes Z253 de TEISA
+TEISA_Z254,Zona de tarifes Z254 de TEISA
+TEISA_Z255,Zona de tarifes Z255 de TEISA
+TEISA_Z256,Zona de tarifes Z256 de TEISA
+TEISA_Z257,Zona de tarifes Z257 de TEISA
+TEISA_Z258,Zona de tarifes Z258 de TEISA
+TEISA_Z259,Zona de tarifes Z259 de TEISA
+TEISA_Z260,Zona de tarifes Z260 de TEISA
+TEISA_Z261,Zona de tarifes Z261 de TEISA
+TEISA_Z262,Zona de tarifes Z262 de TEISA
+TEISA_Z263,Zona de tarifes Z263 de TEISA
+TEISA_Z264,Zona de tarifes Z264 de TEISA
+TEISA_Z265,Zona de tarifes Z265 de TEISA
+TEISA_Z266,Zona de tarifes Z266 de TEISA
+TEISA_Z267,Zona de tarifes Z267 de TEISA
+TEISA_Z268,Zona de tarifes Z268 de TEISA
+TEISA_Z269,Zona de tarifes Z269 de TEISA
+TEISA_Z270,Zona de tarifes Z270 de TEISA
+TEISA_Z271,Zona de tarifes Z271 de TEISA
+TEISA_Z272,Zona de tarifes Z272 de TEISA
+TEISA_Z273,Zona de tarifes Z273 de TEISA
+TEISA_Z274,Zona de tarifes Z274 de TEISA
+TEISA_Z275,Zona de tarifes Z275 de TEISA
+TEISA_Z276,Zona de tarifes Z276 de TEISA
+TEISA_Z277,Zona de tarifes Z277 de TEISA
+TEISA_Z278,Zona de tarifes Z278 de TEISA
+TEISA_Z279,Zona de tarifes Z279 de TEISA
+TEISA_Z280,Zona de tarifes Z280 de TEISA
+TEISA_Z281,Zona de tarifes Z281 de TEISA
+TEISA_Z282,Zona de tarifes Z282 de TEISA
+TEISA_Z283,Zona de tarifes Z283 de TEISA
+TEISA_Z284,Zona de tarifes Z284 de TEISA
+TEISA_Z285,Zona de tarifes Z285 de TEISA
+TEISA_Z286,Zona de tarifes Z286 de TEISA
+TEISA_Z287,Zona de tarifes Z287 de TEISA
+TEISA_Z288,Zona de tarifes Z288 de TEISA
+TEISA_Z289,Zona de tarifes Z289 de TEISA
+TEISA_Z290,Zona de tarifes Z290 de TEISA
+TEISA_Z291,Zona de tarifes Z291 de TEISA
+TEISA_Z292,Zona de tarifes Z292 de TEISA
+TEISA_Z293,Zona de tarifes Z293 de TEISA
+TEISA_Z294,Zona de tarifes Z294 de TEISA
+TEISA_Z295,Zona de tarifes Z295 de TEISA
+TEISA_Z296,Zona de tarifes Z296 de TEISA
+TEISA_Z297,Zona de tarifes Z297 de TEISA
+TEISA_Z298,Zona de tarifes Z298 de TEISA
+TEISA_Z299,Zona de tarifes Z299 de TEISA
+TEISA_Z300,Zona de tarifes Z300 de TEISA
+TEISA_Z301,Zona de tarifes Z301 de TEISA
+TEISA_Z302,Zona de tarifes Z302 de TEISA
+TEISA_Z303,Zona de tarifes Z303 de TEISA
+TEISA_Z304,Zona de tarifes Z304 de TEISA
+TEISA_Z305,Zona de tarifes Z305 de TEISA
+TEISA_Z306,Zona de tarifes Z306 de TEISA
+TEISA_Z307,Zona de tarifes Z307 de TEISA
+TEISA_Z308,Zona de tarifes Z308 de TEISA
+TEISA_Z309,Zona de tarifes Z309 de TEISA
+TEISA_Z310,Zona de tarifes Z310 de TEISA
+TEISA_Z311,Zona de tarifes Z311 de TEISA
+TEISA_Z312,Zona de tarifes Z312 de TEISA
+TEISA_Z313,Zona de tarifes Z313 de TEISA
+TEISA_Z314,Zona de tarifes Z314 de TEISA
+TEISA_Z315,Zona de tarifes Z315 de TEISA
+TEISA_Z316,Zona de tarifes Z316 de TEISA
+TEISA_Z317,Zona de tarifes Z317 de TEISA
+TEISA_Z318,Zona de tarifes Z318 de TEISA
+TEISA_Z319,Zona de tarifes Z319 de TEISA
+TEISA_Z320,Zona de tarifes Z320 de TEISA
+TEISA_Z321,Zona de tarifes Z321 de TEISA
+TEISA_Z322,Zona de tarifes Z322 de TEISA
+TEISA_Z323,Zona de tarifes Z323 de TEISA
+TEISA_Z324,Zona de tarifes Z324 de TEISA
+TEISA_Z325,Zona de tarifes Z325 de TEISA
+TEISA_Z326,Zona de tarifes Z326 de TEISA
+TEISA_Z327,Zona de tarifes Z327 de TEISA
+TEISA_Z328,Zona de tarifes Z328 de TEISA
+TEISA_Z329,Zona de tarifes Z329 de TEISA
+TEISA_Z330,Zona de tarifes Z330 de TEISA
+TEISA_Z331,Zona de tarifes Z331 de TEISA
+TEISA_Z332,Zona de tarifes Z332 de TEISA
+TEISA_Z333,Zona de tarifes Z333 de TEISA
+TEISA_Z334,Zona de tarifes Z334 de TEISA
+TEISA_Z335,Zona de tarifes Z335 de TEISA
+TEISA_Z336,Zona de tarifes Z336 de TEISA
+TEISA_Z337,Zona de tarifes Z337 de TEISA
+TEISA_Z338,Zona de tarifes Z338 de TEISA
+TEISA_Z339,Zona de tarifes Z339 de TEISA
+TEISA_Z340,Zona de tarifes Z340 de TEISA
+TEISA_Z341,Zona de tarifes Z341 de TEISA
+TEISA_Z342,Zona de tarifes Z342 de TEISA
+TEISA_Z343,Zona de tarifes Z343 de TEISA
+TEISA_Z344,Zona de tarifes Z344 de TEISA
+TEISA_Z345,Zona de tarifes Z345 de TEISA
+TEISA_Z346,Zona de tarifes Z346 de TEISA
+TEISA_Z347,Zona de tarifes Z347 de TEISA
+XARXA_AVE,Totes les parades: Línia AVE
+XARXA_GI1,Totes les parades: Línia GI1
+XARXA_GI2,Totes les parades: Línia GI2
+XARXA_GI3,Totes les parades: Línia GI3
+XARXA_GIRONA_URBA,Totes les parades: Bus urbà de Girona (línies de TEISA)
+XARXA_GX1,Totes les parades: Línia GX1
+XARXA_GX2,Totes les parades: Línia GX2
+XARXA_L019,Totes les parades: Línia L019
+XARXA_L026,Totes les parades: Línia L026
+XARXA_L052,Totes les parades: Línia L052
+XARXA_L053,Totes les parades: Línia L053
+XARXA_L074,Totes les parades: Línia L074
+XARXA_L080,Totes les parades: Línia L080
+XARXA_L122,Totes les parades: Línia L122
+XARXA_L123,Totes les parades: Línia L123
+XARXA_PE4,Totes les parades: Línia PE4
+XARXA_RP1,Totes les parades: Línia RP1
+XARXA_RP3,Totes les parades: Línia RP3
+XARXA_RP5,Totes les parades: Línia RP5
+XARXA_TPO,Totes les parades: Bus urbà d'Olot (TPO)
+XARXA_VL1,Totes les parades: Línia VL1
+XARXA_VL2,Totes les parades: Línia VL2
