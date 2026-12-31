@@ -17,7 +17,7 @@ El preu del **bitllet senzill** de les línies interurbanes no és aquí: consta
 
 - Els preus canvien normalment l'1 de gener. Cal revisar els documents cada any i quan TEISA publiqui un avís de tarifes.
 - En canviar un document, actualitzeu-ne la data de revisió, també en aquesta taula.
-- L'assistent de WhatsApp de TEISA llegeix aquests fitxers. No en canvieu el nom, ni els títols dels apartats, ni les columnes de la taula de preus de l'ATM i de les taules de zones.
+- L'assistent de WhatsApp de TEISA i el programa que genera les tarifes Fares V2 del GTFS llegeixen aquests fitxers. No en canvieu el nom, ni els títols dels apartats, ni les columnes de la taula de preus de l'ATM i de les taules de zones.
 
 ## Llicència
 

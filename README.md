@@ -6,14 +6,18 @@ Horaris programats de les línies de TEISA en format [GTFS](https://gtfs.org), i
 
 Els enllaços següents apunten sempre a la darrera versió:
 
-| Fitxer | Enllaç |
-| --- | --- |
-| GTFS Teisa | <https://github.com/teisa-bus/teisa-dades-obertes/releases/latest/download/gtfs-teisa.zip> |
-| GTFS Flex Teisa | <https://github.com/teisa-bus/teisa-dades-obertes/releases/latest/download/gtfs-flex-teisa.zip> |
+| Fitxer | Tarifes | Enllaç |
+| --- | --- | --- |
+| GTFS Teisa | Fares V1 | <https://github.com/teisa-bus/teisa-dades-obertes/releases/latest/download/gtfs-teisa.zip> |
+| GTFS Flex Teisa | Fares V1 | <https://github.com/teisa-bus/teisa-dades-obertes/releases/latest/download/gtfs-flex-teisa.zip> |
+| GTFS Teisa (Fares V2) | Fares V2 | <https://github.com/teisa-bus/teisa-dades-obertes/releases/latest/download/gtfs-teisa-fares-v2.zip> |
+| GTFS Flex Teisa (Fares V2) | Fares V2 | <https://github.com/teisa-bus/teisa-dades-obertes/releases/latest/download/gtfs-flex-teisa-fares-v2.zip> |
 
 - **GTFS Teisa** és el GTFS estàndard. A les expedicions de transport a demanda que funcionen amb una finestra horària, hi consta una hora fixa.
 - **GTFS Flex Teisa** conté les mateixes dades, però aquestes expedicions porten la finestra horària de [GTFS-Flex](https://gtfs.org/community/extensions/flex/) (`start_pickup_drop_off_window` i `end_pickup_drop_off_window`).
-- Totes dues inclouen les regles de reserva del transport a demanda (`booking_rules.txt`).
+- **Fares V1** només porta el preu del bitllet senzill. És el format que llegeixen més aplicacions.
+- **[Fares V2](https://gtfs.org/community/extensions/fares-v2/)** hi afegeix les targetes de TEISA, les del bus urbà d'Olot i de Girona, i els títols de l'ATM de l'àrea de Girona. A les línies integrades només en part, els títols de l'ATM només tenen preu als trajectes de dins de l'àmbit. L'import dels títols de diversos viatges és el del títol sencer. Els transbords gratuïts de l'ATM no hi consten.
+- Totes inclouen les regles de reserva del transport a demanda (`booking_rules.txt`).
 - Cada versió és una [release](https://github.com/teisa-bus/teisa-dades-obertes/releases). La seva etiqueta és el `feed_version` de `feed_info.txt`. Les versions anteriors es poden descarregar des de la llista de releases.
 - Els canvis de cada versió són al [CHANGELOG.md](CHANGELOG.md).
 - Per rebre un avís quan es publiqui una versió nova, feu *Watch → Custom → Releases* en aquest repositori.
@@ -44,6 +48,7 @@ L'horari vigent de cada línia té una adreça fixa, amb el codi de la línia (`
 | --- | --- |
 | [gtfs/](gtfs/) | Fitxers `.txt` de la darrera versió de GTFS Teisa |
 | [gtfs-flex/](gtfs-flex/) | Fitxers `.txt` de la darrera versió de GTFS Flex Teisa |
+| [fares-v2/](fares-v2/) | Fitxers `.txt` de tarifes de les versions Fares V2. Substitueixen `fare_attributes.txt` i `fare_rules.txt`; la resta de fitxers són els mateixos |
 | [horaris/](horaris/) | PDF d'horaris publicats al web, amb el nom de les línies ([README](horaris/README.md)) |
 | [avisos/](avisos/) | Avisos vigents publicats al web i `alertes.json`, la font del feed GTFS-Realtime ([README](avisos/README.md)) |
 | [tarifes/](tarifes/) | Targetes, abonaments i títols de l'ATM que valen als busos de TEISA, amb preus i condicions ([README](tarifes/README.md)) |
@@ -55,7 +60,7 @@ L'horari vigent de cada línia té una adreça fixa, amb el codi de la línia (`
 
 - El GTFS descriu el servei programat. No inclou les incidències en temps real ni totes les afectacions puntuals, que es publiquen com a avisos.
 - La font oficial dels horaris, dels avisos i dels documents és el web de TEISA. Si hi ha cap diferència, preval el web.
-- Els preus del bitllet senzill són al GTFS. Les targetes i els abonaments són a [tarifes/](tarifes/); els de l'ATM i els de TMG són d'aquestes entitats, i la font oficial és el seu web.
+- Els preus del bitllet senzill són al GTFS. Les targetes i els abonaments són a [tarifes/](tarifes/), amb les condicions, i a les versions Fares V2 del GTFS; els de l'ATM i els de TMG són d'aquestes entitats, i la font oficial és el seu web.
 
 ## Llicència
 
