@@ -35,6 +35,11 @@ Revisió: 31/12/2026
   - Hostalric – Sant Hilari – Vic
   - Olot – Vic per Bracons
   - Girona – Sant Celoni, només si es puja o es baixa a Sant Celoni
+- També val a les línies següents, als trajectes que surten de l'àmbit de l'ATM de l'àrea de Girona, com Ripoll – Puigcerdà:
+  - Camprodon – Molló – Prats de Molló (L025)
+  - Girona – Olot – Ripoll – Puigcerdà – Llívia (L032)
+  - Figueres – Sant Llorenç de Cerdans (L073)
+  - Figueres – La Jonquera – El Voló (L076)
 - Avís de TEISA: <https://www.teisa-bus.com/ca/actualitat/novetatstvalor/1/1481>
 
 ## Targeta Valor Universitària
