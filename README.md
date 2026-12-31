@@ -1,6 +1,6 @@
 # Dades obertes de TEISA
 
-Horaris programats de les línies de TEISA en format [GTFS](https://gtfs.org), i els PDF d'horaris, els avisos i els documents públics que es publiquen al [web de TEISA](https://www.teisa-bus.com).
+Horaris programats de les línies de TEISA en format [GTFS](https://gtfs.org), i els PDF d'horaris, els avisos, les tarifes i els documents públics que es publiquen al [web de TEISA](https://www.teisa-bus.com).
 
 ## Descàrrega del GTFS
 
@@ -46,6 +46,7 @@ L'horari vigent de cada línia té una adreça fixa, amb el codi de la línia (`
 | [gtfs-flex/](gtfs-flex/) | Fitxers `.txt` de la darrera versió de GTFS Flex Teisa |
 | [horaris/](horaris/) | PDF d'horaris publicats al web, amb el nom de les línies ([README](horaris/README.md)) |
 | [avisos/](avisos/) | Avisos vigents publicats al web i `alertes.json`, la font del feed GTFS-Realtime ([README](avisos/README.md)) |
+| [tarifes/](tarifes/) | Targetes, abonaments i títols de l'ATM que valen als busos de TEISA, amb preus i condicions ([README](tarifes/README.md)) |
 | [documents/](documents/) | Carta de serveis, polítiques, informació per als usuaris i certificats ([README](documents/README.md)) |
 | [CHANGELOG.md](CHANGELOG.md) | Canvis de cada versió del GTFS, la més nova a dalt |
 | [LICENSE](LICENSE) | Text de la llicència CC BY 4.0 |
@@ -54,10 +55,11 @@ L'horari vigent de cada línia té una adreça fixa, amb el codi de la línia (`
 
 - El GTFS descriu el servei programat. No inclou les incidències en temps real ni totes les afectacions puntuals, que es publiquen com a avisos.
 - La font oficial dels horaris, dels avisos i dels documents és el web de TEISA. Si hi ha cap diferència, preval el web.
+- Els preus del bitllet senzill són al GTFS. Les targetes i els abonaments són a [tarifes/](tarifes/); els de l'ATM i els de TMG són d'aquestes entitats, i la font oficial és el seu web.
 
 ## Llicència
 
-- **GTFS, horaris i avisos**: llicència [Creative Commons Reconeixement 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.ca), que trobareu a [LICENSE](LICENSE). Es poden reutilitzar i modificar, també amb finalitats comercials, sempre que se'n citi la font.
+- **GTFS, horaris, avisos i tarifes**: llicència [Creative Commons Reconeixement 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.ca), que trobareu a [LICENSE](LICENSE). Es poden reutilitzar i modificar, també amb finalitats comercials, sempre que se'n citi la font.
 - **Carpeta [documents/](documents/)**: llicència [Creative Commons Reconeixement-SenseObraDerivada 4.0 Internacional (CC BY-ND 4.0)](https://creativecommons.org/licenses/by-nd/4.0/deed.ca), que trobareu a [documents/LICENSE](documents/LICENSE). Es poden copiar i redistribuir sense modificar-los i citant la font. Els certificats d'aquesta carpeta en queden fora: els emeten tercers i en conserven els drets.
 
 Per citar la font:
