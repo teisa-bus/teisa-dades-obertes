@@ -221,6 +221,7 @@ DAURADA_1900,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",J
 DAURADA_2210,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,22.10,EUR
 DAURADA_2280,"Targeta Daurada, jubilats a partir de 60 anys (preu per viatge)",JUBILATS_60,TARGETA_DAURADA,22.80,EUR
 SENZILL_0140,Bitllet senzill,,BITLLET,1.40,EUR
+SENZILL_0180,Bitllet senzill,,BITLLET,1.80,EUR
 SENZILL_0190,Bitllet senzill,,BITLLET,1.90,EUR
 SENZILL_0200,Bitllet senzill,,BITLLET,2.00,EUR
 SENZILL_0205,Bitllet senzill,,BITLLET,2.05,EUR
@@ -512,12 +513,15 @@ TPO_ANUAL_23500,Abonament Anual del TPO (1 any),,TARGETA_TPO,235.00,EUR
 TPO_BONIFICADA_0023,Targeta Bonificada del TPO (preu per viatge),TPO_BONIFICADA,TARGETA_TPO,0.23,EUR
 TPO_JOVE_0058,"Targeta Jove del TPO, de 8 a 25 anys (preu per viatge)",TPO_JOVE,TARGETA_TPO,0.58,EUR
 TPO_MULTIVIATGE_0094,Targeta Multiviatge del TPO (preu per viatge),,TARGETA_TPO,0.94,EUR
+TVALORUNI_0140,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,1.40,EUR
+TVALORUNI_0150,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,1.50,EUR
 TVALORUNI_0160,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,1.60,EUR
 TVALORUNI_0175,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,1.75,EUR
 TVALORUNI_0180,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,1.80,EUR
 TVALORUNI_0190,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,1.90,EUR
 TVALORUNI_0205,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,2.05,EUR
 TVALORUNI_0215,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,2.15,EUR
+TVALORUNI_0220,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,2.20,EUR
 TVALORUNI_0225,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,2.25,EUR
 TVALORUNI_0230,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,2.30,EUR
 TVALORUNI_0235,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,2.35,EUR
@@ -529,12 +533,18 @@ TVALORUNI_0270,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARG
 TVALORUNI_0275,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,2.75,EUR
 TVALORUNI_0280,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,2.80,EUR
 TVALORUNI_0290,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,2.90,EUR
+TVALORUNI_0295,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,2.95,EUR
 TVALORUNI_0300,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,3.00,EUR
+TVALORUNI_0305,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,3.05,EUR
 TVALORUNI_0310,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,3.10,EUR
+TVALORUNI_0315,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,3.15,EUR
+TVALORUNI_0320,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,3.20,EUR
 TVALORUNI_0325,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,3.25,EUR
 TVALORUNI_0340,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,3.40,EUR
+TVALORUNI_0350,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,3.50,EUR
 TVALORUNI_0355,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,3.55,EUR
 TVALORUNI_0365,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,3.65,EUR
+TVALORUNI_0370,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,3.70,EUR
 TVALORUNI_0375,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,3.75,EUR
 TVALORUNI_0385,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,3.85,EUR
 TVALORUNI_0400,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,4.00,EUR
@@ -549,32 +559,43 @@ TVALORUNI_0460,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARG
 TVALORUNI_0465,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,4.65,EUR
 TVALORUNI_0475,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,4.75,EUR
 TVALORUNI_0485,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,4.85,EUR
+TVALORUNI_0490,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,4.90,EUR
 TVALORUNI_0505,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,5.05,EUR
 TVALORUNI_0510,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,5.10,EUR
 TVALORUNI_0515,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,5.15,EUR
 TVALORUNI_0520,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,5.20,EUR
+TVALORUNI_0525,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,5.25,EUR
 TVALORUNI_0530,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,5.30,EUR
 TVALORUNI_0535,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,5.35,EUR
 TVALORUNI_0540,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,5.40,EUR
 TVALORUNI_0555,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,5.55,EUR
+TVALORUNI_0560,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,5.60,EUR
 TVALORUNI_0580,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,5.80,EUR
 TVALORUNI_0595,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,5.95,EUR
+TVALORUNI_0600,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,6.00,EUR
 TVALORUNI_0605,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,6.05,EUR
 TVALORUNI_0620,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,6.20,EUR
 TVALORUNI_0630,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,6.30,EUR
 TVALORUNI_0635,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,6.35,EUR
 TVALORUNI_0640,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,6.40,EUR
 TVALORUNI_0650,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,6.50,EUR
+TVALORUNI_0655,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,6.55,EUR
+TVALORUNI_0665,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,6.65,EUR
 TVALORUNI_0670,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,6.70,EUR
 TVALORUNI_0685,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,6.85,EUR
 TVALORUNI_0690,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,6.90,EUR
 TVALORUNI_0720,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,7.20,EUR
 TVALORUNI_0730,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,7.30,EUR
 TVALORUNI_0740,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,7.40,EUR
+TVALORUNI_0745,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,7.45,EUR
+TVALORUNI_0755,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,7.55,EUR
+TVALORUNI_0770,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,7.70,EUR
 TVALORUNI_0790,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,7.90,EUR
 TVALORUNI_0805,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,8.05,EUR
+TVALORUNI_0840,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,8.40,EUR
 TVALORUNI_0845,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,8.45,EUR
 TVALORUNI_0860,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,8.60,EUR
+TVALORUNI_0910,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,9.10,EUR
 TVALORUNI_0930,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,9.30,EUR
 TVALORUNI_0935,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,9.35,EUR
 TVALORUNI_0940,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,9.40,EUR
@@ -582,6 +603,7 @@ TVALORUNI_0945,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARG
 TVALORUNI_0960,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,9.60,EUR
 TVALORUNI_0970,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,9.70,EUR
 TVALORUNI_0980,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,9.80,EUR
+TVALORUNI_0985,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,9.85,EUR
 TVALORUNI_0990,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,9.90,EUR
 TVALORUNI_0995,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,9.95,EUR
 TVALORUNI_1005,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,10.05,EUR
@@ -590,6 +612,7 @@ TVALORUNI_1020,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARG
 TVALORUNI_1030,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,10.30,EUR
 TVALORUNI_1050,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,10.50,EUR
 TVALORUNI_1065,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,10.65,EUR
+TVALORUNI_1070,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,10.70,EUR
 TVALORUNI_1075,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,10.75,EUR
 TVALORUNI_1095,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,10.95,EUR
 TVALORUNI_1115,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,11.15,EUR
@@ -597,9 +620,11 @@ TVALORUNI_1120,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARG
 TVALORUNI_1125,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,11.25,EUR
 TVALORUNI_1130,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,11.30,EUR
 TVALORUNI_1135,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,11.35,EUR
+TVALORUNI_1140,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,11.40,EUR
 TVALORUNI_1150,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,11.50,EUR
 TVALORUNI_1155,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,11.55,EUR
 TVALORUNI_1170,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,11.70,EUR
+TVALORUNI_1190,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,11.90,EUR
 TVALORUNI_1220,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,12.20,EUR
 TVALORUNI_1225,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,12.25,EUR
 TVALORUNI_1255,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,12.55,EUR
@@ -616,9 +641,14 @@ TVALORUNI_1400,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARG
 TVALORUNI_1460,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,14.60,EUR
 TVALORUNI_1485,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,14.85,EUR
 TVALORUNI_1500,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,15.00,EUR
+TVALORUNI_1505,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,15.05,EUR
 TVALORUNI_1530,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,15.30,EUR
+TVALORUNI_1575,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,15.75,EUR
 TVALORUNI_1600,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,16.00,EUR
 TVALORUNI_1615,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,16.15,EUR
+TVALORUNI_1900,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,19.00,EUR
+TVALORUNI_2210,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,22.10,EUR
+TVALORUNI_2280,Targeta Valor Universitària (preu per viatge),UNIVERSITARIS,TARGETA_VALOR_UNI,22.80,EUR
 TVALOR_0140,Targeta Valor (preu per viatge),,TARGETA_VALOR,1.40,EUR
 TVALOR_0150,Targeta Valor (preu per viatge),,TARGETA_VALOR,1.50,EUR
 TVALOR_0160,Targeta Valor (preu per viatge),,TARGETA_VALOR,1.60,EUR
@@ -627,6 +657,7 @@ TVALOR_0180,Targeta Valor (preu per viatge),,TARGETA_VALOR,1.80,EUR
 TVALOR_0190,Targeta Valor (preu per viatge),,TARGETA_VALOR,1.90,EUR
 TVALOR_0205,Targeta Valor (preu per viatge),,TARGETA_VALOR,2.05,EUR
 TVALOR_0215,Targeta Valor (preu per viatge),,TARGETA_VALOR,2.15,EUR
+TVALOR_0220,Targeta Valor (preu per viatge),,TARGETA_VALOR,2.20,EUR
 TVALOR_0225,Targeta Valor (preu per viatge),,TARGETA_VALOR,2.25,EUR
 TVALOR_0230,Targeta Valor (preu per viatge),,TARGETA_VALOR,2.30,EUR
 TVALOR_0235,Targeta Valor (preu per viatge),,TARGETA_VALOR,2.35,EUR
