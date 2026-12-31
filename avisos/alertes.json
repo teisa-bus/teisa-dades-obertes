@@ -118,6 +118,20 @@
    "titol": "Barcelona: parada del c. Tarragona, 129 anul·lada el 31 de desembre",
    "text": "El dijous 31 de desembre, pels actes de Cap d'Any a Barcelona, s'anul·la la parada del c. Tarragona, 129. Les expedicions Olot - Barcelona de les 15:30 (per Amer), 16:30 i 18:30 (per Bracons) acaben al c. Aragó, 271. Les expedicions Barcelona - Olot de les 19:15 (per Banyoles), 19:45 (per Amer) i 20:45 (per Bracons) surten de la Gran Via, 658, a les 19:30, 20:00 i 21:00.",
    "nota": "Línies: les que paren al c. Tarragona, 129 (P0631) segons el GTFS; «per Bracons» és la L046. Període: tot el dia 31 de desembre."
+  },
+  {
+   "id": "1510",
+   "avis": 1510,
+   "url": "https://www.teisa-bus.com/ca/actualitat/afectacionsl3cavalcadadereisdesantaeugeniaicangibertdelpla/1/1510",
+   "periodes": [{"inici": "2027-01-03T18:15:00+01:00", "final": "2027-01-03T19:30:00+01:00"}],
+   "causa": "DEMONSTRATION",
+   "efecte": "DETOUR",
+   "afecta": [
+    {"route_id": "L3"}
+   ],
+   "titol": "L3: canvi de recorregut per la Cavalcada de Reis de Santa Eugènia i Can Gibert del Pla",
+   "text": "El diumenge 3 de gener, de 18:15 a 19:30, per la Cavalcada de Reis de Santa Eugènia i Can Gibert del Pla, l'L3 modifica el recorregut només en sentit Salt. Hi pot haver retards. El mapa del desviament és al PDF de l'avís.",
+   "nota": "Causa: s'ha fet servir DEMONSTRATION, com per a les curses. L'afectació és només en sentit Salt, però s'indica tota la línia perquè l'avís no detalla les parades."
   }
  ]
 }

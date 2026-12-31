@@ -5,8 +5,8 @@ Avisos vigents publicats a l'apartat [Actualitat](https://www.teisa-bus.com/ca/a
 - **Nom**: `AAAA-MM-DD - Núm. - Títol`. La data és la que mostra el web; el número és el de l'avís al web.
 - **Vigent**: afectació temporal en curs o futura, o canvi que encara no ha entrat en vigor. Quan un avís deixa de ser vigent, passa a la carpeta `arxiu/`.
 - **Sense PDF**: alguns avisos no tenen PDF al web. En aquest cas només hi ha l'enllaç a l'avís.
-- **Data de revisió**: 29/12/2026.
-- **Darrer avís revisat al web: núm. 1509.** Els avisos amb un número més alt encara no s'han revisat.
+- **Data de revisió**: 31/12/2026.
+- **Darrer avís revisat al web: núm. 1510.** Els avisos amb un número més alt encara no s'han revisat.
 
 ## Avisos estructurats i feed GTFS-Realtime
 
@@ -26,6 +26,7 @@ Avisos vigents publicats a l'apartat [Actualitat](https://www.teisa-bus.com/ca/a
 
 | Data | Núm. | Títol | Línies | Vigència | Document |
 | --- | --- | --- | --- | --- | --- |
+| 31/12/2026 | [1510](https://www.teisa-bus.com/ca/actualitat/afectacionsl3cavalcadadereisdesantaeugeniaicangibertdelpla/1/1510) | Afectacions L3 (Cavalcada de Reis de Santa Eugènia i Can Gibert del Pla) | L3 | 03/01/2027 (de 18:15 a 19:30, només sentit Salt) | [PDF](<2026-12-31 - 1510 - Afectacions L3 (Cavalcada de Reis de Santa Eugènia i Can Gibert del Pla).pdf>) |
 | 29/12/2026 | [1509](https://www.teisa-bus.com/ca/actualitat/afectacionsbarcelonadijous31dedesembre/1/1509) | Afectacions Barcelona (dijous 31 de desembre) | L009, L010, L046 | 31/12/2026 | [PDF](<2026-12-29 - 1509 - Afectacions Barcelona (dijous 31 de desembre).pdf>) |
 | 29/12/2026 | [1508](https://www.teisa-bus.com/ca/actualitat/afectacionsgironadijous31dedesembre/1/1508) | Afectacions Girona (dijous 31 de desembre) | L6, L16, L063, L001 | 31/12/2026 (de 16:00 a 19:00) | [PDF](<2026-12-29 - 1508 - Afectacions Girona (dijous 31 de desembre).pdf>) |
 | 24/12/2026 | [1507](https://www.teisa-bus.com/ca/actualitat/augmentserveisdirectesliniagironastfeliudeguixols/1/1507) | Augment serveis directes (línia Girona-St. Feliu de Guíxols) | L011 | Des del 04/01/2027 (de dilluns a divendres feiners) | [PDF](<2026-12-24 - 1507 - Augment serveis directes (línia Girona-St. Feliu de Guíxols).pdf>) |
