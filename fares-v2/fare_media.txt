@@ -1,0 +1,9 @@
+fare_media_id,fare_media_name,fare_media_type
+BITLLET,Bitllet al bus,0
+TARGETA_DAURADA,Targeta Daurada,2
+TARGETA_VALOR,Targeta Valor,2
+TARGETA_VALOR_UNI,Targeta Valor Universitària,2
+T10_120,T-10/120,2
+TARGETA_TPO,Targeta del TPO,2
+TARGETA_BUS_GIRONA,Targeta BUS (TMG i TEISA),2
+TARGETA_ATM,Targeta de l'ATM de Girona,2

@@ -1,0 +1,18 @@
+rider_category_id,rider_category_name,is_default_fare_category,eligibility_url
+GENERAL,Públic general,1,
+JUBILATS_60,Persones jubilades a partir de 60 anys,0,https://www.teisa-bus.com/ca/informacio-serveis
+UNIVERSITARIS,Estudiants universitaris,0,https://www.teisa-bus.com/ca/informacio-serveis
+TPO_JOVE,De 8 a 25 anys (TPO),0,https://www.teisa-bus.com/ca/informacio-serveis
+TPO_BONIFICADA,"Carnet de discapacitat, de jubilat o de pensionista (TPO)",0,https://www.teisa-bus.com/ca/informacio-serveis
+BUS18,"De 17 a 18 anys, amb empadronament a Girona",0,https://web2.girona.cat/tmg/cat/bus_tarifes.php
+BUS25,"De 19 a 25 anys, amb empadronament a Girona",0,https://web2.girona.cat/tmg/cat/bus_tarifes.php
+BUS65,"De 65 a 69 anys, amb empadronament a Girona i requisits econòmics",0,https://web2.girona.cat/tmg/cat/bus_tarifes.php
+BUS70,"A partir de 70 anys, amb empadronament a Girona",0,https://web2.girona.cat/tmg/cat/bus_tarifes.php
+BUSSOCIAL,"Persones amb discapacitat, incapacitat o pensió, amb empadronament a Girona i requisits",0,https://web2.girona.cat/tmg/cat/bus_tarifes.php
+ATM_JOVE,De 4 a 30 anys (ATM),0,https://www.atmgirona.cat/t-jove/
+ATM_T16,De 4 a 16 anys (ATM),0,https://www.atmgirona.cat/formulari-t-16/
+ATM_FAMILIA_GENERAL,"Família nombrosa o monoparental, categoria general (ATM)",0,https://www.atmgirona.cat/informacio-titols-bonificats/
+ATM_FAMILIA_ESPECIAL,"Família nombrosa o monoparental, categoria especial (ATM)",0,https://www.atmgirona.cat/informacio-titols-bonificats/
+ATM_JOVE_FAMILIA_GENERAL,"De 4 a 30 anys, de família nombrosa o monoparental general (ATM)",0,https://www.atmgirona.cat/informacio-titols-bonificats/
+ATM_JOVE_FAMILIA_ESPECIAL,"De 4 a 30 anys, de família nombrosa o monoparental especial (ATM)",0,https://www.atmgirona.cat/informacio-titols-bonificats/
+ATM_ATUR,Persones a l'atur que compleixin els requisits (ATM),0,https://www.atmgirona.cat/informacio-titols-bonificats/
