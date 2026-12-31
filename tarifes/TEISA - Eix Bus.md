@@ -7,7 +7,7 @@ Revisió: 31/12/2026
 ## Què és
 
 - Targeta moneder: s'hi carreguen diners i cada viatge se'n descompta l'import.
-- 30% de descompte sobre el bitllet senzill a cada viatge.
+- 35% de descompte sobre el bitllet senzill a cada viatge.
 - Val per a tots els trajectes de l'Eix Bus.
 - La poden fer servir diverses persones.
 
