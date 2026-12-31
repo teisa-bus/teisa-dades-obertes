@@ -2,6 +2,13 @@
 
 Versions de GTFS Teisa i GTFS Flex Teisa, la més nova a dalt. Cada versió es pot descarregar des de les [releases](https://github.com/teisa-bus/teisa-dades-obertes/releases). La versió és el `feed_version` de `feed_info.txt`.
 
+## 2027_v13 (31/12/2026)
+
+- **Vigència**: de l'01/11/2026 al 31/12/2027.
+- **Títols de l'ATM a la L059** (Girona - Banyoles - Olot - Camprodon - Vallter 2000), **la L078** (Bicibus) **i la SE1** (Caldes de Malavella - Sant Andreu Salou): a les versions Fares V2 ja hi ha els preus. La SE1 encara no té preu de bitllet senzill.
+- **Targeta Valor a la L025, la L032, la L073 i la L076**: a les versions Fares V2 hi ha el preu per viatge dels trajectes que surten de l'àmbit de l'ATM de l'àrea de Girona.
+- Els horaris, les línies, les parades, el bitllet senzill i la resta de targetes no canvien.
+
 ## 2027_v12 (31/12/2026)
 
 - **Vigència**: de l'01/11/2026 al 31/12/2027.

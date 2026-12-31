@@ -70,6 +70,7 @@ RP2,Línia RP2
 RP3,Línia RP3
 RP4,Línia RP4
 RP5,Línia RP5
+SE1,Línia SE1
 TPO,Bus urbà d'Olot (TPO)
 VL1,Línia VL1
 VL2,Línia VL2
