@@ -2,6 +2,12 @@
 
 Versions de GTFS Teisa i GTFS Flex Teisa, la més nova a dalt. Cada versió es pot descarregar des de les [releases](https://github.com/teisa-bus/teisa-dades-obertes/releases). La versió és el `feed_version` de `feed_info.txt`.
 
+## 2027_v12 (31/12/2026)
+
+- **Vigència**: de l'01/11/2026 al 31/12/2027.
+- **T-€IXBUS** (L028 Girona - Vic - Manresa - Lleida): a les versions Fares V2 hi ha el preu per viatge amb aquesta targeta, segons les tarifes de 2027.
+- Els horaris, les línies, les parades, el bitllet senzill i la resta de targetes no canvien.
+
 ## 2027_v11 (31/12/2026)
 
 - **Vigència**: de l'01/11/2026 al 31/12/2027.
