@@ -60,6 +60,26 @@ Revisió: 31/12/2026
 - Es compra a qualsevol oficina de TEISA, amb una fotocòpia del DNI.
 - **No val** a les línies següents: urbanes, UAB, Bus Nocturn, Bus de Banyoles, Bus Pla de l'Estany, Olot–Ridaura, Olot–Oix, Olot–Santa Pau, Figueres–TAV, Rumbus, transport a la demanda (Gironès, Ripollès i Pla de l'Estany), Girona–Caldes de Malavella, Eix Bus i Hispano, menys algun tram de Girona–Sant Celoni i de Girona–Santa Coloma de Farners.
 
+## Família nombrosa
+
+- Descompte en el bitllet senzill de les línies interurbanes:
+  - Categoria general: 20%
+  - Categoria especial: 50%
+- El preu s'arrodoneix als 5 cèntims. El de cada trajecte és a les tarifes Fares V2 del GTFS.
+- Aquest descompte no és per als busos urbans, que tenen tarifes pròpies.
+- Els títols de l'ATM per a famílies nombroses i monoparentals són uns altres.
+
+## Línia Figueres – Estació AVE
+
+| Tarifa | Preu |
+| --- | --- |
+| Bitllet senzill | 2,00 € |
+| Família nombrosa general | 1,60 € |
+| Família nombrosa especial | 1,00 € |
+| Amb bitllet de tren | Gratuït |
+
+- Només és gratuïta per a qui té bitllet de tren. La resta de viatgers paguen.
+
 ## Contacte
 
 Telèfon: 972 204 868. Les oficines de TEISA són al [web](https://www.teisa-bus.com/ca/atencio-client).
@@ -67,4 +87,5 @@ Telèfon: 972 204 868. Les oficines de TEISA són al [web](https://www.teisa-bus
 ## Fonts
 
 - [Targetes de les línies interurbanes](https://www.teisa-bus.com/pdf/pdf_informacio_general_pdf4.pdf) (PDF), a [Informació i serveis](https://www.teisa-bus.com/ca/informacio-serveis).
+- Família nombrosa i línia de l'AVE: tarifes del 2027, facilitades per TEISA.
 - [Avís 1481, novetats de la T-Valor](https://www.teisa-bus.com/ca/actualitat/novetatstvalor/1/1481).

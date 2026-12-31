@@ -16,7 +16,7 @@ Els enllaços següents apunten sempre a la darrera versió:
 - **GTFS Teisa** és el GTFS estàndard. A les expedicions de transport a demanda que funcionen amb una finestra horària, hi consta una hora fixa.
 - **GTFS Flex Teisa** conté les mateixes dades, però aquestes expedicions porten la finestra horària de [GTFS-Flex](https://gtfs.org/community/extensions/flex/) (`start_pickup_drop_off_window` i `end_pickup_drop_off_window`).
 - **Fares V1** només porta el preu del bitllet senzill. És el format que llegeixen més aplicacions.
-- **[Fares V2](https://gtfs.org/community/extensions/fares-v2/)** hi afegeix les targetes de TEISA, les del bus urbà d'Olot i de Girona, i els títols de l'ATM de l'àrea de Girona. A les línies integrades només en part, els títols de l'ATM només tenen preu als trajectes de dins de l'àmbit. L'import dels títols de diversos viatges és el del títol sencer. Els transbords gratuïts de l'ATM no hi consten.
+- **[Fares V2](https://gtfs.org/community/extensions/fares-v2/)** hi afegeix les targetes de TEISA, els descomptes de família nombrosa, les targetes del bus urbà d'Olot, de Girona i de Figueres (L5), i els títols de l'ATM de l'àrea de Girona. A les línies integrades només en part, els títols de l'ATM només tenen preu als trajectes de dins de l'àmbit. L'import dels títols de diversos viatges és el del títol sencer. Els transbords gratuïts de l'ATM no hi consten.
 - Totes inclouen les regles de reserva del transport a demanda (`booking_rules.txt`).
 - Cada versió és una [release](https://github.com/teisa-bus/teisa-dades-obertes/releases). La seva etiqueta és el `feed_version` de `feed_info.txt`. Les versions anteriors es poden descarregar des de la llista de releases.
 - Els canvis de cada versió són al [CHANGELOG.md](CHANGELOG.md).
