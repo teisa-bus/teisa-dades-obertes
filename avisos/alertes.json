@@ -132,6 +132,277 @@
    "titol": "L3: canvi de recorregut per la Cavalcada de Reis de Santa Eugènia i Can Gibert del Pla",
    "text": "El diumenge 3 de gener, de 18:15 a 19:30, per la Cavalcada de Reis de Santa Eugènia i Can Gibert del Pla, l'L3 modifica el recorregut només en sentit Salt. Hi pot haver retards. El mapa del desviament és al PDF de l'avís.",
    "nota": "Causa: s'ha fet servir DEMONSTRATION, com per a les curses. L'afectació és només en sentit Salt, però s'indica tota la línia perquè l'avís no detalla les parades."
+  },
+  {
+   "id": "1511-angles",
+   "avis": 1511,
+   "url": "https://www.teisa-bus.com/ca/actualitat/cavalcades2027dimarts5degener/1/1511",
+   "periodes": [{"inici": "2027-01-05T18:00:00+01:00", "final": "2027-01-05T21:00:00+01:00"}],
+   "causa": "DEMONSTRATION",
+   "efecte": "STOP_MOVED",
+   "afecta": [
+    {"route_id": "L005"},
+    {"route_id": "L009"},
+    {"route_id": "L018"},
+    {"route_id": "L027"},
+    {"route_id": "L039"},
+    {"route_id": "L062"}
+   ],
+   "titol": "Anglès: parades del centre anul·lades per la Cavalcada de Reis",
+   "text": "El dimarts 5 de gener, de 18:00 a 21:00, per la Cavalcada de Reis, s'anul·len les parades del centre d'Anglès. Hi ha dues parades provisionals als extrems de la N-141e. El plànol és al PDF de l'avís.",
+   "nota": "Línies deduïdes: les que paren a Anglès segons el GTFS."
+  },
+  {
+   "id": "1511-arbucies",
+   "avis": 1511,
+   "url": "https://www.teisa-bus.com/ca/actualitat/cavalcades2027dimarts5degener/1/1511",
+   "periodes": [{"inici": "2027-01-05T17:00:00+01:00", "final": "2027-01-05T20:00:00+01:00"}],
+   "causa": "DEMONSTRATION",
+   "efecte": "STOP_MOVED",
+   "afecta": [
+    {"route_id": "L065"},
+    {"route_id": "L066"},
+    {"route_id": "L067"},
+    {"route_id": "L069"},
+    {"route_id": "L081"}
+   ],
+   "titol": "Arbúcies: només es fa la parada de la Farga per la Cavalcada de Reis",
+   "text": "El dimarts 5 de gener, de 17:00 a 20:00, per la Cavalcada de Reis, a Arbúcies només es fa la parada de la Farga.",
+   "nota": "Línies deduïdes: les que paren a Arbúcies segons el GTFS."
+  },
+  {
+   "id": "1511-barcelona",
+   "avis": 1511,
+   "url": "https://www.teisa-bus.com/ca/actualitat/cavalcades2027dimarts5degener/1/1511",
+   "periodes": [{"inici": "2027-01-05T00:00:00+01:00", "final": "2027-01-06T00:00:00+01:00"}],
+   "causa": "DEMONSTRATION",
+   "efecte": "STOP_MOVED",
+   "afecta": [
+    {"route_id": "L009", "stop_id": "P0631"},
+    {"route_id": "L010", "stop_id": "P0631"},
+    {"route_id": "L046", "stop_id": "P0631"}
+   ],
+   "titol": "Barcelona: parada del c. Tarragona, 129 anul·lada per la Cavalcada de Reis",
+   "text": "El dimarts 5 de gener, per la Cavalcada de Reis de Barcelona, s'anul·la la parada del c. Tarragona, 129. Les expedicions Olot - Barcelona de les 13:30 (per Banyoles), 14:30, 16:30 i 18:30 (per Bracons) i 15:30 (per Amer) acaben al c. Aragó, 271. Les expedicions Barcelona - Olot de les 17:15 i 19:15 (per Banyoles), 17:45 i 20:45 (per Bracons) i 19:45 (per Amer) surten de la Gran Via, 658, a les 17:30, 19:30, 18:00, 21:00 i 20:00.",
+   "nota": "Línies: les que paren al c. Tarragona, 129 (P0631) segons el GTFS; «per Bracons» és la L046. Període: tot el dia 5 de gener, com a l'avís 1509."
+  },
+  {
+   "id": "1511-cassa",
+   "avis": 1511,
+   "url": "https://www.teisa-bus.com/ca/actualitat/cavalcades2027dimarts5degener/1/1511",
+   "periodes": [{"inici": "2027-01-05T18:00:00+01:00", "final": "2027-01-05T21:00:00+01:00"}],
+   "causa": "DEMONSTRATION",
+   "efecte": "STOP_MOVED",
+   "afecta": [
+    {"route_id": "L011"},
+    {"route_id": "L038"},
+    {"route_id": "L041"},
+    {"route_id": "L048"}
+   ],
+   "titol": "Cassà de la Selva: parades dels carrers Marina i Provincial anul·lades per la Cavalcada de Reis",
+   "text": "El dimarts 5 de gener, de 18:00 a 21:00, per la Cavalcada de Reis, s'anul·len les parades dels carrers Marina i Provincial de Cassà de la Selva. Hi ha una parada provisional al polígon, a l'altura de Quads Trivimon.",
+   "nota": "Línies deduïdes: les que paren a Cassà de la Selva segons el GTFS."
+  },
+  {
+   "id": "1511-castellfollit",
+   "avis": 1511,
+   "url": "https://www.teisa-bus.com/ca/actualitat/cavalcades2027dimarts5degener/1/1511",
+   "periodes": [{"inici": "2027-01-05T17:30:00+01:00", "final": "2027-01-05T20:00:00+01:00"}],
+   "causa": "DEMONSTRATION",
+   "efecte": "SIGNIFICANT_DELAYS",
+   "afecta": [
+    {"route_id": "L001"},
+    {"route_id": "L004"},
+    {"route_id": "L010"},
+    {"route_id": "L015"},
+    {"route_id": "L022"},
+    {"route_id": "L037"}
+   ],
+   "titol": "Castellfollit de la Roca: possibles retards per la Cavalcada de Reis",
+   "text": "El dimarts 5 de gener, de 17:30 a 20:00, hi ha previstos talls intermitents a Castellfollit de la Roca per la Cavalcada de Reis. Hi pot haver retards.",
+   "nota": "Línies deduïdes: les que paren a Castellfollit de la Roca segons el GTFS."
+  },
+  {
+   "id": "1511-batlloria",
+   "avis": 1511,
+   "url": "https://www.teisa-bus.com/ca/actualitat/cavalcades2027dimarts5degener/1/1511",
+   "periodes": [{"inici": "2027-01-05T17:30:00+01:00", "final": "2027-01-05T20:30:00+01:00"}],
+   "causa": "DEMONSTRATION",
+   "efecte": "STOP_MOVED",
+   "afecta": [
+    {"route_id": "L065", "stop_id": "P0659"},
+    {"route_id": "L066", "stop_id": "P0659"},
+    {"route_id": "L067", "stop_id": "P0659"}
+   ],
+   "titol": "La Batllòria: parada del c. Escoles anul·lada per la Cavalcada de Reis",
+   "text": "El dimarts 5 de gener, de 17:30 a 20:30, per la Cavalcada de Reis, s'anul·la la parada de la Batllòria (c. Escoles).",
+   "nota": "Línies deduïdes: les que paren a la Batllòria (P0659) segons el GTFS."
+  },
+  {
+   "id": "1511-cellera",
+   "avis": 1511,
+   "url": "https://www.teisa-bus.com/ca/actualitat/cavalcades2027dimarts5degener/1/1511",
+   "periodes": [{"inici": "2027-01-05T18:00:00+01:00", "final": "2027-01-05T20:00:00+01:00"}],
+   "causa": "DEMONSTRATION",
+   "efecte": "STOP_MOVED",
+   "afecta": [
+    {"route_id": "L005"},
+    {"route_id": "L009"},
+    {"route_id": "L018"},
+    {"route_id": "L027"},
+    {"route_id": "L039"}
+   ],
+   "titol": "La Cellera de Ter: parada provisional a la benzinera per la Cavalcada de Reis",
+   "text": "El dimarts 5 de gener, de 18:00 a 20:00, per la Cavalcada de Reis, es talla l'accés al centre de la Cellera de Ter. Els busos fan parada a la benzinera de l'entrada del municipi.",
+   "nota": "Línies deduïdes: les que paren a la Cellera de Ter segons el GTFS."
+  },
+  {
+   "id": "1511-figueres",
+   "avis": 1511,
+   "url": "https://www.teisa-bus.com/ca/actualitat/cavalcades2027dimarts5degener/1/1511",
+   "periodes": [{"inici": "2027-01-05T14:00:00+01:00", "final": "2027-01-06T00:00:00+01:00"}],
+   "causa": "DEMONSTRATION",
+   "efecte": "STOP_MOVED",
+   "afecta": [
+    {"route_id": "AVE", "stop_id": "P0878"},
+    {"route_id": "AVE", "stop_id": "P0195"}
+   ],
+   "titol": "Figueres: parades de la Rambla i del c. Col·legi anul·lades per la Cavalcada de Reis",
+   "text": "El dimarts 5 de gener, a partir de les 14:00, per la Cavalcada de Reis, s'anul·len les parades de la Rambla i del c. Col·legi de la línia Estació AVE Vilafant - Figueres.",
+   "nota": "Final deduït: l'avís no diu fins a quina hora; s'ha posat fins al final del dia. Línia: AVE, l'única que para a la Rambla (P0878) i al c. Col·legi (P0195) segons el GTFS."
+  },
+  {
+   "id": "1511-girona-1",
+   "avis": 1511,
+   "url": "https://www.teisa-bus.com/ca/actualitat/cavalcades2027dimarts5degener/1/1511",
+   "periodes": [{"inici": "2027-01-05T17:00:00+01:00", "final": "2027-01-05T21:00:00+01:00"}],
+   "causa": "DEMONSTRATION",
+   "efecte": "STOP_MOVED",
+   "afecta": [
+    {"route_id": "L3"},
+    {"route_id": "L4"}
+   ],
+   "titol": "L3 i L4: retards i parades anul·lades per la Cavalcada de Reis de Girona",
+   "text": "El dimarts 5 de gener, de 17:00 a 21:00, per la Cavalcada de Reis de Girona, hi ha retards i parades anul·lades a l'L3 i l'L4. El detall és al PDF de l'avís.",
+   "nota": "Les parades no s'han afegit a «afecta» perquè l'avís les indica en un plànol."
+  },
+  {
+   "id": "1511-girona-2",
+   "avis": 1511,
+   "url": "https://www.teisa-bus.com/ca/actualitat/cavalcades2027dimarts5degener/1/1511",
+   "periodes": [{"inici": "2027-01-05T17:00:00+01:00", "final": "2027-01-05T21:00:00+01:00"}],
+   "causa": "DEMONSTRATION",
+   "efecte": "MODIFIED_SERVICE",
+   "afecta": [
+    {"route_id": "L6"}
+   ],
+   "titol": "L6: recorregut partit en dues zones per la Cavalcada de Reis de Girona",
+   "text": "El dimarts 5 de gener, de 17:00 a 21:00, es talla el centre de Girona per la Cavalcada de Reis. Les expedicions de l'L6 fan el recorregut en dues zones: Sarrià - Girona i Girona - Vila-roja. Hi pot haver retards."
+  },
+  {
+   "id": "1511-girona-3",
+   "avis": 1511,
+   "url": "https://www.teisa-bus.com/ca/actualitat/cavalcades2027dimarts5degener/1/1511",
+   "periodes": [{"inici": "2027-01-05T17:00:00+01:00", "final": "2027-01-05T21:00:00+01:00"}],
+   "causa": "DEMONSTRATION",
+   "efecte": "STOP_MOVED",
+   "afecta": [
+    {"route_id": "L063"}
+   ],
+   "titol": "Girona - Sant Gregori: parades de Correus i l'av. Álvarez de Castro anul·lades",
+   "text": "El dimarts 5 de gener, per la Cavalcada de Reis de Girona, s'anul·len les parades de Correus i de l'av. Álvarez de Castro a algunes expedicions de la línia Girona - Sant Gregori. Les expedicions afectades són al PDF de l'avís.",
+   "nota": "Període: la franja de les afectacions a Girona (de 17:00 a 21:00); l'avís marca les expedicions en un horari."
+  },
+  {
+   "id": "1511-girona-4",
+   "avis": 1511,
+   "url": "https://www.teisa-bus.com/ca/actualitat/cavalcades2027dimarts5degener/1/1511",
+   "periodes": [{"inici": "2027-01-05T15:30:00+01:00", "final": "2027-01-05T21:00:00+01:00"}],
+   "causa": "DEMONSTRATION",
+   "efecte": "STOP_MOVED",
+   "afecta": [
+    {"route_id": "L001"}
+   ],
+   "titol": "Girona - Olot per Banyoles: sense parada a Correus i a l'Hospital Trueta",
+   "text": "El dimarts 5 de gener, per la Cavalcada de Reis de Girona, no es fan les parades de Correus i de l'Hospital Josep Trueta. Sentit Olot i Banyoles: totes les expedicions que surten de Girona de les 17:10 a les 20:40; la de les 21:30 fa les parades habituals. Sentit Girona: totes les expedicions entre l'Olot - Girona de les 15:30 i el Banyoles - Girona de les 19:40.",
+   "nota": "Període deduït: de la primera sortida afectada (15:30) a les 21:00, hora final de les afectacions a Girona. Les parades no s'han afegit a «afecta» perquè Correus no surt amb aquest nom al GTFS."
+  },
+  {
+   "id": "1511-santa-cristina",
+   "avis": 1511,
+   "url": "https://www.teisa-bus.com/ca/actualitat/cavalcades2027dimarts5degener/1/1511",
+   "periodes": [{"inici": "2027-01-05T18:30:00+01:00", "final": "2027-01-05T20:00:00+01:00"}],
+   "causa": "DEMONSTRATION",
+   "efecte": "STOP_MOVED",
+   "afecta": [
+    {"route_id": "L011"},
+    {"route_id": "L038"},
+    {"route_id": "L041"}
+   ],
+   "titol": "Santa Cristina d'Aro: només es fa la parada de l'Esclat per la Cavalcada de Reis",
+   "text": "El dimarts 5 de gener, de 18:30 a 20:00, per la Cavalcada de Reis, a Santa Cristina d'Aro només es fa la parada de la marquesina de davant del supermercat Esclat, en els dos sentits.",
+   "nota": "Línies deduïdes: les que paren a Santa Cristina d'Aro segons el GTFS."
+  },
+  {
+   "id": "1511-sant-celoni",
+   "avis": 1511,
+   "url": "https://www.teisa-bus.com/ca/actualitat/cavalcades2027dimarts5degener/1/1511",
+   "periodes": [{"inici": "2027-01-05T17:30:00+01:00", "final": "2027-01-05T20:30:00+01:00"}],
+   "causa": "DEMONSTRATION",
+   "efecte": "STOP_MOVED",
+   "afecta": [
+    {"route_id": "L066"},
+    {"route_id": "L067"}
+   ],
+   "titol": "Sant Celoni: parada del c. Sant Martí anul·lada per la Cavalcada de Reis",
+   "text": "El dimarts 5 de gener, de 17:30 a 20:30, per la Cavalcada de Reis, s'anul·la la parada del c. Sant Martí de Sant Celoni.",
+   "nota": "Línies deduïdes: les que paren al nucli de Sant Celoni segons el GTFS. La parada no s'ha afegit a «afecta» perquè no surt amb aquest nom al GTFS."
+  },
+  {
+   "id": "1511-sant-hilari",
+   "avis": 1511,
+   "url": "https://www.teisa-bus.com/ca/actualitat/cavalcades2027dimarts5degener/1/1511",
+   "periodes": [{"inici": "2027-01-05T17:00:00+01:00", "final": "2027-01-05T20:00:00+01:00"}],
+   "causa": "DEMONSTRATION",
+   "efecte": "STOP_MOVED",
+   "afecta": [
+    {"route_id": "L065"},
+    {"route_id": "L066"},
+    {"route_id": "L067"},
+    {"route_id": "L069"},
+    {"route_id": "L081"}
+   ],
+   "titol": "Sant Hilari Sacalm: només es fa la parada de l'Ajuntament per la Cavalcada de Reis",
+   "text": "El dimarts 5 de gener, de 17:00 a 20:00, per la Cavalcada de Reis, s'anul·len les parades de la Pedra Llarga i la Font del Ferro de Sant Hilari Sacalm. Només es fa la parada de l'Ajuntament.",
+   "nota": "Línies deduïdes: les que paren a Sant Hilari Sacalm segons el GTFS."
+  },
+  {
+   "id": "1511-sarria-1",
+   "avis": 1511,
+   "url": "https://www.teisa-bus.com/ca/actualitat/cavalcades2027dimarts5degener/1/1511",
+   "periodes": [{"inici": "2027-01-05T18:00:00+01:00", "final": "2027-01-05T22:00:00+01:00"}],
+   "causa": "DEMONSTRATION",
+   "efecte": "DETOUR",
+   "afecta": [
+    {"route_id": "L6"}
+   ],
+   "titol": "Sarrià de Ter: l'L6 fa el recorregut dels dies de mercat per la Cavalcada de Reis",
+   "text": "El dimarts 5 de gener, de 18:00 a 22:00, per la Cavalcada de Reis, l'L6 fa a Sarrià de Ter el mateix recorregut que els dies de mercat. S'anul·len les parades del Pont de l'Aigua / c. Major, l'Ajuntament i el c. del Carrilet.",
+   "nota": "Les parades no s'han afegit a «afecta» perquè l'avís no diu el sentit."
+  },
+  {
+   "id": "1511-sarria-2",
+   "avis": 1511,
+   "url": "https://www.teisa-bus.com/ca/actualitat/cavalcades2027dimarts5degener/1/1511",
+   "periodes": [{"inici": "2027-01-05T18:00:00+01:00", "final": "2027-01-05T19:00:00+01:00"}],
+   "causa": "DEMONSTRATION",
+   "efecte": "DETOUR",
+   "afecta": [
+    {"route_id": "L16"}
+   ],
+   "titol": "Sarrià de Ter: l'L16 canvia el recorregut per la Cavalcada de Reis",
+   "text": "El dimarts 5 de gener, de 18:00 a 19:00, per la Cavalcada de Reis, l'L16 no pot circular pel c. Xuncla de Sarrià de Ter. Canvia el recorregut i s'anul·len parades: sentit Girona, c. Xuncla i pg. Capellades; sentit Sant Julià de Ramis, c. Joan Fuster / c. Segarra, c. Xuncla i pg. Capellades.",
+   "nota": "Les parades no s'han afegit a «afecta» perquè el nom de l'avís no coincideix exactament amb el del GTFS en tots els casos."
   }
  ]
 }
