@@ -6,6 +6,7 @@ GI3,Línia GI3
 GIRONA_URBA,Bus urbà de Girona (línies de TEISA)
 GX1,Línia GX1
 GX2,Línia GX2
+Groga,Línia Groga
 L001,Línia L001
 L002,Línia L002
 L003,Línia L003
@@ -57,10 +58,13 @@ L076,Línia L076
 L078,Línia L078
 L080,Línia L080
 L081,Línia L081
+L1,Línia L1
 L104,Línia L104
 L121,Línia L121
 L122,Línia L122
 L123,Línia L123
+L2,Línia L2
+L5,Línia L5
 PE1,Línia PE1
 PE2,Línia PE2
 PE3,Línia PE3
@@ -74,3 +78,5 @@ SE1,Línia SE1
 TPO,Bus urbà d'Olot (TPO)
 VL1,Línia VL1
 VL2,Línia VL2
+Verda,Línia Verda
+Vermella,Línia Vermella

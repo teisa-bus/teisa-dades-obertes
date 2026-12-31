@@ -7,4 +7,5 @@ T10_120,T-10/120,2
 TARGETA_EIXBUS,Targeta T-€IXBUS,2
 TARGETA_TPO,Targeta del TPO,2
 TARGETA_BUS_GIRONA,Targeta BUS (TMG i TEISA),2
+TARGETA_FISERSA,Targeta de Fisersa (no es carrega als busos de TEISA),2
 TARGETA_ATM,Targeta de l'ATM de Girona,2

@@ -2,6 +2,18 @@
 
 Versions de GTFS Teisa i GTFS Flex Teisa, la més nova a dalt. Cada versió es pot descarregar des de les [releases](https://github.com/teisa-bus/teisa-dades-obertes/releases). La versió és el `feed_version` de `feed_info.txt`.
 
+## 2027_v15 (31/12/2026)
+
+- **Vigència**: de l'01/11/2026 al 31/12/2027.
+- **Empresa** (`agency.txt`): el nom passa de «Teisa Interurbans» a «TEISA», i l'`agency_id`, de `98` a `1`. Si feu servir l'`agency_id` d'una versió anterior, l'heu d'actualitzar. El feed d'avisos GTFS-Realtime fa servir el codi nou.
+- **Bus urbà de Roses** (L1 i L2): preu del bitllet senzill de 2027, 2,00 €, a Fares V1 i a Fares V2.
+- **Bus urbà de Castelló d'Empúries** (Groga, Verda i Vermella): preu del bitllet senzill de 2027, 1,20 €, a Fares V1 i a Fares V2.
+- **L5** (Vilafant - Figueres): preu del bitllet senzill de 2027, 1,55 €, a Fares V1 i a Fares V2. A Fares V2 també hi ha les targetes de Fisersa que hi valen. Aquestes targetes no es carreguen als busos de TEISA.
+- **Família nombrosa**: a les versions Fares V2 hi ha el preu del bitllet amb descompte, un 20% per a la categoria general i un 50% per a l'especial. És a totes les línies, menys als busos urbans.
+- **AVE** (Figueres - Estació AVE): a les versions Fares V2 consta que és gratuït per a qui té bitllet de tren.
+- Amb aquests preus, totes les línies tenen preu de bitllet senzill. Encara no hi ha les targetes de Roses ni de Castelló d'Empúries.
+- Els horaris, les línies, les parades i la resta de preus no canvien.
+
 ## 2027_v14 (31/12/2026)
 
 - **Vigència**: de l'01/11/2026 al 31/12/2027.
