@@ -38,13 +38,16 @@ Revisió: 31/12/2026
 - També val a les línies següents, als trajectes que surten de l'àmbit de l'ATM de l'àrea de Girona, com Ripoll – Puigcerdà:
   - Camprodon – Molló – Prats de Molló (L025)
   - Girona – Olot – Ripoll – Puigcerdà – Llívia (L032)
+  - Girona – Sant Hilari Sacalm (L065), només si es puja o es baixa a La Batllòria (Sant Celoni)
   - Figueres – Sant Llorenç de Cerdans (L073)
   - Figueres – La Jonquera – El Voló (L076)
+  - Ripoll – La Farga de Bebié (RP4), només si es puja o es baixa a Montesquiu
 - Avís de TEISA: <https://www.teisa-bus.com/ca/actualitat/novetatstvalor/1/1481>
 
 ## Targeta Valor Universitària
 
 - Funciona com la Targeta Valor, però és per a estudiants universitaris i només la pot fer servir el titular.
+- Val a les mateixes línies que la Targeta Valor, als trajectes que surten de l'àmbit de l'ATM de l'àrea de Girona.
 - Caduca quan caduca el carnet universitari.
 - La targeta val 2 €. Només es compra a les oficines de TEISA. Es recarrega al bus i a les oficines.
 - Els diners carregats no es tornen.
