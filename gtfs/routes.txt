@@ -1,89 +1,89 @@
 route_type,route_id,route_short_name,route_long_name,agency_id,route_color,route_text_color,route_url
-3,L5,L5,Vilafant - Figueres,98,ffdd00,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L5.pdf
-3,LD,LD,Sant Pere Màrtir - Estació - Hospital,98,152983,ffffff,https://teisa-bus.github.io/teisa-dades-obertes/horaris/LD.pdf
-3,AVE,AVE,Figueres - Estació AVE (Figueres - Vilafant),98,e30513,ffffff,https://teisa-bus.github.io/teisa-dades-obertes/horaris/AVE.pdf
-3,L061,L061,Olot - Sant Privat d'en Bas - Hostalets d'en Bas,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf117.pdf
-3,L048,L048,Girona - Caldes de Malavella,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L048.pdf
-3,L046,L046,Olot - Barcelona directe (per Bracons),98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L046.pdf
-3,L063,L063,Girona - Sant Gregori,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L063.pdf
-3,L043,L043,Vilarig - Figueres,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L043.pdf
-3,L020,L020,Camprodon - Barcelona,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L020.pdf
-3,L073,L073,Figueres - Sant Llorenç de Cerdans,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L073.pdf
-3,L018,L018,Olot - Lloret de Mar,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L018.pdf
-3,L015,L015,Olot - U.A.Bellaterra per Banyoles,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L015.pdf
-3,L080,L080,Les Preses - Olot - Santa Pau (Rumbus),98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L080.pdf
-3,L002,L002,Girona - Olot - Ripoll per Vallfogona,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L002.pdf
-3,L025,L025,Camprodon - Molló - Prats de Molló,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L025.pdf
-3,L066,L066,Girona - Sant Celoni,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L066.pdf
-3,L019,L019,Olot - Riudaura,98,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf117.pdf
-3,L074,L074,Figueres - C.P.Puig de les Basses,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L074.pdf
-3,L004,L004,Olot - Figueres,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L004.pdf
-3,L021,L021,Setcases - Camprodon - Ripoll - Campdevànol,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L021.pdf
-3,L023,L023,Olot - Camprodon,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L023.pdf
-3,L005,L005,Girona - Olot per Amer,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L005.pdf
-3,L003,L003,Girona - Santa Coloma de Farners,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L003.pdf
-3,L078,L078,Bicibus,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L078.pdf
-3,L009,L009,Olot - Barcelona per Amer,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L009.pdf
-3,LC,LC,Les Tries - Hospital - Hostal del Sol,98,ED8008,ffffff,https://teisa-bus.github.io/teisa-dades-obertes/horaris/LC.pdf
-3,L042,L042,Olot - Santa Pau,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L042.pdf
-3,LB,LB,Sant Miquel - Hospital - Pla de Dalt,98,039038,ffffff,https://teisa-bus.github.io/teisa-dades-obertes/horaris/LB.pdf
-3,L008,L008,Lladó - Figueres,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L008.pdf
-3,L3,L3,Girona - Salt (per carrer Major),98,009661,ffffff,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L3.pdf
-3,L6,L6,Sant Julià de Ramis - Sarrià de Ter - Girona - Vila-Roja,98,883283,ffffff,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L6.pdf
-3,L028,L028,Girona - Lleida,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L028.pdf
-3,L010,L010,Olot - Barcelona per Banyoles,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L010.pdf
-3,L9,L9,Salt (Espai Gironès) - Girona (UdG Montilivi),98,1162ab,ffffff,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L9.pdf
-3,L029,L029,Banyoles - Figueres,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L029.pdf
-3,L067,L067,Sant Hilari Sacalm - Barcelona,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L067.pdf
-3,L068,L068,Maià de Montcal - Beuda - Besalú,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L068.pdf
-3,L076,L076,Figueres - La Jonquera - El Voló,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L076.pdf
-3,L022,L022,Girona - Olot - Ripoll per Sant Joan de les Abadesses,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L022.pdf
-3,L062,L062,Osor - Girona,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L062.pdf
-3,L064,L064,Girona - Breda,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L064.pdf
-3,L065,L065,Girona - Sant Hilari Sacalm,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L065.pdf
-3,L104,L104,Breda - Santa Coloma de Farners,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L104.pdf
-3,L057,L057,Olot - Vic per Bracons,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L057.pdf
-3,L052,L052,Bus Pla de l'Estany,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L052.pdf
-3,L059,L059,Girona - Banyoles - Olot - Camprodon - Vallter2000,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L059.pdf
-3,L038,L038,Girona - Aeroport C.B. - Platja d'Aro,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L038.pdf
-3,L053,L053,Bus Banyoles,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L053.pdf
-3,L011,L011,Girona - Sant Feliu de Guíxols - S'Agaró,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L011.pdf
-3,LA,LA,Les Tries - Estació Autobus - Bonavista,98,e2001a,ffffff,https://teisa-bus.github.io/teisa-dades-obertes/horaris/LA.pdf
-3,L4,L4,Girona - Salt (per hospital),98,02a3cf,ffffff,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L4.pdf
-3,L039,L039,Amer - Santa Coloma de Farners - Sils,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L039.pdf
-3,L069,L069,Girona - Santa Coloma Farners - Sant Hilari - Arbúcies,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L069.pdf
-3,L036,L036,Olot - Polígon Poliger - Tortellà - Montagut,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L036.pdf
-3,L001,L001,Girona - Olot per Banyoles,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L001.pdf
-3,L031,L031,Olot - Oix,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L031.pdf
-3,L032,L032,Girona - Olot - Ripoll - Puigcerdà - Llívia,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L032.pdf
-3,L041,L041,Girona - Palamós - Palafrugell (Bus Nocturn),98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L041.pdf
-3,L037,L037,Bus Transversal de la Garrotxa,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L037.pdf
-3,L026,L026,Olot - Batet,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L026.pdf
-3,L027,L027,Olot - U.A.Bellaterra per Amer,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L027.pdf
-3,L16,L16,Sant Julià de Ramis - Sarrià de Ter - Girona,98,C6178D,ffffff,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L16.pdf
-3,L081,L081,Hostalric - Sant Hilari Sacalm - Vic,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L081.pdf
-3,L121,L121,Figueres Circular (Garrigàs - Camallera - Creixell i Ordis),98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L121.pdf
-3,L122,L122,Figueres - Polígons,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L122.pdf
-3,L123,L123,Figueres - Logis Empordà,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L123.pdf
-3,L1,L1,Roses - Santa Margarida - Roses,98,2E3A87,FFFFFF,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L1.pdf
-3,L2,L2,Roses - Almadrava - Roses,98,2E3A87,FFFFFF,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L2.pdf
-3,Vermella,Vermella,Castelló d'Empúries - Empuriabrava,98,C00027,FFFFFF,https://teisa-bus.github.io/teisa-dades-obertes/horaris/Vermella.pdf
-3,Verda,Verda,Castelló d'Empúries - Empuriabrava,98,009A3E,FFFFFF,https://teisa-bus.github.io/teisa-dades-obertes/horaris/Verda.pdf
-3,Groga,Groga,Castelló d'Empúries - Empuriabrava,98,FFD500,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/Groga.pdf
-3,PE1,PE1,Banyoles - Sant Miquel de Campmajor - Mieres,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/PE1.pdf
-3,PE2,PE2,Banyoles - Vilademuls - Vilavenut,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/PE2.pdf
-3,PE3,PE3,Banyoles - Can Puig - Banyoles,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/PE3.pdf
-3,PE4,PE4,Banyoles - Fontcoberta - Veïnat de Fares,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/PE4.pdf
-3,SE1,SE1,Caldes de Malavella - Sant Andreu Salou,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/SE1.pdf
-3,GX1,GX1,Olot - Riudaura - Les Preses - La Vall d'en Bas,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/GX1.pdf
-3,GX2,GX2,Sant Aniol de Finestres - Sant Esteve de Llémena - Les Planes d'Hostoles,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/GX2.pdf
-3,RP1,RP1,Camprodon - Setcases,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/RP1.pdf
-3,RP2,RP2,Camprodon - Beget,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/RP2.pdf
-3,RP3,RP3,Ripoll - Vallfogona de Ripollès,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/RP3.pdf
-3,RP4,RP4,Ripoll - La Farga de Bebié,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/RP4.pdf
-3,RP5,RP5,Ripoll - Sant Joan de les Abadesses - Ogassa,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/RP5.pdf
-3,GI1,GI1,Girona - Sant Julià de Ramis (Golf Girona),98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/GI1.pdf
-3,GI2,GI2,Girona - Sarrià de Ter - Campdorà,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/GI2.pdf
-3,GI3,GI3,Girona - Taialà - Sant Medir - Canet d'Adri - Llorà,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/GI3.pdf
-3,VL1,VL1,Sant Gregori - Llorà - Sant Martí de Llémena - Sant Esteve de Llémena - Sant Aniol de Finestres,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/VL1.pdf
-3,VL2,VL2,Sant Gregori - Santa Afra - Cartellà - Adri - Canet d'Adri,98,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/VL2.pdf
+3,L5,L5,Vilafant - Figueres,1,ffdd00,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L5.pdf
+3,LD,LD,Sant Pere Màrtir - Estació - Hospital,1,152983,ffffff,https://teisa-bus.github.io/teisa-dades-obertes/horaris/LD.pdf
+3,AVE,AVE,Figueres - Estació AVE (Figueres - Vilafant),1,e30513,ffffff,https://teisa-bus.github.io/teisa-dades-obertes/horaris/AVE.pdf
+3,L061,L061,Olot - Sant Privat d'en Bas - Hostalets d'en Bas,1,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf117.pdf
+3,L048,L048,Girona - Caldes de Malavella,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L048.pdf
+3,L046,L046,Olot - Barcelona directe (per Bracons),1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L046.pdf
+3,L063,L063,Girona - Sant Gregori,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L063.pdf
+3,L043,L043,Vilarig - Figueres,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L043.pdf
+3,L020,L020,Camprodon - Barcelona,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L020.pdf
+3,L073,L073,Figueres - Sant Llorenç de Cerdans,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L073.pdf
+3,L018,L018,Olot - Lloret de Mar,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L018.pdf
+3,L015,L015,Olot - U.A.Bellaterra per Banyoles,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L015.pdf
+3,L080,L080,Les Preses - Olot - Santa Pau (Rumbus),1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L080.pdf
+3,L002,L002,Girona - Olot - Ripoll per Vallfogona,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L002.pdf
+3,L025,L025,Camprodon - Molló - Prats de Molló,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L025.pdf
+3,L066,L066,Girona - Sant Celoni,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L066.pdf
+3,L019,L019,Olot - Riudaura,1,ffffff,000000,https://www.teisa-bus.com/pdf/pdf_comarques_pdf117.pdf
+3,L074,L074,Figueres - C.P.Puig de les Basses,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L074.pdf
+3,L004,L004,Olot - Figueres,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L004.pdf
+3,L021,L021,Setcases - Camprodon - Ripoll - Campdevànol,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L021.pdf
+3,L023,L023,Olot - Camprodon,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L023.pdf
+3,L005,L005,Girona - Olot per Amer,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L005.pdf
+3,L003,L003,Girona - Santa Coloma de Farners,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L003.pdf
+3,L078,L078,Bicibus,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L078.pdf
+3,L009,L009,Olot - Barcelona per Amer,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L009.pdf
+3,LC,LC,Les Tries - Hospital - Hostal del Sol,1,ED8008,ffffff,https://teisa-bus.github.io/teisa-dades-obertes/horaris/LC.pdf
+3,L042,L042,Olot - Santa Pau,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L042.pdf
+3,LB,LB,Sant Miquel - Hospital - Pla de Dalt,1,039038,ffffff,https://teisa-bus.github.io/teisa-dades-obertes/horaris/LB.pdf
+3,L008,L008,Lladó - Figueres,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L008.pdf
+3,L3,L3,Girona - Salt (per carrer Major),1,009661,ffffff,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L3.pdf
+3,L6,L6,Sant Julià de Ramis - Sarrià de Ter - Girona - Vila-Roja,1,883283,ffffff,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L6.pdf
+3,L028,L028,Girona - Lleida,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L028.pdf
+3,L010,L010,Olot - Barcelona per Banyoles,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L010.pdf
+3,L9,L9,Salt (Espai Gironès) - Girona (UdG Montilivi),1,1162ab,ffffff,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L9.pdf
+3,L029,L029,Banyoles - Figueres,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L029.pdf
+3,L067,L067,Sant Hilari Sacalm - Barcelona,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L067.pdf
+3,L068,L068,Maià de Montcal - Beuda - Besalú,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L068.pdf
+3,L076,L076,Figueres - La Jonquera - El Voló,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L076.pdf
+3,L022,L022,Girona - Olot - Ripoll per Sant Joan de les Abadesses,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L022.pdf
+3,L062,L062,Osor - Girona,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L062.pdf
+3,L064,L064,Girona - Breda,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L064.pdf
+3,L065,L065,Girona - Sant Hilari Sacalm,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L065.pdf
+3,L104,L104,Breda - Santa Coloma de Farners,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L104.pdf
+3,L057,L057,Olot - Vic per Bracons,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L057.pdf
+3,L052,L052,Bus Pla de l'Estany,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L052.pdf
+3,L059,L059,Girona - Banyoles - Olot - Camprodon - Vallter2000,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L059.pdf
+3,L038,L038,Girona - Aeroport C.B. - Platja d'Aro,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L038.pdf
+3,L053,L053,Bus Banyoles,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L053.pdf
+3,L011,L011,Girona - Sant Feliu de Guíxols - S'Agaró,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L011.pdf
+3,LA,LA,Les Tries - Estació Autobus - Bonavista,1,e2001a,ffffff,https://teisa-bus.github.io/teisa-dades-obertes/horaris/LA.pdf
+3,L4,L4,Girona - Salt (per hospital),1,02a3cf,ffffff,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L4.pdf
+3,L039,L039,Amer - Santa Coloma de Farners - Sils,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L039.pdf
+3,L069,L069,Girona - Santa Coloma Farners - Sant Hilari - Arbúcies,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L069.pdf
+3,L036,L036,Olot - Polígon Poliger - Tortellà - Montagut,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L036.pdf
+3,L001,L001,Girona - Olot per Banyoles,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L001.pdf
+3,L031,L031,Olot - Oix,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L031.pdf
+3,L032,L032,Girona - Olot - Ripoll - Puigcerdà - Llívia,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L032.pdf
+3,L041,L041,Girona - Palamós - Palafrugell (Bus Nocturn),1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L041.pdf
+3,L037,L037,Bus Transversal de la Garrotxa,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L037.pdf
+3,L026,L026,Olot - Batet,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L026.pdf
+3,L027,L027,Olot - U.A.Bellaterra per Amer,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L027.pdf
+3,L16,L16,Sant Julià de Ramis - Sarrià de Ter - Girona,1,C6178D,ffffff,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L16.pdf
+3,L081,L081,Hostalric - Sant Hilari Sacalm - Vic,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L081.pdf
+3,L121,L121,Figueres Circular (Garrigàs - Camallera - Creixell i Ordis),1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L121.pdf
+3,L122,L122,Figueres - Polígons,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L122.pdf
+3,L123,L123,Figueres - Logis Empordà,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L123.pdf
+3,L1,L1,Roses - Santa Margarida - Roses,1,2E3A87,FFFFFF,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L1.pdf
+3,L2,L2,Roses - Almadrava - Roses,1,2E3A87,FFFFFF,https://teisa-bus.github.io/teisa-dades-obertes/horaris/L2.pdf
+3,Vermella,Vermella,Castelló d'Empúries - Empuriabrava,1,C00027,FFFFFF,https://teisa-bus.github.io/teisa-dades-obertes/horaris/Vermella.pdf
+3,Verda,Verda,Castelló d'Empúries - Empuriabrava,1,009A3E,FFFFFF,https://teisa-bus.github.io/teisa-dades-obertes/horaris/Verda.pdf
+3,Groga,Groga,Castelló d'Empúries - Empuriabrava,1,FFD500,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/Groga.pdf
+3,PE1,PE1,Banyoles - Sant Miquel de Campmajor - Mieres,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/PE1.pdf
+3,PE2,PE2,Banyoles - Vilademuls - Vilavenut,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/PE2.pdf
+3,PE3,PE3,Banyoles - Can Puig - Banyoles,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/PE3.pdf
+3,PE4,PE4,Banyoles - Fontcoberta - Veïnat de Fares,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/PE4.pdf
+3,SE1,SE1,Caldes de Malavella - Sant Andreu Salou,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/SE1.pdf
+3,GX1,GX1,Olot - Riudaura - Les Preses - La Vall d'en Bas,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/GX1.pdf
+3,GX2,GX2,Sant Aniol de Finestres - Sant Esteve de Llémena - Les Planes d'Hostoles,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/GX2.pdf
+3,RP1,RP1,Camprodon - Setcases,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/RP1.pdf
+3,RP2,RP2,Camprodon - Beget,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/RP2.pdf
+3,RP3,RP3,Ripoll - Vallfogona de Ripollès,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/RP3.pdf
+3,RP4,RP4,Ripoll - La Farga de Bebié,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/RP4.pdf
+3,RP5,RP5,Ripoll - Sant Joan de les Abadesses - Ogassa,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/RP5.pdf
+3,GI1,GI1,Girona - Sant Julià de Ramis (Golf Girona),1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/GI1.pdf
+3,GI2,GI2,Girona - Sarrià de Ter - Campdorà,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/GI2.pdf
+3,GI3,GI3,Girona - Taialà - Sant Medir - Canet d'Adri - Llorà,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/GI3.pdf
+3,VL1,VL1,Sant Gregori - Llorà - Sant Martí de Llémena - Sant Esteve de Llémena - Sant Aniol de Finestres,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/VL1.pdf
+3,VL2,VL2,Sant Gregori - Santa Afra - Cartellà - Adri - Canet d'Adri,1,ffffff,000000,https://teisa-bus.github.io/teisa-dades-obertes/horaris/VL2.pdf

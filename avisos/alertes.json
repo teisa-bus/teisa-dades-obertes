@@ -42,7 +42,7 @@
    ],
    "causa": "HOLIDAY",
    "efecte": "MODIFIED_SERVICE",
-   "afecta": [{"agency_id": "98"}],
+   "afecta": [{"agency_id": "1"}],
    "titol": "Horaris especials de Nadal",
    "text": "Els dies 25 de desembre, 1 de gener i 6 de gener hi ha horaris especials de Nadal. Consulteu-los al web de TEISA."
   },

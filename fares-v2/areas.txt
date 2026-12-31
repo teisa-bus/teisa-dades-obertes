@@ -393,14 +393,18 @@ XARXA_GI3,Totes les parades: Línia GI3
 XARXA_GIRONA_URBA,Totes les parades: Bus urbà de Girona (línies de TEISA)
 XARXA_GX1,Totes les parades: Línia GX1
 XARXA_GX2,Totes les parades: Línia GX2
+XARXA_Groga,Totes les parades: Línia Groga
 XARXA_L019,Totes les parades: Línia L019
 XARXA_L026,Totes les parades: Línia L026
 XARXA_L052,Totes les parades: Línia L052
 XARXA_L053,Totes les parades: Línia L053
 XARXA_L074,Totes les parades: Línia L074
 XARXA_L080,Totes les parades: Línia L080
+XARXA_L1,Totes les parades: Línia L1
 XARXA_L122,Totes les parades: Línia L122
 XARXA_L123,Totes les parades: Línia L123
+XARXA_L2,Totes les parades: Línia L2
+XARXA_L5,Totes les parades: Línia L5
 XARXA_PE4,Totes les parades: Línia PE4
 XARXA_RP1,Totes les parades: Línia RP1
 XARXA_RP3,Totes les parades: Línia RP3
@@ -409,3 +413,5 @@ XARXA_SE1,Totes les parades: Línia SE1
 XARXA_TPO,Totes les parades: Bus urbà d'Olot (TPO)
 XARXA_VL1,Totes les parades: Línia VL1
 XARXA_VL2,Totes les parades: Línia VL2
+XARXA_Verda,Totes les parades: Línia Verda
+XARXA_Vermella,Totes les parades: Línia Vermella

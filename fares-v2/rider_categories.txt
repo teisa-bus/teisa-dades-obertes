@@ -2,6 +2,12 @@ rider_category_id,rider_category_name,is_default_fare_category,eligibility_url
 GENERAL,Públic general,1,
 JUBILATS_60,Persones jubilades a partir de 60 anys,0,https://www.teisa-bus.com/ca/informacio-serveis
 UNIVERSITARIS,Estudiants universitaris,0,https://www.teisa-bus.com/ca/informacio-serveis
+FAMILIA_GENERAL,"Família nombrosa, categoria general",0,https://www.teisa-bus.com/ca/informacio-serveis
+FAMILIA_ESPECIAL,"Família nombrosa, categoria especial",0,https://www.teisa-bus.com/ca/informacio-serveis
+AMB_BITLLET_TREN,Viatgers amb bitllet de tren,0,
+FISERSA_SOCIAL,"Més grans de 65 anys, pensionistes i altres persones amb requisits, amb empadronament a Figueres",0,https://www.fisersa.cat/ca/03_Bus.html
+FISERSA_MENORS,"Fins als 18 anys, amb empadronament a Figueres",0,https://www.fisersa.cat/ca/03_Bus.html
+FISERSA_ESTUDIANT,Estudiants amb empadronament a Figueres o en un municipi amb conveni,0,https://www.fisersa.cat/ca/03_Bus.html
 TPO_JOVE,De 8 a 25 anys (TPO),0,https://www.teisa-bus.com/ca/informacio-serveis
 TPO_BONIFICADA,"Carnet de discapacitat, de jubilat o de pensionista (TPO)",0,https://www.teisa-bus.com/ca/informacio-serveis
 BUS18,"De 17 a 18 anys, amb empadronament a Girona",0,https://web2.girona.cat/tmg/cat/bus_tarifes.php
