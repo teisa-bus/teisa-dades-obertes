@@ -2,6 +2,13 @@
 
 Versions de GTFS Teisa i GTFS Flex Teisa, la més nova a dalt. Cada versió es pot descarregar des de les [releases](https://github.com/teisa-bus/teisa-dades-obertes/releases). La versió és el `feed_version` de `feed_info.txt`.
 
+## 2027_v14 (31/12/2026)
+
+- **Vigència**: de l'01/11/2026 al 31/12/2027.
+- **SE1** (Caldes de Malavella - Sant Andreu Salou): preu del bitllet senzill de 2027, 1,80 €, a Fares V1 i a Fares V2. Encara no hi ha preus a les línies L1, L2, L5, Groga, Verda i Vermella.
+- **Targeta Valor a la L065 i la RP4, i Valor Universitària a la L025, la L032, la L065, la L073, la L076 i la RP4**: a les versions Fares V2 hi ha el preu per viatge dels trajectes que surten de l'àmbit de l'ATM de l'àrea de Girona.
+- Els horaris, les línies, les parades i la resta de preus no canvien.
+
 ## 2027_v13 (31/12/2026)
 
 - **Vigència**: de l'01/11/2026 al 31/12/2027.

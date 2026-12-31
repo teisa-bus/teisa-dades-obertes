@@ -1,5 +1,6 @@
 fare_id,price,currency_type,payment_method,transfers,agency_id
 SENZILL_0140,1.40,EUR,0,0,98
+SENZILL_0180,1.80,EUR,0,0,98
 SENZILL_0190,1.90,EUR,0,0,98
 SENZILL_0200,2.00,EUR,0,0,98
 SENZILL_0205,2.05,EUR,0,0,98

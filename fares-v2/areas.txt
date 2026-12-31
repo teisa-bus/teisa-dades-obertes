@@ -405,6 +405,7 @@ XARXA_PE4,Totes les parades: Línia PE4
 XARXA_RP1,Totes les parades: Línia RP1
 XARXA_RP3,Totes les parades: Línia RP3
 XARXA_RP5,Totes les parades: Línia RP5
+XARXA_SE1,Totes les parades: Línia SE1
 XARXA_TPO,Totes les parades: Bus urbà d'Olot (TPO)
 XARXA_VL1,Totes les parades: Línia VL1
 XARXA_VL2,Totes les parades: Línia VL2
