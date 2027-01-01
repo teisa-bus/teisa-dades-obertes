@@ -63,63 +63,6 @@
    "text": "Els serveis especials per a estudiants de les línies Olot - Barcelona i Olot - UAB no circulen durant les festes. Últims serveis: 20:30 Olot - Barcelona per Amer, diumenge 13 de desembre; 14:15 Bellaterra - Olot (per Amer i per Banyoles) i 20:30 Barcelona - Olot per Banyoles, divendres 18 de desembre. Es reprenen: 19:30 Olot - Bellaterra per Amer i 20:30 Olot - Barcelona per Amer, diumenge 10 de gener; 06:30 Olot - Bellaterra (per Amer i per Banyoles), dilluns 11 de gener; 20:30 Barcelona - Olot per Banyoles, divendres 15 de gener."
   },
   {
-   "id": "1508-1",
-   "avis": 1508,
-   "url": "https://www.teisa-bus.com/ca/actualitat/afectacionsgironadijous31dedesembre/1/1508",
-   "periodes": [{"inici": "2026-12-31T17:45:00+01:00", "final": "2026-12-31T19:00:00+01:00"}],
-   "causa": "DEMONSTRATION",
-   "efecte": "MODIFIED_SERVICE",
-   "afecta": [
-    {"route_id": "L6"},
-    {"route_id": "L16"}
-   ],
-   "titol": "L6 i L16: recorregut partit en dues zones per la Cursa de Sant Silvestre",
-   "text": "El dijous 31 de desembre, de 17:45 a 19:00, es tallen el Pont de la Barca i el passeig de la Devesa (de la rotonda del Rellotge a la rotonda de Pedret) per la Cursa de Sant Silvestre de Girona. Les expedicions de l'L6 i l'L16 fan el recorregut en dues zones: Sarrià - Girona i Girona - Vila-roja. Hi pot haver retards."
-  },
-  {
-   "id": "1508-2",
-   "avis": 1508,
-   "url": "https://www.teisa-bus.com/ca/actualitat/afectacionsgironadijous31dedesembre/1/1508",
-   "periodes": [{"inici": "2026-12-31T16:00:00+01:00", "final": "2026-12-31T19:00:00+01:00"}],
-   "causa": "DEMONSTRATION",
-   "efecte": "DETOUR",
-   "afecta": [
-    {"route_id": "L063"}
-   ],
-   "titol": "Girona - Sant Gregori: desviament per la Cursa de Sant Silvestre",
-   "text": "El dijous 31 de desembre, de 16:00 a 19:00, la línia Girona - Sant Gregori canvia el recorregut per la Cursa de Sant Silvestre de Girona. No es fan les parades de l'Escola de Música (sentit Sant Gregori), la Rambla Xavier Cugat, Correus i l'av. Álvarez de Castro."
-  },
-  {
-   "id": "1508-3",
-   "avis": 1508,
-   "url": "https://www.teisa-bus.com/ca/actualitat/afectacionsgironadijous31dedesembre/1/1508",
-   "periodes": [{"inici": "2026-12-31T16:30:00+01:00", "final": "2026-12-31T19:00:00+01:00"}],
-   "causa": "DEMONSTRATION",
-   "efecte": "STOP_MOVED",
-   "afecta": [
-    {"route_id": "L001"}
-   ],
-   "titol": "Girona - Olot per Banyoles: sense parada a Correus i a l'Hospital Trueta",
-   "text": "El dijous 31 de desembre, per la Cursa de Sant Silvestre de Girona, les expedicions Olot - Girona de les 16:30, Besalú - Girona de les 17:05, Banyoles - Girona de les 17:40, Girona - Besalú de les 18:05, Girona - Olot de les 18:10 i Girona - Banyoles de les 18:40 no fan les parades de Correus i de l'Hospital Josep Trueta.",
-   "nota": "Període deduït: l'avís no dona una franja horària per a aquesta línia; va de la primera sortida afectada (16:30) a les 19:00, hora final dels talls de l'avís. Les parades no s'han afegit a «afecta» perquè Correus no surt amb aquest nom al GTFS."
-  },
-  {
-   "id": "1509",
-   "avis": 1509,
-   "url": "https://www.teisa-bus.com/ca/actualitat/afectacionsbarcelonadijous31dedesembre/1/1509",
-   "periodes": [{"inici": "2026-12-31T00:00:00+01:00", "final": "2027-01-01T00:00:00+01:00"}],
-   "causa": "OTHER_CAUSE",
-   "efecte": "STOP_MOVED",
-   "afecta": [
-    {"route_id": "L009", "stop_id": "P0631"},
-    {"route_id": "L010", "stop_id": "P0631"},
-    {"route_id": "L046", "stop_id": "P0631"}
-   ],
-   "titol": "Barcelona: parada del c. Tarragona, 129 anul·lada el 31 de desembre",
-   "text": "El dijous 31 de desembre, pels actes de Cap d'Any a Barcelona, s'anul·la la parada del c. Tarragona, 129. Les expedicions Olot - Barcelona de les 15:30 (per Amer), 16:30 i 18:30 (per Bracons) acaben al c. Aragó, 271. Les expedicions Barcelona - Olot de les 19:15 (per Banyoles), 19:45 (per Amer) i 20:45 (per Bracons) surten de la Gran Via, 658, a les 19:30, 20:00 i 21:00.",
-   "nota": "Línies: les que paren al c. Tarragona, 129 (P0631) segons el GTFS; «per Bracons» és la L046. Període: tot el dia 31 de desembre."
-  },
-  {
    "id": "1510",
    "avis": 1510,
    "url": "https://www.teisa-bus.com/ca/actualitat/afectacionsl3cavalcadadereisdesantaeugeniaicangibertdelpla/1/1510",
