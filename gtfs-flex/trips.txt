@@ -2796,7 +2796,7 @@ L041,1,Salt - Estació Jove (direcció Salt),15064,8272,9004008272
 L041,1,Salt - Estació Jove (direcció Salt),15153,8272,9004018272
 L041,1,Girona - Estació d'autobusos (interior),11411,8272,9004028272
 L065,1,Sant Hilari Sacalm - Estació d'autobusos - Ajuntament,15071,8271,9004038271
-L065,1,Girona - Estació d'autobusos (interior),15071,8271,9004048271
+L065,0,Girona - Estació d'autobusos (interior),15071,8271,9004048271
 L063,0,Sant Gregori,15037,8270,9004058270
 L063,0,Sant Gregori,15037,8270,9004068270
 L063,0,Sant Gregori,15037,8270,9004078270

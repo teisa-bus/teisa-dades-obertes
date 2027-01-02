@@ -2,6 +2,13 @@
 
 Versions de GTFS Teisa i GTFS Flex Teisa, la més nova a dalt. Cada versió es pot descarregar des de les [releases](https://github.com/teisa-bus/teisa-dades-obertes/releases). La versió és el `feed_version` de `feed_info.txt`.
 
+## 2027_v16 (02/01/2027)
+
+- **Vigència**: de l'01/11/2026 al 31/12/2027.
+- **Verda** (Castelló d'Empúries - Empuriabrava): el servei dels dies de classe ja no surt l'1 i el 15 de febrer, el 30 d'abril ni el 3 de maig de 2027, que són dies sense classe.
+- **L065** (Girona - Sant Hilari Sacalm): l'expedició de Sant Hilari a Girona de les 19:25 del 6 de gener tenia el sentit (`direction_id`) de l'anada. Ara té el de la tornada. L'hora i les parades no canvien.
+- La resta d'horaris, les línies, les parades i els preus no canvien.
+
 ## 2027_v15 (31/12/2026)
 
 - **Vigència**: de l'01/11/2026 al 31/12/2027.
