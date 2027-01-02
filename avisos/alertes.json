@@ -246,15 +246,16 @@
    "id": "1511-girona-3",
    "avis": 1511,
    "url": "https://www.teisa-bus.com/ca/actualitat/cavalcades2027dimarts5degener/1/1511",
-   "periodes": [{"inici": "2027-01-05T17:00:00+01:00", "final": "2027-01-05T21:00:00+01:00"}],
+   "periodes": [{"inici": "2027-01-05T16:55:00+01:00", "final": "2027-01-05T21:35:00+01:00"}],
    "causa": "DEMONSTRATION",
    "efecte": "STOP_MOVED",
    "afecta": [
-    {"route_id": "L063"}
+    {"route_id": "L063", "stop_id": "P0107"},
+    {"route_id": "L063", "stop_id": "P0680"}
    ],
    "titol": "Girona - Sant Gregori: parades de Correus i l'av. Álvarez de Castro anul·lades",
-   "text": "El dimarts 5 de gener, per la Cavalcada de Reis de Girona, s'anul·len les parades de Correus i de l'av. Álvarez de Castro a algunes expedicions de la línia Girona - Sant Gregori. Les expedicions afectades són al PDF de l'avís.",
-   "nota": "Període: la franja de les afectacions a Girona (de 17:00 a 21:00); l'avís marca les expedicions en un horari."
+   "text": "El dimarts 5 de gener, per la Cavalcada de Reis de Girona, la línia Girona - Sant Gregori no fa les parades de Correus (Jutjats) ni de l'av. Álvarez de Castro. Sentit Sant Gregori: les expedicions que surten de Girona de les 17:00 a les 20:30. Sentit Girona: les que surten de Sant Gregori de les 16:30 a les 21:00.",
+   "nota": "Les expedicions són les que l'avís marca en vermell a l'horari. Període: del pas de la primera per Correus (16:55) fins després de l'arribada de l'última a l'av. Álvarez de Castro (21:30). «Jutjats/Correus» de l'horari és la parada P0107 del GTFS."
   },
   {
    "id": "1511-girona-4",
